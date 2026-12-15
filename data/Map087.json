@@ -1151,8 +1151,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…そうか…"
-                            ]
+                                "...I see..."
+                            ],
+                            "_original": "…そうか…"
                         },
                         {
                             "code": 123,

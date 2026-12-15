@@ -444,7 +444,7 @@
                 if ($gameMessage) {
 
                     $gameMessage.add(
-                        "タイトル情報の保存に失敗しました。"
+                        "Failed to save title data."
                     );
 
                 }

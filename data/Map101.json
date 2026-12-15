@@ -1949,8 +1949,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ずっと、ずっと一緒だった。"
-                            ]
+                                "We were always, always together."
+                            ],
+                            "_original": "ずっと、ずっと一緒だった。"
                         },
                         {
                             "code": 101,
@@ -1967,8 +1968,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "□□は家族みたいで、寂しさも感じなかった。"
-                            ]
+                                "□□ was like family to me, so I never felt lonely."
+                            ],
+                            "_original": "□□は家族みたいで、寂しさも感じなかった。"
                         },
                         {
                             "code": 101,
@@ -1985,8 +1987,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "彼女は恩人であり、大切な人だ。"
-                            ]
+                                "She was the one who saved me, someone precious to me."
+                            ],
+                            "_original": "彼女は恩人であり、大切な人だ。"
                         },
                         {
                             "code": 101,
@@ -2003,8 +2006,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "だから、ずっと一緒にいる、そう思っていた。"
-                            ]
+                                "That's why I believed we'd stay together forever."
+                            ],
+                            "_original": "だから、ずっと一緒にいる、そう思っていた。"
                         },
                         {
                             "code": 230,

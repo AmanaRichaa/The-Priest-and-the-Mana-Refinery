@@ -2351,41 +2351,41 @@ Window_Status.prototype.paramNameShow = function(list, actor, params) {
     case 11:
       return TextManager.param(params - 2);
     case 12:
-      return this.language_Jp ? "会心率" : 'Critcal Rate';
+      return this.language_Jp ? "Critical Rate" : 'Critcal Rate';
     case 13:
-      return this.language_Jp ? "会心回避率" : 'Critical Evade';
+      return this.language_Jp ? "Critical Evade" : 'Critical Evade';
     case 14:
-      return this.language_Jp ? "魔法回避率" : 'Magic Evade';
+      return this.language_Jp ? "Magic Evade" : 'Magic Evade';
     case 15:
-      return this.language_Jp ? "魔法反射率" : 'Magic Reflect';
+      return this.language_Jp ? "Magic Reflect" : 'Magic Reflect';
     case 16:
-      return this.language_Jp ? "反撃率" : 'Counter';
+      return this.language_Jp ? "Counter" : 'Counter';
     case 17:
-      return this.language_Jp ? "HP再生率" : 'HP Regen';
+      return this.language_Jp ? "HP Regen" : 'HP Regen';
     case 18:
-      return this.language_Jp ? "MP再生率" : 'MP Regen';
+      return this.language_Jp ? "WP Regen" : 'MP Regen';
     case 19:
-      return this.language_Jp ? "TP再生率" : 'TP Regen';
+      return this.language_Jp ? "TP Regen" : 'TP Regen';
     case 20:
-      return this.language_Jp ? "狙われ率" : 'Aggro';
+      return this.language_Jp ? "Aggro" : 'Aggro';
     case 21:
-      return this.language_Jp ? "防御効果率" : 'Guard';
+      return this.language_Jp ? "Guard" : 'Guard';
     case 22:
-      return this.language_Jp ? "回復効果率" : 'Recovery';
+      return this.language_Jp ? "Recovery" : 'Recovery';
     case 23:
-      return this.language_Jp ? "薬の知識" : 'Item Effect';
+      return this.language_Jp ? "Item Effect" : 'Item Effect';
     case 24:
-      return this.language_Jp ? "MP消費率" : 'MP Cost';
+      return this.language_Jp ? "WP Cost" : 'MP Cost';
     case 25:
-      return this.language_Jp ? "TPチャージ率" : 'TP Charge';
+      return this.language_Jp ? "TP Charge" : 'TP Charge';
     case 26:
-      return this.language_Jp ? "物理ダメージ率" : 'Physical Damage';
+      return this.language_Jp ? "Physical Damage" : 'Physical Damage';
     case 27:
-      return this.language_Jp ? "魔法ダメージ率" : 'Magical Damage';
+      return this.language_Jp ? "Magical Damage" : 'Magical Damage';
     case 28:
-      return this.language_Jp ? "床ダメージ率" : 'Floor Damage';
+      return this.language_Jp ? "Floor Damage" : 'Floor Damage';
     case 29:
-      return this.language_Jp ? "獲得経験率" : 'EXP Gain';
+      return this.language_Jp ? "EXP Gain" : 'EXP Gain';
     case 42:
       return TextManager.param(0);
     case 43:
@@ -3147,10 +3147,10 @@ Window_Status.prototype.characterSwitchingHelp = function(list, x, y, width) {
   this.contentsFontSize(list);
   this.changeTextColor(ColorManager.textColor(list.NameColor));
   this.contents.fontSize = 18;
-  let text = ConfigManager.touchUI ? "ΛVボタン / " : "";
-  this.drawText(text +"QWキー:キャラの切替", x, y , width,'right');
-  text = ConfigManager.touchUI ? "<>ボタン / " : "";
-	this.drawText(text +"←→キー:項目の切替", x, y + lineHeight, width,'right');
+  let text = ConfigManager.touchUI ? "ΛV Buttons / " : "";
+  this.drawText(text +"Q/W: Switch Character", x, y , width,'right');
+  text = ConfigManager.touchUI ? "<> Buttons / " : "";
+	this.drawText(text +"←→: Switch Page", x, y + lineHeight, width,'right');
 	this.resetTextColor();
 	this.contents.fontSize = $gameSystem.mainFontSize();
 };

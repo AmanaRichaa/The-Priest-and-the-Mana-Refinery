@@ -1422,15 +1422,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                ""
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "白き翼は今日も笑みを浮かべ、偽りの恋を説く。"
-                            ]
+                                "The white wings smile again today, preaching a false love."
+                            ],
+                            "_original": "\n白き翼は今日も笑みを浮かべ、偽りの恋を説く。"
                         },
                         {
                             "code": 121,
@@ -1585,8 +1579,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "………今、何か聞こえたような…？"
-                            ]
+                                ".........Did I just hear something...?"
+                            ],
+                            "_original": "………今、何か聞こえたような…？"
                         },
                         {
                             "code": 221,
@@ -1779,8 +1774,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "（今のは一体…？）"
-                            ]
+                                "(What on earth was that just now...?)"
+                            ],
+                            "_original": "（今のは一体…？）"
                         },
                         {
                             "code": 101,
@@ -1797,8 +1793,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "（…なんだ…一体…？）"
-                            ]
+                                "(...What... What is going on...?)"
+                            ],
+                            "_original": "（…なんだ…一体…？）"
                         },
                         {
                             "code": 123,

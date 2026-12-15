@@ -165,8 +165,8 @@
     ];
 
     const descriptions = {
-        2: "最大WP、魔法力、魔法防御力が高い。\n最大HP、攻撃力、防御力が低い。",
-        3: "最大HP、攻撃力、防御力が高い。\n最大WP、魔法力、魔法防御力が低い。"
+        2: "High Max WP, M. Power, and M. Defense.\nLow Max HP, Attack, and Defense.",
+        3: "High Max HP, Attack, and Defense.\nLow Max WP, M. Power, and M. Defense."
     };
 
     for (const entry of array(p.ClassDescriptions, [])) {
@@ -186,10 +186,10 @@
     );
 
     const defaultNames = [
-        "レオン","ノア","ルカ","カイル","アレン","エリオ",
-        "セシル","オスカー","ハルト","ユウト","ソウマ","タクミ",
-        "ナギ","イツキ","アオイ","ミナト","リュウ","シン",
-        "ハオ","ウェイ","ジュン","レイ","ユエ","リン"
+        "Leon","Noah","Luca","Kyle","Allen","Elio",
+        "Cecil","Oscar","Haruto","Yuto","Soma","Takumi",
+        "Nagi","Itsuki","Aoi","Minato","Ryu","Shin",
+        "Hao","Wei","Jun","Rei","Yue","Rin"
     ];
 
     const names = [
@@ -258,7 +258,7 @@
             name:
                 a.name().trim().slice(0, maxName) ||
                 names[0] ||
-                "アクター".slice(0, maxName),
+                "Actor".slice(0, maxName),
             look: looks[0],
             classId: valid.includes(a._classId)
                 ? a._classId
@@ -320,17 +320,17 @@
 
     class CreatorCommands extends Window_Command {
         makeCommandList() {
-            this.addCommand("外見を選ぶ", "look");
-            this.addCommand("名前を入力", "name");
-            this.addCommand("職業を選ぶ", "class");
-            this.addCommand("外見ランダム", "randomLook");
+            this.addCommand("Choose Appearance", "look");
+            this.addCommand("Enter Name", "name");
+            this.addCommand("Choose Class", "class");
+            this.addCommand("Random Appearance", "randomLook");
             this.addCommand(
-                "名前ランダム",
+                "Random Name",
                 "randomName",
                 names.length > 0
             );
-            this.addCommand("この内容で加入", "finish");
-            this.addCommand("作成をやめる", "quit");
+            this.addCommand("Recruit", "finish");
+            this.addCommand("Cancel", "quit");
         }
     }
 
@@ -353,8 +353,8 @@
             this.changeTextColor(ColorManager.systemColor());
 
             const title = session.batch
-                ? `加入可能な従業員の人数 ${session.current} / ${session.total}`
-                : "加入するキャラクター";
+                ? `Recruitable Staff ${session.current} / ${session.total}`
+                : "New Character";
 
             this.drawText(title, 0, 12, width, "center");
             this.resetTextColor();
@@ -387,7 +387,7 @@
             this.contents.fontSize = 20;
 
             this.drawText(
-                "決定するまで変更は保存されません",
+                "Changes are not saved until confirmed",
                 0,
                 354,
                 width,
@@ -500,8 +500,8 @@
 
     class CreatorConfirm extends Window_Command {
         makeCommandList() {
-            this.addCommand("この内容で加入する", "yes");
-            this.addCommand("戻って修正する", "no");
+            this.addCommand("Confirm & Recruit", "yes");
+            this.addCommand("Go Back & Edit", "no");
         }
     }
 
@@ -857,7 +857,7 @@
 
         if (!members.includes($gameActors.actor(1))) {
             $gameMessage.add(
-                "主人公（アクター1）を加入させてから実行してください。"
+                "Please add the protagonist (Actor 1) to the party first."
             );
             return;
         }
@@ -890,8 +890,8 @@
 
         if (unused.length < needed) {
             $gameMessage.add(
-                `未使用のアクター枠が足りません。\n` +
-                `必要：${needed}人／使用可能：${unused.length}人`
+                `Not enough unused actor slots.\n` +
+                `Needed: ${needed} / Available: ${unused.length}`
             );
             return;
         }

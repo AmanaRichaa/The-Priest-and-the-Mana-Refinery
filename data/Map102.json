@@ -1615,15 +1615,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "俺は、孤児院で数年過ごした後、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "孤児院の統括であるロセリア教会に能力を認められた。"
-                            ]
+                                "After spending a few years at the orphanage, I was\nrecognized for my abilities by the Roselia Church, which\noversaw the orphanage."
+                            ],
+                            "_original": "俺は、孤児院で数年過ごした後、\n孤児院の統括であるロセリア教会に能力を認められた。"
                         },
                         {
                             "code": 101,
@@ -1640,15 +1634,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "入信と修練のために、孤児院を離れ、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "教会本部へ向かうことになった。"
-                            ]
+                                "To join the faith and undergo training, I would leave the\norphanage and head for the Church headquarters."
+                            ],
+                            "_original": "入信と修練のために、孤児院を離れ、\n教会本部へ向かうことになった。"
                         },
                         {
                             "code": 101,
@@ -1665,8 +1653,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…でも…"
-                            ]
+                                "...But..."
+                            ],
+                            "_original": "…でも…"
                         },
                         {
                             "code": 222,
@@ -1697,8 +1686,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "□□は、やっぱり一緒にいかないの…？"
-                            ]
+                                "□□, you're really not coming with me...?"
+                            ],
+                            "_original": "□□は、やっぱり一緒にいかないの…？"
                         },
                         {
                             "code": 213,
@@ -1724,15 +1714,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…ごめんね、\\N[1]。一緒にはいけないんだ。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "私はここでやることがあるから…"
-                            ]
+                                "...Sorry, \\N[1]. I can't go with you. I have something I need to\ndo here..."
+                            ],
+                            "_original": "…ごめんね、\\N[1]。一緒にはいけないんだ。\n私はここでやることがあるから…"
                         },
                         {
                             "code": 213,
@@ -1758,8 +1742,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "やること？"
-                            ]
+                                "Something to do?"
+                            ],
+                            "_original": "やること？"
                         },
                         {
                             "code": 101,
@@ -1776,8 +1761,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "うん。"
-                            ]
+                                "Yeah."
+                            ],
+                            "_original": "うん。"
                         },
                         {
                             "code": 101,
@@ -1794,8 +1780,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "大丈夫、一生の別れじゃないんだから。そんなに落ち込まないで。"
-                            ]
+                                "It's okay, it's not like we'll never see each other again.\nDon't look so down."
+                            ],
+                            "_original": "大丈夫、一生の別れじゃないんだから。そんなに落ち込まないで。"
                         },
                         {
                             "code": 213,
@@ -1821,8 +1808,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…うん…"
-                            ]
+                                "...Okay..."
+                            ],
+                            "_original": "…うん…"
                         },
                         {
                             "code": 101,
@@ -1839,8 +1827,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "それとも…"
-                            ]
+                                "Or maybe..."
+                            ],
+                            "_original": "それとも…"
                         },
                         {
                             "code": 213,
@@ -1866,8 +1855,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "私がいないと寂しくて泣いちゃう？会った時みたいに。"
-                            ]
+                                "You'll get so lonely without me that you'll cry? Like when\nwe first met."
+                            ],
+                            "_original": "私がいないと寂しくて泣いちゃう？会った時みたいに。"
                         },
                         {
                             "code": 213,
@@ -1893,8 +1883,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "な、泣いてない！"
-                            ]
+                                "I-I wasn't crying!"
+                            ],
+                            "_original": "な、泣いてない！"
                         },
                         {
                             "code": 101,
@@ -1911,8 +1902,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "え〜？本当かな？またぎゅーしてあげようか？\\N[1]♡"
-                            ]
+                                "Eh～? Is that so? Want me to give you another big hug, \\N[1]♡"
+                            ],
+                            "_original": "え〜？本当かな？またぎゅーしてあげようか？\\N[1]♡"
                         },
                         {
                             "code": 213,
@@ -1938,8 +1930,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "い、いらないよ！"
-                            ]
+                                "I-I don't need one!"
+                            ],
+                            "_original": "い、いらないよ！"
                         },
                         {
                             "code": 101,
@@ -1956,8 +1949,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "クスクス♡無理しないでいいのに♡"
-                            ]
+                                "Teehee♡ You don't have to act tough♡"
+                            ],
+                            "_original": "クスクス♡無理しないでいいのに♡"
                         },
                         {
                             "code": 213,
@@ -1983,8 +1977,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "む、無理してない…！"
-                            ]
+                                "I-I'm not acting tough...!"
+                            ],
+                            "_original": "む、無理してない…！"
                         },
                         {
                             "code": 101,
@@ -2001,8 +1996,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\N[1]。"
-                            ]
+                                "\\N[1]."
+                            ],
+                            "_original": "\\N[1]。"
                         },
                         {
                             "code": 101,
@@ -2019,8 +2015,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "な、なに…？"
-                            ]
+                                "Wh-what...?"
+                            ],
+                            "_original": "な、なに…？"
                         },
                         {
                             "code": 205,
@@ -2068,8 +2065,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\}…またね。絶対に会いに行くから。忘れちゃやだよ？"
-                            ]
+                                "\\}...See you. I'll definitely come see you. Don't you dare\nforget me, okay?"
+                            ],
+                            "_original": "\\}…またね。絶対に会いに行くから。忘れちゃやだよ？"
                         },
                         {
                             "code": 101,
@@ -2086,8 +2084,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "うん、忘れないよ！"
-                            ]
+                                "Yeah, I won't forget!"
+                            ],
+                            "_original": "うん、忘れないよ！"
                         },
                         {
                             "code": 101,
@@ -2104,8 +2103,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…うん、約束！"
-                            ]
+                                "...Yeah, it's a promise!"
+                            ],
+                            "_original": "…うん、約束！"
                         },
                         {
                             "code": 101,
@@ -2122,8 +2122,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\EC[あの約束]も果たして見せるから！"
-                            ]
+                                "I'll be sure to see \\EC[あの約束] through, too!"
+                            ],
+                            "_original": "\\EC[あの約束]も果たして見せるから！"
                         },
                         {
                             "code": 101,
@@ -2140,8 +2141,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…うん！"
-                            ]
+                                "...Yeah!"
+                            ],
+                            "_original": "…うん！"
                         },
                         {
                             "code": 213,
@@ -2181,8 +2183,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "この後、□□には会っていない。"
-                            ]
+                                "After that, I never saw □□ again."
+                            ],
+                            "_original": "この後、□□には会っていない。"
                         },
                         {
                             "code": 101,
@@ -2199,8 +2202,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "手紙も送った。だけど、一切返事はなかった。"
-                            ]
+                                "I sent letters, too. But there was never a single reply."
+                            ],
+                            "_original": "手紙も送った。だけど、一切返事はなかった。"
                         },
                         {
                             "code": 101,
@@ -2217,8 +2221,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "自分から会いに行った。"
-                            ]
+                                "So I went to see her myself."
+                            ],
+                            "_original": "自分から会いに行った。"
                         },
                         {
                             "code": 101,
@@ -2235,8 +2240,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "しかし、"
-                            ]
+                                "However,"
+                            ],
+                            "_original": "しかし、"
                         },
                         {
                             "code": 101,
@@ -2253,8 +2259,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…そこには街がなかった。"
-                            ]
+                                "...the town was no longer there."
+                            ],
+                            "_original": "…そこには街がなかった。"
                         },
                         {
                             "code": 101,
@@ -2271,8 +2278,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "聞いた話によると、地殻変動で街が海に沈んでしまったらしい。"
-                            ]
+                                "From what I heard, the town had sunk into the sea due to\ncrustal upheaval."
+                            ],
+                            "_original": "聞いた話によると、地殻変動で街が海に沈んでしまったらしい。"
                         },
                         {
                             "code": 101,
@@ -2289,8 +2297,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "幸い住人は全員避難できていた。"
-                            ]
+                                "Fortunately, all the residents had managed to evacuate."
+                            ],
+                            "_original": "幸い住人は全員避難できていた。"
                         },
                         {
                             "code": 101,
@@ -2307,8 +2316,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "しかし、"
-                            ]
+                                "However,"
+                            ],
+                            "_original": "しかし、"
                         },
                         {
                             "code": 101,
@@ -2325,15 +2335,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "住民の一覧には□□の名前はなく。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "住人たちも□□のことを知らなかった。"
-                            ]
+                                "□□'s name wasn't on the list of residents. None of the\ntownspeople knew anything about □□ either."
+                            ],
+                            "_original": "住民の一覧には□□の名前はなく。\n住人たちも□□のことを知らなかった。"
                         },
                         {
                             "code": 221,

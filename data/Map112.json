@@ -3090,22 +3090,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "数年ぶりに会った\\N[1]は本当にカッコよくなっていて、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "私は心臓の高鳴りを抑えられなかった。"
-                            ]
+                                "Seeing \\N[1] again after all these years, he'd grown so handsome\nthat I couldn't calm my pounding heart."
+                            ],
+                            "_original": "数年ぶりに会った\\N[1]は本当にカッコよくなっていて、\n私は心臓の高鳴りを抑えられなかった。"
                         },
                         {
                             "code": 101,
@@ -3115,22 +3110,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "冷静を装い、日常の話をしながら、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "本題の幼なじみはいないのかと聞いてみた。"
-                            ]
+                                "Pretending to be calm, I chatted about everyday things, then\ngot to the real question: did he have a childhood friend?"
+                            ],
+                            "_original": "冷静を装い、日常の話をしながら、\n本題の幼なじみはいないのかと聞いてみた。"
                         },
                         {
                             "code": 101,
@@ -3140,15 +3130,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\N[1]は、いると答えた。"
-                            ]
+                                "\\N[1] said he did."
+                            ],
+                            "_original": "\\N[1]は、いると答えた。"
                         },
                         {
                             "code": 101,
@@ -3158,15 +3150,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "洗脳とか言っていたが、あれは嘘だったと安心した。"
-                            ]
+                                "There had been talk of brainwashing, but I was relieved to\nthink it had been a lie."
+                            ],
+                            "_original": "洗脳とか言っていたが、あれは嘘だったと安心した。"
                         },
                         {
                             "code": 101,
@@ -3176,15 +3170,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "大丈夫、\\N[1]が忘れるわけないと。"
-                            ]
+                                "It's fine, I told myself. There's no way \\N[1] could forget."
+                            ],
+                            "_original": "大丈夫、\\N[1]が忘れるわけないと。"
                         },
                         {
                             "code": 101,
@@ -3194,15 +3190,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…けれど…"
-                            ]
+                                "...But..."
+                            ],
+                            "_original": "…けれど…"
                         },
                         {
                             "code": 101,
@@ -3212,15 +3210,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…幼馴染の名前は…"
-                            ]
+                                "...The name of that childhood friend..."
+                            ],
+                            "_original": "…幼馴染の名前は…"
                         },
                         {
                             "code": 221,
@@ -3235,15 +3235,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…「エル」という名前だった…"
-                            ]
+                                "...was \"El\"..."
+                            ],
+                            "_original": "…「エル」という名前だった…"
                         },
                         {
                             "code": 101,
@@ -3253,22 +3255,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "私は膝から崩れ落ちそうになるのを何とか耐えて、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "その場を後にした。"
-                            ]
+                                "Somehow I kept my knees from giving out beneath me, and I\nleft."
+                            ],
+                            "_original": "私は膝から崩れ落ちそうになるのを何とか耐えて、\nその場を後にした。"
                         },
                         {
                             "code": 101,
@@ -3278,15 +3275,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "足がふらついた。"
-                            ]
+                                "My legs were unsteady."
+                            ],
+                            "_original": "足がふらついた。"
                         },
                         {
                             "code": 101,
@@ -3296,15 +3295,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "気を抜けば吐きそうだった。"
-                            ]
+                                "If I let my guard down for a second, I felt like I'd throw\nup."
+                            ],
+                            "_original": "気を抜けば吐きそうだった。"
                         },
                         {
                             "code": 101,
@@ -3314,15 +3315,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "涙が。"
-                            ]
+                                "The tears..."
+                            ],
+                            "_original": "涙が。"
                         },
                         {
                             "code": 101,
@@ -3332,15 +3335,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "止まらなかった。"
-                            ]
+                                "...wouldn't stop."
+                            ],
+                            "_original": "止まらなかった。"
                         },
                         {
                             "code": 201,

@@ -1406,21 +1406,26 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "業務を開始しますか？"
-                            ]
+                                "Begin work?"
+                            ],
+                            "_original": "業務を開始しますか？"
                         },
                         {
                             "code": 102,
                             "indent": 0,
                             "parameters": [
                                 [
-                                    "はい",
-                                    "いいえ"
+                                    "Yes",
+                                    "No"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "はい",
+                                "いいえ"
                             ]
                         },
                         {
@@ -1781,15 +1786,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "お疲れ様です。"
-                            ]
+                                "Thank you for your hard work."
+                            ],
+                            "_original": "お疲れ様です。"
                         },
                         {
                             "code": 108,
@@ -2103,15 +2110,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "メアリがすみません…"
-                            ]
+                                "I'm sorry about Mary..."
+                            ],
+                            "_original": "メアリがすみません…"
                         },
                         {
                             "code": 101,
@@ -2128,8 +2137,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "あれが言ってた子だったんだ…"
-                            ]
+                                "So that was the girl you were talking about..."
+                            ],
+                            "_original": "あれが言ってた子だったんだ…"
                         },
                         {
                             "code": 101,
@@ -2139,22 +2149,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "はい…来るとは聞いていたのですが…"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "あんな感じで、途中から来るとは聞いてなくて…"
-                            ]
+                                "Yes... I'd heard she was coming... but I hadn't heard she'd\nshow up partway through like that..."
+                            ],
+                            "_original": "はい…来るとは聞いていたのですが…\nあんな感じで、途中から来るとは聞いてなくて…"
                         },
                         {
                             "code": 221,
@@ -2176,8 +2181,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "私の話ですか？"
-                            ]
+                                "Are you talking about me?"
+                            ],
+                            "_original": "私の話ですか？"
                         },
                         {
                             "code": 231,
@@ -2215,8 +2221,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "なっ…！？"
-                            ]
+                                "Wha...!?"
+                            ],
+                            "_original": "なっ…！？"
                         },
                         {
                             "code": 101,
@@ -2226,22 +2233,17 @@
                                 0,
                                 0,
                                 2,
-                                "メアリ"
-                            ]
+                                "Mary"
+                            ],
+                            "_original": "メアリ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "改めまして、メアリです。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "これからお世話になりますので、よろしくお願いいたします。"
-                            ]
+                                "Allow me to introduce myself properly. I am Mary. I will be\nin your care from now on, so I humbly look forward to\nworking with you."
+                            ],
+                            "_original": "改めまして、メアリです。\nこれからお世話になりますので、よろしくお願いいたします。"
                         },
                         {
                             "code": 232,
@@ -2312,8 +2314,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "よ、よろしく…"
-                            ]
+                                "N-nice to meet you..."
+                            ],
+                            "_original": "よ、よろしく…"
                         },
                         {
                             "code": 101,
@@ -2323,15 +2326,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…メアリ？"
-                            ]
+                                "...Mary?"
+                            ],
+                            "_original": "…メアリ？"
                         },
                         {
                             "code": 221,
@@ -2383,15 +2388,17 @@
                                 0,
                                 0,
                                 2,
-                                "メアリ"
-                            ]
+                                "Mary"
+                            ],
+                            "_original": "メアリ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "どうかしましたか？セラ？"
-                            ]
+                                "Is something the matter, Sera?"
+                            ],
+                            "_original": "どうかしましたか？セラ？"
                         },
                         {
                             "code": 101,
@@ -2401,15 +2408,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…次からは、ちゃんと来てくださいね？"
-                            ]
+                                "...Next time, make a proper entrance, okay?"
+                            ],
+                            "_original": "…次からは、ちゃんと来てくださいね？"
                         },
                         {
                             "code": 231,
@@ -2435,22 +2444,17 @@
                                 0,
                                 0,
                                 2,
-                                "メアリ"
-                            ]
+                                "Mary"
+                            ],
+                            "_original": "メアリ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "そんなに怒らないでください♡"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "ちょっとしたジョークです♡"
-                            ]
+                                "Please don't be so angry♡ It was just a little joke♡"
+                            ],
+                            "_original": "そんなに怒らないでください♡\nちょっとしたジョークです♡"
                         },
                         {
                             "code": 231,
@@ -2476,15 +2480,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…まったく、あなたは…"
-                            ]
+                                "...Honestly, you..."
+                            ],
+                            "_original": "…まったく、あなたは…"
                         },
                         {
                             "code": 101,
@@ -2494,29 +2500,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "とにかく、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "今後はメアリが毎日、精製作業中に現れますので、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "よろしくお願いします。"
-                            ]
+                                "Anyway, from now on Mary will appear every day during\nrefining work, so please treat her well."
+                            ],
+                            "_original": "とにかく、\n今後はメアリが毎日、精製作業中に現れますので、\nよろしくお願いします。"
                         },
                         {
                             "code": 101,
@@ -2526,15 +2520,17 @@
                                 0,
                                 0,
                                 2,
-                                "メアリ"
-                            ]
+                                "Mary"
+                            ],
+                            "_original": "メアリ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "よろしくお願いいたします。ご主人様。"
-                            ]
+                                "I look forward to serving you, Master."
+                            ],
+                            "_original": "よろしくお願いいたします。ご主人様。"
                         },
                         {
                             "code": 101,
@@ -2544,22 +2540,17 @@
                                 0,
                                 0,
                                 2,
-                                "メアリ"
-                            ]
+                                "Mary"
+                            ],
+                            "_original": "メアリ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "休憩室にて良いものをご用意していますので、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "ぜひ足を運んでくださいね。"
-                            ]
+                                "I have prepared something nice for you in the Break Room, so\nplease do stop by."
+                            ],
+                            "_original": "休憩室にて良いものをご用意していますので、\nぜひ足を運んでくださいね。"
                         },
                         {
                             "code": 101,
@@ -2576,8 +2567,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "あ、ああ…"
-                            ]
+                                "Y-yeah..."
+                            ],
+                            "_original": "あ、ああ…"
                         },
                         {
                             "code": 111,
@@ -2596,22 +2588,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "…あと、定期検査もお願いしたいので、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "お時間あるときに声かけてくださいね。"
-                            ]
+                                "...Also, I'd like you to come in for your regular checkup,\nso let me know when you have time, okay?"
+                            ],
+                            "_original": "…あと、定期検査もお願いしたいので、\nお時間あるときに声かけてくださいね。"
                         },
                         {
                             "code": 101,
@@ -2628,8 +2615,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "分かった。"
-                            ]
+                                "Got it."
+                            ],
+                            "_original": "分かった。"
                         },
                         {
                             "code": 0,

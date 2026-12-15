@@ -133,7 +133,7 @@
             : d;
 
     const cfg = {
-        menu: p.MenuName || '敵図鑑',
+        menu: p.MenuName || 'Succubus Compendium',
         ids: p.EnemyIds || '1-50',
         threshold: num(p.RegisterLevel, 1, 1, 10),
         srpg: p.ShowInSrpg === 'true',
@@ -141,8 +141,8 @@
         sw: num(p.VariantSwitchId, 177, 1, 99999),
         face: p.VariantFaceName || '',
         faceIndex: num(p.VariantFaceIndex, 4, 0, 7),
-        before: p.BeforeName || '変化前',
-        after: p.AfterName || '変化後',
+        before: p.BeforeName || 'Before',
+        after: p.AfterName || 'After',
         font: num(p.FontSize, 22, 12, 36),
         key: p.StorageKey || 'EnemyEncyclopediaMZ_v1'
     };
@@ -810,13 +810,13 @@
 
                 if (bad.length) {
                     readWarning =
-                        '予備の共通記録を使用中。再セーブしてください。';
+                        'Using backup shared record. Please save again.';
                 }
 
                 loaded = true;
             })().catch(error => {
                 notice =
-                    '共通記録の読込失敗：このプレイの情報のみ表示';
+                    'Failed to load shared record: showing this playthrough only';
 
                 console.error(
                     '[EnemyEncyclopediaMZ]',
@@ -866,7 +866,7 @@
                 } catch (error) {
                     if (loaded) {
                         notice =
-                            '共通記録の保存失敗：再セーブしてください';
+                            'Failed to save shared record: please save again';
                     }
 
                     console.error(
@@ -1324,7 +1324,7 @@
                 this._list.activate();
             });
 
-            this.drawTop('共通記録を読み込み中…');
+            this.drawTop('Loading shared record...');
 
             loadShared().catch(() => {}).then(() => {
                 if (this._disposed) return;
@@ -1361,7 +1361,7 @@
                 loading ||
                 notice ||
                 readWarning ||
-                '上下：敵選択　左右：ページ　Shift：形態切替',
+                'Up/Down: Select  Left/Right: Page  Shift: Switch Form',
                 170,
                 0,
                 this._top.innerWidth - 174
@@ -1389,18 +1389,18 @@
 
             if (!id || level(this._data.levels[id]) < cfg.threshold) {
                 head.drawText(
-                    id ? '？？？' : '掲載する敵がありません',
+                    id ? '???' : 'No enemies listed',
                     6,
                     0,
                     head.innerWidth - 12
                 );
 
                 const text = id
-                    ? '調査を進めると登録されます。'
-                    : '掲載する敵IDを確認してください。';
+                    ? 'Progress your research to register this entry.'
+                    : 'Please check the listed enemy IDs.';
 
                 this._pages = this._body.layout(text);
-                this._labels = this._pages.map(() => '未登録');
+                this._labels = this._pages.map(() => 'Unregistered');
                 this._pageCount = this._pages.length;
                 this.showPage();
                 return;
@@ -1455,7 +1455,7 @@
                 });
             } else {
                 head.drawText(
-                    '画像未設定',
+                    'No Image',
                     4,
                     50,
                     144
@@ -1483,7 +1483,7 @@
             const gap = 12;
 
             const researchText =
-                '調査段階：' +
+                'Research Lv: ' +
                 level(this._data.levels[id]) +
                 '/10';
 
@@ -1532,7 +1532,7 @@
             );
 
             this._summaryPages = head.layout(
-                summaryText || '説明は登録されていません。',
+                summaryText || 'No description registered.',
                 head.innerWidth - x - 12,
                 head.innerHeight - 48
             );
@@ -1554,11 +1554,11 @@
                 );
 
                 const pages = this._body.layout(
-                    text || '説明は登録されていません。'
+                    text || 'No description registered.'
                 );
 
                 this._pages.push(...pages);
-                this._labels.push(...pages.map(() => '詳細情報'));
+                this._labels.push(...pages.map(() => 'Details'));
             }
 
             // 上段が長文の場合も、切り捨てずにページ化。
@@ -1635,10 +1635,10 @@
             footer.contents.fontSize = 18;
 
             this._buttons = [
-                '前ページ',
-                '次ページ',
-                '形態切替',
-                '戻る'
+                'Prev Page',
+                'Next Page',
+                'Switch Form',
+                'Back'
             ];
 
             const width = Math.floor(
@@ -1673,17 +1673,17 @@
 
             const pageText = summaryPages.length > 0
                 ? (
-                    '上段 ' +
+                    'Top ' +
                     (summaryIndex + 1) +
                     '/' +
                     summaryPages.length +
-                    '　　下段 ' +
+                    '    Bottom ' +
                     (detailIndex + 1) +
                     '/' +
                     this._pages.length
                 )
                 : (
-                    '未登録　' +
+                    'Unregistered  ' +
                     (detailIndex + 1) +
                     '/' +
                     this._pages.length
@@ -1917,7 +1917,7 @@
                 // 古い履歴が予備から復活しないようにします。
                 await writeShared(empty());
             }).catch(error => {
-                notice = '共通記録の初期化失敗';
+                notice = 'Failed to initialize shared record';
 
                 console.error(
                     '[EnemyEncyclopediaMZ]',

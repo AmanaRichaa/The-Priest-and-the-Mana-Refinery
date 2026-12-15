@@ -352,7 +352,7 @@ class Window_StateRecover extends Window_Selectable {
         if (!this._helpWindow) return;
 
         if (!this._actor) {
-            this._helpWindow.setText('対象アクターが見つかりません。');
+            this._helpWindow.setText('Target actor not found.');
             return;
         }
 
@@ -362,16 +362,16 @@ class Window_StateRecover extends Window_Selectable {
 
         this._helpWindow.setText(
             this._actor.name() +
-            " の状態異常\n" +
-            "残り回復回数：" +
+            "'s Status Ailments\n" +
+            "Recoveries Left: " +
             remain +
             " / " +
             RECOVER_LIMIT +
-            "　　　" +
+            "   Page " +
             (this._page + 1) +
             "/" +
             total +
-            " ページ"
+            ""
         );        
 
 
@@ -387,17 +387,17 @@ class Window_StateRecover extends Window_Selectable {
         this.resetTextColor();
 
         if (item.type === 'next') {
-            this.drawText('▶ 次のページ', rect.x, rect.y, rect.width, 'center');
+            this.drawText('▶ Next Page', rect.x, rect.y, rect.width, 'center');
             return;
         }
 
         if (item.type === 'prev') {
-            this.drawText('◀ 前のページ', rect.x, rect.y, rect.width, 'center');
+            this.drawText('◀ Prev Page', rect.x, rect.y, rect.width, 'center');
             return;
         }
 
         if (item.type === 'close') {
-            this.drawText('閉じる', rect.x, rect.y, rect.width, 'center');
+            this.drawText('Close', rect.x, rect.y, rect.width, 'center');
             return;
         }
 

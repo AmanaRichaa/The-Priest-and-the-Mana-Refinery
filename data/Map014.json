@@ -1406,21 +1406,26 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "業務を開始しますか？"
-                            ]
+                                "Begin work?"
+                            ],
+                            "_original": "業務を開始しますか？"
                         },
                         {
                             "code": 102,
                             "indent": 0,
                             "parameters": [
                                 [
-                                    "はい",
-                                    "いいえ"
+                                    "Yes",
+                                    "No"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "はい",
+                                "いいえ"
                             ]
                         },
                         {
@@ -1793,15 +1798,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "お疲れ様です。"
-                            ]
+                                "Thank you for your hard work."
+                            ],
+                            "_original": "お疲れ様です。"
                         },
                         {
                             "code": 117,
@@ -1885,15 +1892,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "初日、お疲れ様でした。"
-                            ]
+                                "Thank you for all your hard work on your first day."
+                            ],
+                            "_original": "初日、お疲れ様でした。"
                         },
                         {
                             "code": 231,
@@ -1919,15 +1928,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "自室でゆっくり休んでくださいね。"
-                            ]
+                                "Please get some good rest in your room, okay?"
+                            ],
+                            "_original": "自室でゆっくり休んでくださいね。"
                         },
                         {
                             "code": 235,
@@ -2147,8 +2158,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "（…所長室に戻った…）"
-                            ]
+                                "(...I'm back in the Director's Office...)"
+                            ],
+                            "_original": "（…所長室に戻った…）"
                         },
                         {
                             "code": 231,
@@ -2174,15 +2186,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "初日、お疲れ様でした。"
-                            ]
+                                "Good work on your first day."
+                            ],
+                            "_original": "初日、お疲れ様でした。"
                         },
                         {
                             "code": 101,
@@ -2192,33 +2206,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…？どうかしましたか？"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                ""
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "いや、なんでもない…"
-                            ]
+                                "...? Is something wrong?"
+                            ],
+                            "_original": "…？どうかしましたか？"
                         },
                         {
                             "code": 101,
@@ -2235,8 +2233,28 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "（さっきのは一体…）"
+                                "No, it's nothing..."
+                            ],
+                            "_original": "いや、なんでもない…"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                ""
                             ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "(What on earth was that just now...?)"
+                            ],
+                            "_original": "（さっきのは一体…）"
                         },
                         {
                             "code": 231,
@@ -2262,15 +2280,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…初日だから、色々お疲れですよね…すみません"
-                            ]
+                                "...It's your first day, so you must be worn out in all sorts\nof ways... I'm sorry."
+                            ],
+                            "_original": "…初日だから、色々お疲れですよね…すみません"
                         },
                         {
                             "code": 101,
@@ -2287,8 +2307,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "い、いや、大丈夫だよ…！"
-                            ]
+                                "N-no, I'm fine...!"
+                            ],
+                            "_original": "い、いや、大丈夫だよ…！"
                         },
                         {
                             "code": 231,
@@ -2314,22 +2335,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…そうですか。お部屋も用意してありますので、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "そちらでお休みください。"
-                            ]
+                                "...I see. A room has been prepared for you as well, so\nplease get some rest there."
+                            ],
+                            "_original": "…そうですか。お部屋も用意してありますので、\nそちらでお休みください。"
                         },
                         {
                             "code": 101,
@@ -2346,8 +2362,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ありがとう、そうさせてもらうよ。"
-                            ]
+                                "Thanks, I'll do that."
+                            ],
+                            "_original": "ありがとう、そうさせてもらうよ。"
                         },
                         {
                             "code": 235,
@@ -2383,15 +2400,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "チュートリアル含めた内容は、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "「メニュー」→「ヘルプ」から確認できます。"
-                            ]
+                                "Tutorials and other information can be viewed from \"Menu\" →\n\"Help\"."
+                            ],
+                            "_original": "チュートリアル含めた内容は、\n「メニュー」→「ヘルプ」から確認できます。"
                         },
                         {
                             "code": 101,
@@ -2408,15 +2419,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "精製作業を進めた淫魔も"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "「メニュー」→「淫魔目録」より確認できます。"
-                            ]
+                                "Succubi you've done Refining Work on can also be viewed from\n\"Menu\" → \"Succubus Compendium\"."
+                            ],
+                            "_original": "精製作業を進めた淫魔も\n「メニュー」→「淫魔目録」より確認できます。"
                         },
                         {
                             "code": 221,
@@ -2838,8 +2843,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "それで、伝えたいことって？"
-                            ]
+                                "So, what did you want to tell me?"
+                            ],
+                            "_original": "それで、伝えたいことって？"
                         },
                         {
                             "code": 101,
@@ -2849,15 +2855,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "はい。２点あります。"
-                            ]
+                                "Yes. There are two things."
+                            ],
+                            "_original": "はい。２点あります。"
                         },
                         {
                             "code": 101,
@@ -2867,147 +2875,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "１点目が、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "本日から精製業務にあたって頂く淫魔が一体ずつ増えます。"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                ""
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "…ということは、今日はセラ含めて2人になるってこと？"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "セラ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "はい。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "ただ、そうなると、\\N[1]さんだけでは手が回りませんので、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "精製部屋の数だけ従業員さんを雇うことができます。"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "セラ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "もちろん、お一人で作業してもらっても大丈夫ですが、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "従業員さんを雇うことでデメリットは特にありません。"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "セラ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "唯一挙げるとすれば、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "従業員は\\N[1]さんの指示で動きますので、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "その分、従業員さん達の状況を把握が必要になりますね。"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "セラ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "雇う場合は、私に話しかけてくださいね。"
-                            ]
+                                "First, starting today, the number of succubi assigned to\nrefining duty will increase by one at a time."
+                            ],
+                            "_original": "１点目が、\n本日から精製業務にあたって頂く淫魔が一体ずつ増えます。"
                         },
                         {
                             "code": 101,
@@ -3024,8 +2902,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "分かった。"
-                            ]
+                                "...So that means today there'll be two, including you, Sera?"
+                            ],
+                            "_original": "…ということは、今日はセラ含めて2人になるってこと？"
                         },
                         {
                             "code": 101,
@@ -3035,29 +2914,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "また、私の方で、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "状態異常の回復や、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "淫魔との各種記憶を消去することができます。"
-                            ]
+                                "Yes. However, that would be more than you could handle on\nyour own, \\N[1]-san, so you'll be able to hire as many employees\nas there are Refining Rooms."
+                            ],
+                            "_original": "はい。\nただ、そうなると、\\N[1]さんだけでは手が回りませんので、\n精製部屋の数だけ従業員さんを雇うことができます。"
                         },
                         {
                             "code": 101,
@@ -3067,15 +2934,17 @@
                                 0,
                                 0,
                                 2,
-                                ""
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "記憶の消去？"
-                            ]
+                                "Of course, it's perfectly fine to do the work by yourself,\nbut there's no real downside to hiring employees."
+                            ],
+                            "_original": "もちろん、お一人で作業してもらっても大丈夫ですが、\n従業員さんを雇うことでデメリットは特にありません。"
                         },
                         {
                             "code": 101,
@@ -3085,22 +2954,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "はい。精製作業中に淫魔に射精してしまうと、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "次回以降、その淫魔からの誘惑に抗いにくくなってしまいます。"
-                            ]
+                                "If I had to name one, the employees will act on your\ninstructions, \\N[1]-san, so you'll need to keep track of how\nthey're doing."
+                            ],
+                            "_original": "唯一挙げるとすれば、\n従業員は\\N[1]さんの指示で動きますので、\nその分、従業員さん達の状況を把握が必要になりますね。"
                         },
                         {
                             "code": 101,
@@ -3110,47 +2974,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "そうなってしまったときに、負けた記憶を消すことができます。"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "セラ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "また、淫魔の中には、精製作業した回数に応じて、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "力を増してしまう者もいますので、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "そういった淫魔への対抗策でもあります。"
-                            ]
+                                "If you'd like to hire someone, please come talk to me."
+                            ],
+                            "_original": "雇う場合は、私に話しかけてくださいね。"
                         },
                         {
                             "code": 101,
@@ -3167,8 +3001,29 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "なるほど…"
-                            ]
+                                "Got it."
+                            ],
+                            "_original": "分かった。"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Sera"
+                            ],
+                            "_original": "セラ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "Also, I can cure status ailments and erase various memories\nrelated to the succubi."
+                            ],
+                            "_original": "また、私の方で、\n状態異常の回復や、\n淫魔との各種記憶を消去することができます。"
                         },
                         {
                             "code": 101,
@@ -3185,8 +3040,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "（基本は、状態異常や記憶はない方が安心かな。）"
-                            ]
+                                "Erase memories?"
+                            ],
+                            "_original": "記憶の消去？"
                         },
                         {
                             "code": 101,
@@ -3196,22 +3052,57 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "以上になります。"
-                            ]
+                                "Yes. If you ejaculate for a succubus during Refining Work,\nit becomes harder to resist that succubus's temptation from\nthen on."
+                            ],
+                            "_original": "はい。精製作業中に淫魔に射精してしまうと、\n次回以降、その淫魔からの誘惑に抗いにくくなってしまいます。"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "とりあえず、いろいろと試してみることをおススメします。"
-                            ]
+                                "When that happens, I can erase the memory of your defeat."
+                            ],
+                            "_original": "そうなってしまったときに、負けた記憶を消すことができます。"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Sera"
+                            ],
+                            "_original": "セラ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "Also, some succubi grow stronger depending on how many times\nRefining Work has been done with them, so this serves as a\ncountermeasure against them as well."
+                            ],
+                            "_original": "また、淫魔の中には、精製作業した回数に応じて、\n力を増してしまう者もいますので、\nそういった淫魔への対抗策でもあります。"
                         },
                         {
                             "code": 101,
@@ -3228,8 +3119,67 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "分かった。ありがとう。"
+                                "I see..."
+                            ],
+                            "_original": "なるほど…"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                ""
                             ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "(Generally, I'd feel safer without any status ailments or\nmemories.)"
+                            ],
+                            "_original": "（基本は、状態異常や記憶はない方が安心かな。）"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Sera"
+                            ],
+                            "_original": "セラ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "That's all. For now, I recommend trying out various things."
+                            ],
+                            "_original": "以上になります。\nとりあえず、いろいろと試してみることをおススメします。"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                ""
+                            ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "Got it. Thanks."
+                            ],
+                            "_original": "分かった。ありがとう。"
                         },
                         {
                             "code": 221,

@@ -1086,8 +1086,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "どこへ向かいますか？"
-                            ]
+                                "Where would you like to go?"
+                            ],
+                            "_original": "どこへ向かいますか？"
                         },
                         {
                             "code": 111,
@@ -1115,14 +1116,19 @@
                             "indent": 3,
                             "parameters": [
                                 [
-                                    "所長室",
-                                    "休憩室",
-                                    "セラの部屋"
+                                    "Director's Office",
+                                    "Break Room",
+                                    "Sera's Room"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "所長室",
+                                "休憩室",
+                                "セラの部屋"
                             ]
                         },
                         {
@@ -1790,13 +1796,17 @@
                             "indent": 3,
                             "parameters": [
                                 [
-                                    "所長室",
-                                    "休憩室"
+                                    "Director's Office",
+                                    "Break Room"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "所長室",
+                                "休憩室"
                             ]
                         },
                         {
@@ -2439,13 +2449,17 @@
                             "indent": 2,
                             "parameters": [
                                 [
-                                    "所長室",
-                                    "休憩室"
+                                    "Director's Office",
+                                    "Break Room"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "所長室",
+                                "休憩室"
                             ]
                         },
                         {
@@ -3104,21 +3118,26 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "どこへ向かいますか？"
-                            ]
+                                "Where would you like to go?"
+                            ],
+                            "_original": "どこへ向かいますか？"
                         },
                         {
                             "code": 102,
                             "indent": 1,
                             "parameters": [
                                 [
-                                    "所長室",
-                                    "休憩室"
+                                    "Director's Office",
+                                    "Break Room"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "所長室",
+                                "休憩室"
                             ]
                         },
                         {
@@ -3887,8 +3906,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "どこへ向かいますか？"
-                            ]
+                                "Where would you like to go?"
+                            ],
+                            "_original": "どこへ向かいますか？"
                         },
                         {
                             "code": 111,
@@ -3916,14 +3936,19 @@
                             "indent": 3,
                             "parameters": [
                                 [
-                                    "所長室",
-                                    "休憩室",
-                                    "セラの部屋"
+                                    "Director's Office",
+                                    "Break Room",
+                                    "Sera's Room"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "所長室",
+                                "休憩室",
+                                "セラの部屋"
                             ]
                         },
                         {
@@ -4591,13 +4616,17 @@
                             "indent": 3,
                             "parameters": [
                                 [
-                                    "所長室",
-                                    "休憩室"
+                                    "Director's Office",
+                                    "Break Room"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "所長室",
+                                "休憩室"
                             ]
                         },
                         {
@@ -5240,13 +5269,17 @@
                             "indent": 2,
                             "parameters": [
                                 [
-                                    "所長室",
-                                    "休憩室"
+                                    "Director's Office",
+                                    "Break Room"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "所長室",
+                                "休憩室"
                             ]
                         },
                         {
@@ -5905,21 +5938,26 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "どこへ向かいますか？"
-                            ]
+                                "Where would you like to go?"
+                            ],
+                            "_original": "どこへ向かいますか？"
                         },
                         {
                             "code": 102,
                             "indent": 1,
                             "parameters": [
                                 [
-                                    "所長室",
-                                    "休憩室"
+                                    "Director's Office",
+                                    "Break Room"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "所長室",
+                                "休憩室"
                             ]
                         },
                         {
@@ -6694,8 +6732,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "どこへ向かいますか？"
-                            ]
+                                "Where would you like to go?"
+                            ],
+                            "_original": "どこへ向かいますか？"
                         },
                         {
                             "code": 111,
@@ -6723,14 +6762,19 @@
                             "indent": 3,
                             "parameters": [
                                 [
-                                    "所長室",
-                                    "休憩室",
-                                    "セラの部屋"
+                                    "Director's Office",
+                                    "Break Room",
+                                    "Sera's Room"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "所長室",
+                                "休憩室",
+                                "セラの部屋"
                             ]
                         },
                         {
@@ -7398,13 +7442,17 @@
                             "indent": 3,
                             "parameters": [
                                 [
-                                    "所長室",
-                                    "休憩室"
+                                    "Director's Office",
+                                    "Break Room"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "所長室",
+                                "休憩室"
                             ]
                         },
                         {
@@ -8047,13 +8095,17 @@
                             "indent": 2,
                             "parameters": [
                                 [
-                                    "所長室",
-                                    "休憩室"
+                                    "Director's Office",
+                                    "Break Room"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "所長室",
+                                "休憩室"
                             ]
                         },
                         {
@@ -8712,21 +8764,26 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "どこへ向かいますか？"
-                            ]
+                                "Where would you like to go?"
+                            ],
+                            "_original": "どこへ向かいますか？"
                         },
                         {
                             "code": 102,
                             "indent": 1,
                             "parameters": [
                                 [
-                                    "所長室",
-                                    "休憩室"
+                                    "Director's Office",
+                                    "Break Room"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "所長室",
+                                "休憩室"
                             ]
                         },
                         {
@@ -9460,8 +9517,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "どこへ向かいますか？"
-                            ]
+                                "Where would you like to go?"
+                            ],
+                            "_original": "どこへ向かいますか？"
                         },
                         {
                             "code": 111,
@@ -9489,14 +9547,19 @@
                             "indent": 3,
                             "parameters": [
                                 [
-                                    "所長室",
-                                    "休憩室",
-                                    "セラの部屋"
+                                    "Director's Office",
+                                    "Break Room",
+                                    "Sera's Room"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "所長室",
+                                "休憩室",
+                                "セラの部屋"
                             ]
                         },
                         {
@@ -10164,13 +10227,17 @@
                             "indent": 3,
                             "parameters": [
                                 [
-                                    "所長室",
-                                    "休憩室"
+                                    "Director's Office",
+                                    "Break Room"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "所長室",
+                                "休憩室"
                             ]
                         },
                         {
@@ -10813,13 +10880,17 @@
                             "indent": 2,
                             "parameters": [
                                 [
-                                    "所長室",
-                                    "休憩室"
+                                    "Director's Office",
+                                    "Break Room"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "所長室",
+                                "休憩室"
                             ]
                         },
                         {
@@ -11478,21 +11549,26 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "どこへ向かいますか？"
-                            ]
+                                "Where would you like to go?"
+                            ],
+                            "_original": "どこへ向かいますか？"
                         },
                         {
                             "code": 102,
                             "indent": 1,
                             "parameters": [
                                 [
-                                    "所長室",
-                                    "休憩室"
+                                    "Director's Office",
+                                    "Break Room"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "所長室",
+                                "休憩室"
                             ]
                         },
                         {
@@ -12158,8 +12234,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "どこへ向かいますか？"
-                            ]
+                                "Where would you like to go?"
+                            ],
+                            "_original": "どこへ向かいますか？"
                         },
                         {
                             "code": 111,
@@ -12187,14 +12264,19 @@
                             "indent": 3,
                             "parameters": [
                                 [
-                                    "所長室",
-                                    "休憩室",
-                                    "セラの部屋"
+                                    "Director's Office",
+                                    "Break Room",
+                                    "Sera's Room"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "所長室",
+                                "休憩室",
+                                "セラの部屋"
                             ]
                         },
                         {
@@ -12862,13 +12944,17 @@
                             "indent": 3,
                             "parameters": [
                                 [
-                                    "所長室",
-                                    "休憩室"
+                                    "Director's Office",
+                                    "Break Room"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "所長室",
+                                "休憩室"
                             ]
                         },
                         {
@@ -13511,13 +13597,17 @@
                             "indent": 2,
                             "parameters": [
                                 [
-                                    "所長室",
-                                    "休憩室"
+                                    "Director's Office",
+                                    "Break Room"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "所長室",
+                                "休憩室"
                             ]
                         },
                         {
@@ -14176,21 +14266,26 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "どこへ向かいますか？"
-                            ]
+                                "Where would you like to go?"
+                            ],
+                            "_original": "どこへ向かいますか？"
                         },
                         {
                             "code": 102,
                             "indent": 1,
                             "parameters": [
                                 [
-                                    "所長室",
-                                    "休憩室"
+                                    "Director's Office",
+                                    "Break Room"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "所長室",
+                                "休憩室"
                             ]
                         },
                         {
@@ -14847,21 +14942,26 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "どこへ向かいますか？"
-                            ]
+                                "Where would you like to go?"
+                            ],
+                            "_original": "どこへ向かいますか？"
                         },
                         {
                             "code": 102,
                             "indent": 0,
                             "parameters": [
                                 [
-                                    "所長室",
-                                    "休憩室"
+                                    "Director's Office",
+                                    "Break Room"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "所長室",
+                                "休憩室"
                             ]
                         },
                         {
@@ -15518,21 +15618,26 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "1日を終了しますか？"
-                            ]
+                                "End the day?"
+                            ],
+                            "_original": "1日を終了しますか？"
                         },
                         {
                             "code": 102,
                             "indent": 1,
                             "parameters": [
                                 [
-                                    "はい",
-                                    "いいえ"
+                                    "Yes",
+                                    "No"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "はい",
+                                "いいえ"
                             ]
                         },
                         {
@@ -15587,21 +15692,26 @@
                             "code": 401,
                             "indent": 4,
                             "parameters": [
-                                "探索し忘れはありませんか？"
-                            ]
+                                "Is there anywhere you forgot to explore?"
+                            ],
+                            "_original": "探索し忘れはありませんか？"
                         },
                         {
                             "code": 102,
                             "indent": 4,
                             "parameters": [
                                 [
-                                    "もう少し探索する",
-                                    "大丈夫"
+                                    "Explore a little more",
+                                    "I'm done"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "もう少し探索する",
+                                "大丈夫"
                             ]
                         },
                         {
@@ -15824,21 +15934,26 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "1日を終了しますか？"
-                            ]
+                                "End the day?"
+                            ],
+                            "_original": "1日を終了しますか？"
                         },
                         {
                             "code": 102,
                             "indent": 1,
                             "parameters": [
                                 [
-                                    "はい",
-                                    "いいえ"
+                                    "Yes",
+                                    "No"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "はい",
+                                "いいえ"
                             ]
                         },
                         {
@@ -16112,8 +16227,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\{※注意"
-                            ]
+                                "\\{※Caution"
+                            ],
+                            "_original": "\\{※注意"
                         },
                         {
                             "code": 101,
@@ -16130,15 +16246,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ここで取得できる武器や防具はバランスブレイカーです。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "使用される際はご注意ください。"
-                            ]
+                                "The weapons and armor obtainable here are game-breaking.\nPlease use them with care."
+                            ],
+                            "_original": "ここで取得できる武器や防具はバランスブレイカーです。\n使用される際はご注意ください。"
                         },
                         {
                             "code": 101,
@@ -16155,21 +16265,26 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "最強武器、防具を所持しますか？"
-                            ]
+                                "Take the Ultimate Weapon and armor?"
+                            ],
+                            "_original": "最強武器、防具を所持しますか？"
                         },
                         {
                             "code": 102,
                             "indent": 0,
                             "parameters": [
                                 [
-                                    "はい",
-                                    "いいえ"
+                                    "Yes",
+                                    "No"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "はい",
+                                "いいえ"
                             ]
                         },
                         {
@@ -16389,22 +16504,28 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "資料がある。どれか読みますか？"
-                            ]
+                                "There are some documents here. Read one?"
+                            ],
+                            "_original": "資料がある。どれか読みますか？"
                         },
                         {
                             "code": 102,
                             "indent": 0,
                             "parameters": [
                                 [
-                                    "魔力精製所について",
-                                    "淫魔について",
-                                    "やっぱりやめる"
+                                    "About the Mana Refinery",
+                                    "About Succubi",
+                                    "Never mind"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "魔力精製所について",
+                                "淫魔について",
+                                "やっぱりやめる"
                             ]
                         },
                         {
@@ -16442,15 +16563,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "魔力精製所はロセリア教会によって管理されている。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "魔力供給機関である。"
-                            ]
+                                "The Mana Refineries are managed by the Roselia Church. They\nare institutions that supply magic power."
+                            ],
+                            "_original": "魔力精製所はロセリア教会によって管理されている。\n魔力供給機関である。"
                         },
                         {
                             "code": 250,
@@ -16479,22 +16594,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "魔力により、世界は大きく発展してきた。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "だが、生活水準が上がるに連れて、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "より多くの魔力が必要になってきた。"
-                            ]
+                                "Magic power has allowed the world to develop greatly.\nHowever, as living standards rose, ever greater amounts of\nmagic power came to be needed."
+                            ],
+                            "_original": "魔力により、世界は大きく発展してきた。\nだが、生活水準が上がるに連れて、\nより多くの魔力が必要になってきた。"
                         },
                         {
                             "code": 250,
@@ -16523,22 +16625,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "そのため、ロセリア教会が主導となり、魔力精製所を建設。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "全世界に向けて魔力を供給し、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "全世界のインフラの中心になっている。"
-                            ]
+                                "For that reason, the Roselia Church took the lead in\nbuilding Mana Refineries. They supply magic power to the\nentire world and have become the center of its\ninfrastructure."
+                            ],
+                            "_original": "そのため、ロセリア教会が主導となり、魔力精製所を建設。\n全世界に向けて魔力を供給し、\n全世界のインフラの中心になっている。"
                         },
                         {
                             "code": 250,
@@ -16567,22 +16656,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "魔力精製所から共有される魔力は無償で提供されている。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "維持費や建設費などが,どこから出ているか、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "上層部にしか分からない。"
-                            ]
+                                "The magic power distributed by the Mana Refineries is\nprovided free of charge. Only the upper echelons know where\nthe funds for maintenance and construction come from."
+                            ],
+                            "_original": "魔力精製所から共有される魔力は無償で提供されている。\n維持費や建設費などが,どこから出ているか、\n上層部にしか分からない。"
                         },
                         {
                             "code": 250,
@@ -16611,15 +16687,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "魔力精製所は非常に重要な施設のため、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "外部からの侵入を防ぐシステムもこの世界随一の技術を使用。"
-                            ]
+                                "Because the Mana Refineries are extremely important\nfacilities, their systems for preventing outside intrusion\nuse the most advanced technology in the world."
+                            ],
+                            "_original": "魔力精製所は非常に重要な施設のため、\n外部からの侵入を防ぐシステムもこの世界随一の技術を使用。"
                         },
                         {
                             "code": 250,
@@ -16648,15 +16718,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "また隠ぺい魔法で、 並みの魔法使いでは発見することすらできず、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "極大魔法でも傷一つ付かない。"
-                            ]
+                                "Concealment magic also keeps them from being discovered by\nany ordinary mage, and not even the mightiest spells can\nleave a scratch on them."
+                            ],
+                            "_original": "また隠ぺい魔法で、 並みの魔法使いでは発見することすらできず、\n極大魔法でも傷一つ付かない。"
                         },
                         {
                             "code": 250,
@@ -16685,22 +16749,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "特殊な結界も張られていて、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "ロセリア教会の人間でも、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "中の人間に遠くから干渉することは難しい。"
-                            ]
+                                "A special barrier is also in place, making it difficult even\nfor members of the Roselia Church to interfere with those\ninside from afar."
+                            ],
+                            "_original": "特殊な結界も張られていて、\nロセリア教会の人間でも、\n中の人間に遠くから干渉することは難しい。"
                         },
                         {
                             "code": 250,
@@ -16729,15 +16780,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "従業員は誰でもなれるわけではなく、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "ロセリア教会で選抜された者だけが、働くことを許される。"
-                            ]
+                                "Not just anyone can become an employee; only those selected\nby the Roselia Church are permitted to work there."
+                            ],
+                            "_original": "従業員は誰でもなれるわけではなく、\nロセリア教会で選抜された者だけが、働くことを許される。"
                         },
                         {
                             "code": 250,
@@ -16766,15 +16811,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "それは、精製所に存在する淫魔たちの管理は、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "並みの精神力の者では耐えられないため。"
-                            ]
+                                "This is because managing the succubi housed in the Refinery\nis more than a person of ordinary mental fortitude can\nendure."
+                            ],
+                            "_original": "それは、精製所に存在する淫魔たちの管理は、\n並みの精神力の者では耐えられないため。"
                         },
                         {
                             "code": 250,
@@ -16803,15 +16842,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "そのため、優秀な人材の補充が行われ、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "不適合な人材は教会に送り返される。"
-                            ]
+                                "Therefore, capable personnel are continually brought in, and\nthose found unsuitable are sent back to the Church."
+                            ],
+                            "_original": "そのため、優秀な人材の補充が行われ、\n不適合な人材は教会に送り返される。"
                         },
                         {
                             "code": 250,
@@ -16840,15 +16873,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "従業員も同じ施設で長く働くのではなく、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "一定期間後に、上層部が決めた場所で働く。"
-                            ]
+                                "Employees also do not work at the same facility for long;\nafter a set period, they are reassigned to locations decided\nby the upper echelons."
+                            ],
+                            "_original": "従業員も同じ施設で長く働くのではなく、\n一定期間後に、上層部が決めた場所で働く。"
                         },
                         {
                             "code": 250,
@@ -16877,8 +16904,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "魔力精製所は大きさに差があれど、数にしては現在数十ほどある。"
-                            ]
+                                "Though they vary in size, there are currently several dozen\nMana Refineries in existence."
+                            ],
+                            "_original": "魔力精製所は大きさに差があれど、数にしては現在数十ほどある。"
                         },
                         {
                             "code": 250,
@@ -16907,8 +16935,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "ここが最古の魔力精製所である。"
-                            ]
+                                "This is the oldest Mana Refinery."
+                            ],
+                            "_original": "ここが最古の魔力精製所である。"
                         },
                         {
                             "code": 0,
@@ -16950,8 +16979,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "淫魔について"
-                            ]
+                                "About Succubi"
+                            ],
+                            "_original": "淫魔について"
                         },
                         {
                             "code": 250,
@@ -16980,8 +17010,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "淫魔は、様々な種族から突然変異したものたちの総称。"
-                            ]
+                                "\"Succubus\" is a collective term for those who have mutated\nfrom various races."
+                            ],
+                            "_original": "淫魔は、様々な種族から突然変異したものたちの総称。"
                         },
                         {
                             "code": 250,
@@ -17010,15 +17041,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "ここ数年でかなり数も増えてきていて、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "当初は珍しかったが、今は当たり前のように存在する種族。"
-                            ]
+                                "Their numbers have grown considerably over the past few\nyears. Once rare, they are now a race that exists as a\nmatter of course."
+                            ],
+                            "_original": "ここ数年でかなり数も増えてきていて、\n当初は珍しかったが、今は当たり前のように存在する種族。"
                         },
                         {
                             "code": 250,
@@ -17047,8 +17072,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "ただ種族によっては淫魔を忌み嫌う者たちもいる。"
-                            ]
+                                "However, some races loathe succubi."
+                            ],
+                            "_original": "ただ種族によっては淫魔を忌み嫌う者たちもいる。"
                         },
                         {
                             "code": 250,
@@ -17077,15 +17103,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "そのため、ロセリア教会は淫魔の保護も積極的に行い、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "協力関係を築いている淫魔も多い。"
-                            ]
+                                "For that reason, the Roselia Church actively protects\nsuccubi, and many succubi have formed cooperative\nrelationships with it."
+                            ],
+                            "_original": "そのため、ロセリア教会は淫魔の保護も積極的に行い、\n協力関係を築いている淫魔も多い。"
                         },
                         {
                             "code": 250,
@@ -17114,22 +17134,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "突然変異と言っても、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "姿形が劇的に変わる者は少なく、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "以下の特徴が追加され者が多い。"
-                            ]
+                                "Despite being called a mutation, few undergo dramatic\nchanges in appearance; most simply gain the following\ntraits."
+                            ],
+                            "_original": "突然変異と言っても、\n姿形が劇的に変わる者は少なく、\n以下の特徴が追加され者が多い。"
                         },
                         {
                             "code": 250,
@@ -17158,15 +17165,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "特徴1"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "・精が好物になる。"
-                            ]
+                                "Trait 1: They develop a craving for vital essence."
+                            ],
+                            "_original": "特徴1\n・精が好物になる。"
                         },
                         {
                             "code": 250,
@@ -17195,15 +17196,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "特に人族の精が大好物になり、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "長時間、淫魔と人族を接触させることは危険。"
-                            ]
+                                "They particularly crave the essence of Humans, so prolonged\ncontact between succubi and Humans is dangerous."
+                            ],
+                            "_original": "特に人族の精が大好物になり、\n長時間、淫魔と人族を接触させることは危険。"
                         },
                         {
                             "code": 250,
@@ -17232,15 +17227,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "長時間接触させると、正気を失ってしまう者もいるため、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "精製所での淫魔との接触は精製業務内のみに制限している。"
-                            ]
+                                "Since some people lose their sanity after prolonged contact,\ncontact with succubi at the Refinery is restricted to\nrefining duties only."
+                            ],
+                            "_original": "長時間接触させると、正気を失ってしまう者もいるため、\n精製所での淫魔との接触は精製業務内のみに制限している。"
                         },
                         {
                             "code": 250,
@@ -17269,15 +17258,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "教会に認められた淫魔のみ、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "施設内でも活動が認められている。"
-                            ]
+                                "Only succubi recognized by the Church are permitted to move\nabout within the facility."
+                            ],
+                            "_original": "教会に認められた淫魔のみ、\n施設内でも活動が認められている。"
                         },
                         {
                             "code": 101,
@@ -17294,8 +17277,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "（セラも教会の正式な書類を持っていた。）"
-                            ]
+                                "(Sera also had official Church documents.)"
+                            ],
+                            "_original": "（セラも教会の正式な書類を持っていた。）"
                         },
                         {
                             "code": 250,
@@ -17324,22 +17308,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "今までの食事も可能で、精を取らなくても生きていける。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "また恋愛感情ともつながりがあるようで、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "好きな相手ならなおさら精を奪いたくなるようだ。"
-                            ]
+                                "They can still eat ordinary food and can live without taking\nessence. It also seems to be tied to romantic feelings; they\napparently want to drain essence all the more from someone\nthey love."
+                            ],
+                            "_original": "今までの食事も可能で、精を取らなくても生きていける。\nまた恋愛感情ともつながりがあるようで、\n好きな相手ならなおさら精を奪いたくなるようだ。"
                         },
                         {
                             "code": 250,
@@ -17368,15 +17339,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "特徴2"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "・淫気が使えるようになる。"
-                            ]
+                                "Trait 2: They gain the ability to use Lust Miasma."
+                            ],
+                            "_original": "特徴2\n・淫気が使えるようになる。"
                         },
                         {
                             "code": 250,
@@ -17405,15 +17370,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "淫魔は淫気という特殊な気を扱うことが出来るようになる。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "淫気を使用して様々な能力が使用できるようになる。"
-                            ]
+                                "Succubi become able to wield a special energy called Lust\nMiasma. Using Lust Miasma, they can employ a variety of\nabilities."
+                            ],
+                            "_original": "淫魔は淫気という特殊な気を扱うことが出来るようになる。\n淫気を使用して様々な能力が使用できるようになる。"
                         },
                         {
                             "code": 250,
@@ -17442,15 +17401,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "魅了や幻覚みせるなどの精神系のものから、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "身体的特徴を変化させることができるなど、能力は様々。"
-                            ]
+                                "Their abilities vary widely, from mental ones like charm and\nillusions to altering their physical features."
+                            ],
+                            "_original": "魅了や幻覚みせるなどの精神系のものから、\n身体的特徴を変化させることができるなど、能力は様々。"
                         },
                         {
                             "code": 250,
@@ -17479,8 +17432,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "そのため、見た目だけで、淫魔と判断することは難しい。"
-                            ]
+                                "For that reason, it is difficult to identify a succubus by\nappearance alone."
+                            ],
+                            "_original": "そのため、見た目だけで、淫魔と判断することは難しい。"
                         },
                         {
                             "code": 250,
@@ -17509,22 +17463,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "淫気は少量であれば問題ないが、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "大量に浴びてしまうと、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "それだけで相手を射精させる事もできてしまう。"
-                            ]
+                                "Small amounts of Lust Miasma are harmless, but being exposed\nto a large amount can be enough on its own to make someone\nejaculate."
+                            ],
+                            "_original": "淫気は少量であれば問題ないが、\n大量に浴びてしまうと、\nそれだけで相手を射精させる事もできてしまう。"
                         },
                         {
                             "code": 250,
@@ -17553,15 +17494,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "その反面、少量の淫気で大量の魔力を作ることができるため、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "魔力精製所で活用されることになった。"
-                            ]
+                                "On the other hand, a small amount of Lust Miasma can produce\na large amount of magic power, which is why it came to be\nused in the Mana Refineries."
+                            ],
+                            "_original": "その反面、少量の淫気で大量の魔力を作ることができるため、\n魔力精製所で活用されることになった。"
                         },
                         {
                             "code": 115,
@@ -17671,8 +17606,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ここは回想部屋になります。"
-                            ]
+                                "This is the Recollection Room."
+                            ],
+                            "_original": "ここは回想部屋になります。"
                         },
                         {
                             "code": 101,
@@ -17689,15 +17625,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "回想部屋に入ると、出ることはできません。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "セーブを分けることをおススメします。"
-                            ]
+                                "Once you enter the Recollection Room, you cannot leave. We\nrecommend using a separate save file."
+                            ],
+                            "_original": "回想部屋に入ると、出ることはできません。\nセーブを分けることをおススメします。"
                         },
                         {
                             "code": 101,
@@ -17714,15 +17644,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "また、一部イベントは本編でしか見る事ができません。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "ご了承ください。"
-                            ]
+                                "Also, some events can only be viewed in the main story.\nThank you for your understanding."
+                            ],
+                            "_original": "また、一部イベントは本編でしか見る事ができません。\nご了承ください。"
                         },
                         {
                             "code": 101,
@@ -17739,15 +17663,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "イベントが全て解放されますので、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "ネタバレにもご注意ください。"
-                            ]
+                                "All events will be unlocked, so please beware of spoilers."
+                            ],
+                            "_original": "イベントが全て解放されますので、\nネタバレにもご注意ください。"
                         },
                         {
                             "code": 101,
@@ -17764,21 +17682,26 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "回想部屋に入りますか？"
-                            ]
+                                "Enter the Recollection Room?"
+                            ],
+                            "_original": "回想部屋に入りますか？"
                         },
                         {
                             "code": 102,
                             "indent": 0,
                             "parameters": [
                                 [
-                                    "はい",
-                                    "いいえ"
+                                    "Yes",
+                                    "No"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "はい",
+                                "いいえ"
                             ]
                         },
                         {

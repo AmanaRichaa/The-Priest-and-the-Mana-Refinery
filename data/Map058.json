@@ -1422,15 +1422,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                ""
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "清楚な装いに形なき身。お淑やかな微笑みは甘い吐息と共に"
-                            ]
+                                "A demure guise upon a formless body. A ladylike smile,\ncarried on a sweet sigh"
+                            ],
+                            "_original": "\n清楚な装いに形なき身。お淑やかな微笑みは甘い吐息と共に"
                         },
                         {
                             "code": 117,
@@ -1567,8 +1561,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…………て……"
-                            ]
+                                "............ke......"
+                            ],
+                            "_original": "…………て……"
                         },
                         {
                             "code": 213,
@@ -1594,8 +1589,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "今、声が聞こえた…！？"
-                            ]
+                                "Just now, I heard a voice...!?"
+                            ],
+                            "_original": "今、声が聞こえた…！？"
                         },
                         {
                             "code": 101,
@@ -1612,8 +1608,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "誰？君は一体…？"
-                            ]
+                                "Who's there? Who are you...?"
+                            ],
+                            "_original": "誰？君は一体…？"
                         },
                         {
                             "code": 221,
@@ -1656,8 +1653,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "……………つ……て…"
-                            ]
+                                "...............tsu......te..."
+                            ],
+                            "_original": "……………つ……て…"
                         },
                         {
                             "code": 101,
@@ -1674,8 +1672,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ごめん、聞こえない！"
-                            ]
+                                "Sorry, I can't hear you!"
+                            ],
+                            "_original": "ごめん、聞こえない！"
                         },
                         {
                             "code": 235,
@@ -1708,8 +1707,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "（何も聞こえなくなってしまった…）"
-                            ]
+                                "(I can't hear anything anymore...)"
+                            ],
+                            "_original": "（何も聞こえなくなってしまった…）"
                         },
                         {
                             "code": 101,
@@ -1726,8 +1726,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "（…一体…誰の声、なんだ…？）"
-                            ]
+                                "(...Whose voice... was that...?)"
+                            ],
+                            "_original": "（…一体…誰の声、なんだ…？）"
                         },
                         {
                             "code": 101,
@@ -1744,8 +1745,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "（…何かを伝えようとしている…？）"
-                            ]
+                                "(...Is someone trying to tell me something...?)"
+                            ],
+                            "_original": "（…何かを伝えようとしている…？）"
                         },
                         {
                             "code": 213,

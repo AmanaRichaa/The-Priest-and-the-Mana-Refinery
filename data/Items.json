@@ -11,7 +11,7 @@
             "type": 0,
             "variance": 20
         },
-        "description": "状態異常：『口に弱い』を解除する。",
+        "description": "Status Ailment: Removes \"Weak to Mouths\".",
         "effects": [
             {
                 "code": 22,
@@ -23,7 +23,7 @@
         "hitType": 0,
         "iconIndex": 0,
         "itypeId": 1,
-        "name": "【口】小解除薬",
+        "name": "[Mouth]Minor Remedy",
         "note": "",
         "occasion": 0,
         "price": 0,
@@ -31,7 +31,11 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "【口】小解除薬",
+            "description": "状態異常：『口に弱い』を解除する。"
+        }
     },
     {
         "id": 2,
@@ -44,7 +48,7 @@
             "type": 0,
             "variance": 20
         },
-        "description": "状態異常：『口に弱い』・『口に夢中』を解除する。",
+        "description": "Status Ailment: Removes \"Weak to Mouths\" and \"Hooked on Mouths\".",
         "effects": [
             {
                 "code": 22,
@@ -62,7 +66,7 @@
         "hitType": 0,
         "iconIndex": 0,
         "itypeId": 1,
-        "name": "【口】中解除薬",
+        "name": "[Mouth]Moderate Remedy",
         "note": "",
         "occasion": 0,
         "price": 0,
@@ -70,7 +74,11 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "【口】中解除薬",
+            "description": "状態異常：『口に弱い』・『口に夢中』を解除する。"
+        }
     },
     {
         "id": 3,
@@ -83,7 +91,7 @@
             "type": 0,
             "variance": 20
         },
-        "description": "状態異常：『口に弱い』・『口に夢中』・『口依存♡』を解除する。",
+        "description": "Status Ailment: Removes \"Weak to Mouths\", \"Hooked on Mouths\", and \"Mouth Addict♡\".",
         "effects": [
             {
                 "code": 22,
@@ -107,7 +115,7 @@
         "hitType": 0,
         "iconIndex": 0,
         "itypeId": 1,
-        "name": "【口】大解除薬",
+        "name": "[Mouth]Major Remedy",
         "note": "",
         "occasion": 0,
         "price": 0,
@@ -115,7 +123,11 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "【口】大解除薬",
+            "description": "状態異常：『口に弱い』・『口に夢中』・『口依存♡』を解除する。"
+        }
     },
     {
         "id": 4,
@@ -128,7 +140,7 @@
             "type": 0,
             "variance": 20
         },
-        "description": "状態異常：『胸に弱い』を解除する。",
+        "description": "Status Ailment: Removes \"Weak to Chests\".",
         "effects": [
             {
                 "code": 22,
@@ -140,7 +152,7 @@
         "hitType": 0,
         "iconIndex": 0,
         "itypeId": 1,
-        "name": "【胸】小解除薬",
+        "name": "[Chest]Minor Remedy",
         "note": "",
         "occasion": 0,
         "price": 0,
@@ -148,7 +160,11 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "【胸】小解除薬",
+            "description": "状態異常：『胸に弱い』を解除する。"
+        }
     },
     {
         "id": 5,
@@ -161,7 +177,7 @@
             "type": 0,
             "variance": 20
         },
-        "description": "状態異常：『胸に弱い』・『おっぱい夢中』を解除する。",
+        "description": "Status Ailment: Removes \"Weak to Chests\" and \"Hooked on Boobies\".",
         "effects": [
             {
                 "code": 22,
@@ -179,7 +195,7 @@
         "hitType": 0,
         "iconIndex": 0,
         "itypeId": 1,
-        "name": "【胸】中解除薬",
+        "name": "[Chest]Moderate Remedy",
         "note": "",
         "occasion": 0,
         "price": 0,
@@ -187,7 +203,11 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "【胸】中解除薬",
+            "description": "状態異常：『胸に弱い』・『おっぱい夢中』を解除する。"
+        }
     },
     {
         "id": 6,
@@ -200,7 +220,7 @@
             "type": 0,
             "variance": 20
         },
-        "description": "状態異常：『胸に弱い』・『おっぱい夢中』・『おっぱい依存♡』を解除する。",
+        "description": "Status Ailment: Removes \"Weak to Chests\", \"Hooked on Boobies\", and \"Boobie Addict♡\".",
         "effects": [
             {
                 "code": 22,
@@ -224,7 +244,7 @@
         "hitType": 0,
         "iconIndex": 0,
         "itypeId": 1,
-        "name": "【胸】大解除薬",
+        "name": "[Chest]Major Remedy",
         "note": "",
         "occasion": 0,
         "price": 0,
@@ -232,7 +252,11 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "【胸】大解除薬",
+            "description": "状態異常：『胸に弱い』・『おっぱい夢中』・『おっぱい依存♡』を解除する。"
+        }
     },
     {
         "id": 7,
@@ -245,7 +269,7 @@
             "type": 0,
             "variance": 20
         },
-        "description": "状態異常：『尻に弱い』を解除する。",
+        "description": "Status Ailment: Removes \"Weak to Butts\".",
         "effects": [
             {
                 "code": 22,
@@ -257,7 +281,7 @@
         "hitType": 0,
         "iconIndex": 0,
         "itypeId": 1,
-        "name": "【尻】小解除薬",
+        "name": "[Butt]Minor Remedy",
         "note": "",
         "occasion": 0,
         "price": 0,
@@ -265,7 +289,11 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "【尻】小解除薬",
+            "description": "状態異常：『尻に弱い』を解除する。"
+        }
     },
     {
         "id": 8,
@@ -278,7 +306,7 @@
             "type": 0,
             "variance": 20
         },
-        "description": "状態異常：『尻に弱い』・『おしりに夢中』を解除する。",
+        "description": "Status Ailment: Removes \"Weak to Butts\" and \"Hooked on Tushies\".",
         "effects": [
             {
                 "code": 22,
@@ -296,7 +324,7 @@
         "hitType": 0,
         "iconIndex": 0,
         "itypeId": 1,
-        "name": "【尻】中解除薬",
+        "name": "[Butt]Moderate Remedy",
         "note": "",
         "occasion": 0,
         "price": 0,
@@ -304,7 +332,11 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "【尻】中解除薬",
+            "description": "状態異常：『尻に弱い』・『おしりに夢中』を解除する。"
+        }
     },
     {
         "id": 9,
@@ -317,7 +349,7 @@
             "type": 0,
             "variance": 20
         },
-        "description": "状態異常：『尻に弱い』・『おしりに夢中』・『おしり依存♡』を解除する。",
+        "description": "Status Ailment: Removes \"Weak to Butts\", \"Hooked on Tushies\", and \"Tushie Addict♡\".",
         "effects": [
             {
                 "code": 22,
@@ -341,7 +373,7 @@
         "hitType": 0,
         "iconIndex": 0,
         "itypeId": 1,
-        "name": "【尻】大解除薬",
+        "name": "[Butt]Major Remedy",
         "note": "",
         "occasion": 0,
         "price": 0,
@@ -349,7 +381,11 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "【尻】大解除薬",
+            "description": "状態異常：『尻に弱い』・『おしりに夢中』・『おしり依存♡』を解除する。"
+        }
     },
     {
         "id": 10,
@@ -362,7 +398,7 @@
             "type": 0,
             "variance": 20
         },
-        "description": "状態異常：『足に弱い』を解除する。",
+        "description": "Status Ailment: Removes \"Weak to Feet\".",
         "effects": [
             {
                 "code": 22,
@@ -374,7 +410,7 @@
         "hitType": 0,
         "iconIndex": 0,
         "itypeId": 1,
-        "name": "【足】小解除薬",
+        "name": "[Feet]Minor Remedy",
         "note": "",
         "occasion": 0,
         "price": 0,
@@ -382,7 +418,11 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "【足】小解除薬",
+            "description": "状態異常：『足に弱い』を解除する。"
+        }
     },
     {
         "id": 11,
@@ -395,7 +435,7 @@
             "type": 0,
             "variance": 20
         },
-        "description": "状態異常：『足に弱い』・『足に夢中』を解除する。",
+        "description": "Status Ailment: Removes \"Weak to Feet\" and \"Hooked on Feet\".",
         "effects": [
             {
                 "code": 22,
@@ -413,7 +453,7 @@
         "hitType": 0,
         "iconIndex": 0,
         "itypeId": 1,
-        "name": "【足】中解除薬",
+        "name": "[Feet]Moderate Remedy",
         "note": "",
         "occasion": 0,
         "price": 0,
@@ -421,7 +461,11 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "【足】中解除薬",
+            "description": "状態異常：『足に弱い』・『足に夢中』を解除する。"
+        }
     },
     {
         "id": 12,
@@ -434,7 +478,7 @@
             "type": 0,
             "variance": 20
         },
-        "description": "状態異常：『足に弱い』・『足に夢中』・『あんよ依存♡』を解除する。",
+        "description": "Status Ailment: Removes \"Weak to Feet\", \"Hooked on Feet\", and \"Tootsie Addict♡\".",
         "effects": [
             {
                 "code": 22,
@@ -458,7 +502,7 @@
         "hitType": 0,
         "iconIndex": 0,
         "itypeId": 1,
-        "name": "【足】大解除薬",
+        "name": "[Feet]Major Remedy",
         "note": "",
         "occasion": 0,
         "price": 0,
@@ -466,7 +510,11 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "【足】大解除薬",
+            "description": "状態異常：『足に弱い』・『足に夢中』・『あんよ依存♡』を解除する。"
+        }
     },
     {
         "id": 13,
@@ -479,7 +527,7 @@
             "type": 0,
             "variance": 20
         },
-        "description": "状態異常：『手に弱い』を解除する。",
+        "description": "Status Ailment: Removes \"Weak to Hands\".",
         "effects": [
             {
                 "code": 22,
@@ -491,7 +539,7 @@
         "hitType": 0,
         "iconIndex": 0,
         "itypeId": 1,
-        "name": "【手】小解除薬",
+        "name": "[Hands]Minor Remedy",
         "note": "",
         "occasion": 0,
         "price": 0,
@@ -499,7 +547,11 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "【手】小解除薬",
+            "description": "状態異常：『手に弱い』を解除する。"
+        }
     },
     {
         "id": 14,
@@ -512,7 +564,7 @@
             "type": 0,
             "variance": 20
         },
-        "description": "状態異常：『手に弱い』・『おててに夢中』を解除する。",
+        "description": "Status Ailment: Removes \"Weak to Hands\" and \"Hooked on Handsies\".",
         "effects": [
             {
                 "code": 22,
@@ -530,7 +582,7 @@
         "hitType": 0,
         "iconIndex": 0,
         "itypeId": 1,
-        "name": "【手】中解除薬",
+        "name": "[Hands]Moderate Remedy",
         "note": "",
         "occasion": 0,
         "price": 0,
@@ -538,7 +590,11 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "【手】中解除薬",
+            "description": "状態異常：『手に弱い』・『おててに夢中』を解除する。"
+        }
     },
     {
         "id": 15,
@@ -551,7 +607,7 @@
             "type": 0,
             "variance": 20
         },
-        "description": "状態異常：『手に弱い』・『おててに夢中』・『おてて依存♡』を解除する。",
+        "description": "Status Ailment: Removes \"Weak to Hands\", \"Hooked on Handsies\", and \"Handsie Addict♡\".",
         "effects": [
             {
                 "code": 22,
@@ -575,7 +631,7 @@
         "hitType": 0,
         "iconIndex": 0,
         "itypeId": 1,
-        "name": "【手】大解除薬",
+        "name": "[Hands]Major Remedy",
         "note": "",
         "occasion": 0,
         "price": 0,
@@ -583,7 +639,11 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "【手】大解除薬",
+            "description": "状態異常：『手に弱い』・『おててに夢中』・『おてて依存♡』を解除する。"
+        }
     },
     {
         "id": 16,
@@ -596,7 +656,7 @@
             "type": 0,
             "variance": 20
         },
-        "description": "状態異常：『キスに弱い』を解除する。",
+        "description": "Status Ailment: Removes \"Weak to Kisses\".",
         "effects": [
             {
                 "code": 22,
@@ -608,7 +668,7 @@
         "hitType": 0,
         "iconIndex": 0,
         "itypeId": 1,
-        "name": "【キス】小解除薬",
+        "name": "[Kiss]Minor Remedy",
         "note": "",
         "occasion": 0,
         "price": 0,
@@ -616,7 +676,11 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "【キス】小解除薬",
+            "description": "状態異常：『キスに弱い』を解除する。"
+        }
     },
     {
         "id": 17,
@@ -629,7 +693,7 @@
             "type": 0,
             "variance": 20
         },
-        "description": "状態異常：『キスに弱い』・『キスに夢中』を解除する。",
+        "description": "Status Ailment: Removes \"Weak to Kisses\" and \"Hooked on Kisses\".",
         "effects": [
             {
                 "code": 22,
@@ -647,7 +711,7 @@
         "hitType": 0,
         "iconIndex": 0,
         "itypeId": 1,
-        "name": "【キス】中解除薬",
+        "name": "[Kiss]Moderate Remedy",
         "note": "",
         "occasion": 0,
         "price": 0,
@@ -655,7 +719,11 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "【キス】中解除薬",
+            "description": "状態異常：『キスに弱い』・『キスに夢中』を解除する。"
+        }
     },
     {
         "id": 18,
@@ -668,7 +736,7 @@
             "type": 0,
             "variance": 20
         },
-        "description": "状態異常：『キスに弱い』・『キスに夢中』・『キス依存♡』を解除する。",
+        "description": "Status Ailment: Removes \"Weak to Kisses\", \"Hooked on Kisses\", and \"Kiss Addict♡\".",
         "effects": [
             {
                 "code": 22,
@@ -692,7 +760,7 @@
         "hitType": 0,
         "iconIndex": 0,
         "itypeId": 1,
-        "name": "【キス】大解除薬",
+        "name": "[Kiss]Major Remedy",
         "note": "",
         "occasion": 0,
         "price": 0,
@@ -700,7 +768,11 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "【キス】大解除薬",
+            "description": "状態異常：『キスに弱い』・『キスに夢中』・『キス依存♡』を解除する。"
+        }
     },
     {
         "id": 19,
@@ -713,7 +785,7 @@
             "type": 0,
             "variance": 20
         },
-        "description": "全ての状態異常を解除する。",
+        "description": "Removes all status ailments.",
         "effects": [
             {
                 "code": 44,
@@ -725,7 +797,7 @@
         "hitType": 0,
         "iconIndex": 0,
         "itypeId": 1,
-        "name": "万能薬",
+        "name": "Panacea",
         "note": "",
         "occasion": 0,
         "price": 0,
@@ -733,7 +805,11 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "万能薬",
+            "description": "全ての状態異常を解除する。"
+        }
     },
     {
         "id": 20,
@@ -746,7 +822,7 @@
             "type": 0,
             "variance": 20
         },
-        "description": "ＨＰを５００ポイント回復する。",
+        "description": "Restores 500 HP.",
         "effects": [
             {
                 "code": 11,
@@ -758,7 +834,7 @@
         "hitType": 0,
         "iconIndex": 176,
         "itypeId": 1,
-        "name": "精神回復薬(小)",
+        "name": "Mind Restorative (S)",
         "note": "",
         "occasion": 0,
         "price": 100,
@@ -766,7 +842,11 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "精神回復薬(小)",
+            "description": "ＨＰを５００ポイント回復する。"
+        }
     },
     {
         "id": 21,
@@ -779,7 +859,7 @@
             "type": 0,
             "variance": 20
         },
-        "description": "ＨＰを１５００ポイント回復する。",
+        "description": "Restores 1500 HP.",
         "effects": [
             {
                 "code": 11,
@@ -791,7 +871,7 @@
         "hitType": 0,
         "iconIndex": 176,
         "itypeId": 1,
-        "name": "精神回復薬(中)",
+        "name": "Mind Restorative (M)",
         "note": "",
         "occasion": 0,
         "price": 250,
@@ -799,7 +879,11 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "精神回復薬(中)",
+            "description": "ＨＰを１５００ポイント回復する。"
+        }
     },
     {
         "id": 22,
@@ -812,7 +896,7 @@
             "type": 0,
             "variance": 20
         },
-        "description": "ＨＰを完全に回復する。",
+        "description": "Fully restores HP.",
         "effects": [
             {
                 "code": 11,
@@ -824,7 +908,7 @@
         "hitType": 0,
         "iconIndex": 176,
         "itypeId": 1,
-        "name": "精神回復薬(全)",
+        "name": "Mind Restorative (Full)",
         "note": "",
         "occasion": 0,
         "price": 550,
@@ -832,7 +916,11 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "精神回復薬(全)",
+            "description": "ＨＰを完全に回復する。"
+        }
     },
     {
         "id": 23,
@@ -845,7 +933,7 @@
             "type": 0,
             "variance": 20
         },
-        "description": "ＭＰを３００ポイント回復する。",
+        "description": "Restores 300 WP.",
         "effects": [
             {
                 "code": 12,
@@ -857,7 +945,7 @@
         "hitType": 0,
         "iconIndex": 176,
         "itypeId": 1,
-        "name": "マジックウォーター",
+        "name": "Magic Water",
         "note": "",
         "occasion": 0,
         "price": 300,
@@ -865,7 +953,11 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "マジックウォーター",
+            "description": "ＭＰを３００ポイント回復する。"
+        }
     },
     {
         "id": 24,
@@ -890,7 +982,7 @@
         "hitType": 0,
         "iconIndex": 16,
         "itypeId": 2,
-        "name": "業務マニュアル",
+        "name": "Work Manual",
         "note": "",
         "occasion": 0,
         "price": 0,
@@ -898,7 +990,10 @@
         "scope": 0,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "業務マニュアル"
+        }
     },
     {
         "id": 25,
@@ -911,7 +1006,7 @@
             "type": 0,
             "variance": 20
         },
-        "description": "状態異常：『口に夢中』を付与する。",
+        "description": "Status Ailment: Inflicts \"Hooked on Mouths\".",
         "effects": [
             {
                 "code": 22,
@@ -935,7 +1030,7 @@
         "hitType": 0,
         "iconIndex": 0,
         "itypeId": 2,
-        "name": "状態異常:【口】中",
+        "name": "Status Ailment:[Mouth]Moderate",
         "note": "",
         "occasion": 2,
         "price": 0,
@@ -943,7 +1038,11 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "状態異常:【口】中",
+            "description": "状態異常：『口に夢中』を付与する。"
+        }
     },
     {
         "id": 26,
@@ -956,7 +1055,7 @@
             "type": 0,
             "variance": 20
         },
-        "description": "状態異常：『口依存♡』を付与する。",
+        "description": "Status Ailment: Inflicts \"Mouth Addict♡\".",
         "effects": [
             {
                 "code": 22,
@@ -980,7 +1079,7 @@
         "hitType": 0,
         "iconIndex": 0,
         "itypeId": 2,
-        "name": "状態異常:【口】大",
+        "name": "Status Ailment:[Mouth]Severe",
         "note": "",
         "occasion": 2,
         "price": 0,
@@ -988,7 +1087,11 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "状態異常:【口】大",
+            "description": "状態異常：『口依存♡』を付与する。"
+        }
     },
     {
         "id": 27,
@@ -1001,7 +1104,7 @@
             "type": 0,
             "variance": 20
         },
-        "description": "状態異常：『おっぱい夢中』を付与する。",
+        "description": "Status Ailment: Inflicts \"Hooked on Boobies\".",
         "effects": [
             {
                 "code": 22,
@@ -1025,7 +1128,7 @@
         "hitType": 0,
         "iconIndex": 0,
         "itypeId": 2,
-        "name": "状態異常:【胸】中",
+        "name": "Status Ailment:[Chest]Moderate",
         "note": "",
         "occasion": 2,
         "price": 0,
@@ -1033,7 +1136,11 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "状態異常:【胸】中",
+            "description": "状態異常：『おっぱい夢中』を付与する。"
+        }
     },
     {
         "id": 28,
@@ -1046,7 +1153,7 @@
             "type": 0,
             "variance": 20
         },
-        "description": "状態異常：『おっぱい依存♡』を付与する。",
+        "description": "Status Ailment: Inflicts \"Boobie Addict♡\".",
         "effects": [
             {
                 "code": 22,
@@ -1070,7 +1177,7 @@
         "hitType": 0,
         "iconIndex": 0,
         "itypeId": 2,
-        "name": "状態異常:【胸】大",
+        "name": "Status Ailment:[Chest]Severe",
         "note": "",
         "occasion": 2,
         "price": 0,
@@ -1078,7 +1185,11 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "状態異常:【胸】大",
+            "description": "状態異常：『おっぱい依存♡』を付与する。"
+        }
     },
     {
         "id": 29,
@@ -1091,7 +1202,7 @@
             "type": 0,
             "variance": 20
         },
-        "description": "状態異常：『おしりに夢中』を付与する。",
+        "description": "Status Ailment: Inflicts \"Hooked on Tushies\".",
         "effects": [
             {
                 "code": 22,
@@ -1115,7 +1226,7 @@
         "hitType": 0,
         "iconIndex": 0,
         "itypeId": 2,
-        "name": "状態異常:【尻】中",
+        "name": "Status Ailment:[Butt]Moderate",
         "note": "",
         "occasion": 2,
         "price": 0,
@@ -1123,7 +1234,11 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "状態異常:【尻】中",
+            "description": "状態異常：『おしりに夢中』を付与する。"
+        }
     },
     {
         "id": 30,
@@ -1136,7 +1251,7 @@
             "type": 0,
             "variance": 20
         },
-        "description": "状態異常：『おしり依存♡』を付与する。",
+        "description": "Status Ailment: Inflicts \"Tushie Addict♡\".",
         "effects": [
             {
                 "code": 22,
@@ -1160,7 +1275,7 @@
         "hitType": 0,
         "iconIndex": 0,
         "itypeId": 2,
-        "name": "状態異常:【尻】大",
+        "name": "Status Ailment:[Butt]Severe",
         "note": "",
         "occasion": 2,
         "price": 0,
@@ -1168,7 +1283,11 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "状態異常:【尻】大",
+            "description": "状態異常：『おしり依存♡』を付与する。"
+        }
     },
     {
         "id": 31,
@@ -1181,7 +1300,7 @@
             "type": 0,
             "variance": 20
         },
-        "description": "状態異常：『足に夢中』を付与する。",
+        "description": "Status Ailment: Inflicts \"Hooked on Feet\".",
         "effects": [
             {
                 "code": 22,
@@ -1205,7 +1324,7 @@
         "hitType": 0,
         "iconIndex": 0,
         "itypeId": 2,
-        "name": "状態異常:【足】中",
+        "name": "Status Ailment:[Feet]Moderate",
         "note": "",
         "occasion": 2,
         "price": 0,
@@ -1213,7 +1332,11 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "状態異常:【足】中",
+            "description": "状態異常：『足に夢中』を付与する。"
+        }
     },
     {
         "id": 32,
@@ -1226,7 +1349,7 @@
             "type": 0,
             "variance": 20
         },
-        "description": "状態異常：『あんよ依存♡』を付与する。",
+        "description": "Status Ailment: Inflicts \"Tootsie Addict♡\".",
         "effects": [
             {
                 "code": 22,
@@ -1250,7 +1373,7 @@
         "hitType": 0,
         "iconIndex": 0,
         "itypeId": 2,
-        "name": "状態異常:【足】大",
+        "name": "Status Ailment:[Feet]Severe",
         "note": "",
         "occasion": 2,
         "price": 0,
@@ -1258,7 +1381,11 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "状態異常:【足】大",
+            "description": "状態異常：『あんよ依存♡』を付与する。"
+        }
     },
     {
         "id": 33,
@@ -1271,7 +1398,7 @@
             "type": 0,
             "variance": 20
         },
-        "description": "状態異常：『おててに夢中』を付与する。",
+        "description": "Status Ailment: Inflicts \"Hooked on Handsies\".",
         "effects": [
             {
                 "code": 22,
@@ -1295,7 +1422,7 @@
         "hitType": 0,
         "iconIndex": 0,
         "itypeId": 2,
-        "name": "状態異常:【手】中",
+        "name": "Status Ailment:[Hands]Moderate",
         "note": "",
         "occasion": 2,
         "price": 0,
@@ -1303,7 +1430,11 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "状態異常:【手】中",
+            "description": "状態異常：『おててに夢中』を付与する。"
+        }
     },
     {
         "id": 34,
@@ -1316,7 +1447,7 @@
             "type": 0,
             "variance": 20
         },
-        "description": "状態異常：『おてて依存♡』を付与する。",
+        "description": "Status Ailment: Inflicts \"Handsie Addict♡\".",
         "effects": [
             {
                 "code": 22,
@@ -1340,7 +1471,7 @@
         "hitType": 0,
         "iconIndex": 0,
         "itypeId": 2,
-        "name": "状態異常:【手】大",
+        "name": "Status Ailment:[Hands]Severe",
         "note": "",
         "occasion": 2,
         "price": 0,
@@ -1348,7 +1479,11 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "状態異常:【手】大",
+            "description": "状態異常：『おてて依存♡』を付与する。"
+        }
     },
     {
         "id": 35,
@@ -1361,7 +1496,7 @@
             "type": 0,
             "variance": 20
         },
-        "description": "状態異常：『キスに夢中』を付与する。",
+        "description": "Status Ailment: Inflicts \"Hooked on Kisses\".",
         "effects": [
             {
                 "code": 22,
@@ -1385,7 +1520,7 @@
         "hitType": 0,
         "iconIndex": 0,
         "itypeId": 2,
-        "name": "状態異常:【キス】中",
+        "name": "Status Ailment:[Kiss]Moderate",
         "note": "",
         "occasion": 2,
         "price": 0,
@@ -1393,7 +1528,11 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "状態異常:【キス】中",
+            "description": "状態異常：『キスに夢中』を付与する。"
+        }
     },
     {
         "id": 36,
@@ -1406,7 +1545,7 @@
             "type": 0,
             "variance": 20
         },
-        "description": "状態異常：『キス依存♡』を付与する。",
+        "description": "Status Ailment: Inflicts \"Kiss Addict♡\".",
         "effects": [
             {
                 "code": 22,
@@ -1430,7 +1569,7 @@
         "hitType": 0,
         "iconIndex": 0,
         "itypeId": 2,
-        "name": "状態異常:【キス】大",
+        "name": "Status Ailment:[Kiss]Severe",
         "note": "",
         "occasion": 2,
         "price": 0,
@@ -1438,7 +1577,11 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "状態異常:【キス】大",
+            "description": "状態異常：『キス依存♡』を付与する。"
+        }
     },
     {
         "id": 37,
@@ -1451,12 +1594,12 @@
             "type": 0,
             "variance": 20
         },
-        "description": "セラの部屋で見つけた、記憶を見ることができる魔石",
+        "description": "A magic stone found in Sera's room that lets you view memories.",
         "effects": [],
         "hitType": 0,
         "iconIndex": 0,
         "itypeId": 2,
-        "name": "記憶の水晶",
+        "name": "Memory Crystal",
         "note": "",
         "occasion": 3,
         "price": 0,
@@ -1464,7 +1607,11 @@
         "scope": 0,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "記憶の水晶",
+            "description": "セラの部屋で見つけた、記憶を見ることができる魔石"
+        }
     },
     {
         "id": 38,
@@ -1659,7 +1806,7 @@
             "type": 0,
             "variance": 20
         },
-        "description": "従業員のレベルをMAXにする",
+        "description": "Raises an employee's level to MAX.",
         "effects": [
             {
                 "code": 44,
@@ -1671,7 +1818,7 @@
         "hitType": 0,
         "iconIndex": 0,
         "itypeId": 2,
-        "name": "レベルMAX",
+        "name": "Level MAX",
         "note": "",
         "occasion": 2,
         "price": 0,
@@ -1679,7 +1826,11 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "レベルMAX",
+            "description": "従業員のレベルをMAXにする"
+        }
     },
     {
         "id": 46,
@@ -1822,7 +1973,7 @@
             "type": 0,
             "variance": 20
         },
-        "description": "ヘイズにもらったミルク♡\nHPを30％回復するが、使用者は使うたびにおっぱいとヘイズに負けたくなる♡",
+        "description": "Milk you got from Haze♡ Restores 30% HP, but each use makes the user want to lose to boobs and Haze♡",
         "effects": [
             {
                 "code": 11,
@@ -1840,7 +1991,7 @@
         "hitType": 0,
         "iconIndex": 0,
         "itypeId": 1,
-        "name": "ヘイズのミルク",
+        "name": "Haze's Milk",
         "note": "",
         "occasion": 1,
         "price": 0,
@@ -1848,7 +1999,11 @@
         "scope": 11,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "ヘイズのミルク",
+            "description": "ヘイズにもらったミルク♡\nHPを30％回復するが、使用者は使うたびにおっぱいとヘイズに負けたくなる♡"
+        }
     },
     {
         "id": 52,
@@ -2691,7 +2846,7 @@
         "hitType": 0,
         "iconIndex": 98,
         "itypeId": 2,
-        "name": "弱点付与:手（弱）",
+        "name": "Inflict Weakness: Hands (Weak)",
         "note": "",
         "occasion": 1,
         "price": 0,
@@ -2699,7 +2854,10 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "弱点付与:手（弱）"
+        }
     },
     {
         "id": 84,
@@ -2736,7 +2894,7 @@
         "hitType": 0,
         "iconIndex": 103,
         "itypeId": 2,
-        "name": "弱点付与:手（中）",
+        "name": "Inflict Weakness: Hands (Medium)",
         "note": "",
         "occasion": 0,
         "price": 0,
@@ -2744,7 +2902,10 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "弱点付与:手（中）"
+        }
     },
     {
         "id": 85,
@@ -2781,7 +2942,7 @@
         "hitType": 0,
         "iconIndex": 108,
         "itypeId": 2,
-        "name": "弱点付与:手（強）",
+        "name": "Inflict Weakness: Hands (Strong)",
         "note": "",
         "occasion": 0,
         "price": 0,
@@ -2789,7 +2950,10 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "弱点付与:手（強）"
+        }
     },
     {
         "id": 86,
@@ -2826,7 +2990,7 @@
         "hitType": 0,
         "iconIndex": 96,
         "itypeId": 2,
-        "name": "弱点付与:口（弱）",
+        "name": "Inflict Weakness: Mouth (Weak)",
         "note": "",
         "occasion": 0,
         "price": 0,
@@ -2834,7 +2998,10 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "弱点付与:口（弱）"
+        }
     },
     {
         "id": 87,
@@ -2871,7 +3038,7 @@
         "hitType": 0,
         "iconIndex": 101,
         "itypeId": 2,
-        "name": "弱点付与:口（中）",
+        "name": "Inflict Weakness: Mouth (Medium)",
         "note": "",
         "occasion": 0,
         "price": 0,
@@ -2879,7 +3046,10 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "弱点付与:口（中）"
+        }
     },
     {
         "id": 88,
@@ -2916,7 +3086,7 @@
         "hitType": 0,
         "iconIndex": 106,
         "itypeId": 2,
-        "name": "弱点付与:口（強）",
+        "name": "Inflict Weakness: Mouth (Strong)",
         "note": "",
         "occasion": 0,
         "price": 0,
@@ -2924,7 +3094,10 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "弱点付与:口（強）"
+        }
     },
     {
         "id": 89,
@@ -2961,7 +3134,7 @@
         "hitType": 0,
         "iconIndex": 100,
         "itypeId": 2,
-        "name": "弱点付与:胸（弱）",
+        "name": "Inflict Weakness: Chest (Weak)",
         "note": "",
         "occasion": 0,
         "price": 0,
@@ -2969,7 +3142,10 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "弱点付与:胸（弱）"
+        }
     },
     {
         "id": 90,
@@ -3006,7 +3182,7 @@
         "hitType": 0,
         "iconIndex": 105,
         "itypeId": 2,
-        "name": "弱点付与:胸（中）",
+        "name": "Inflict Weakness: Chest (Medium)",
         "note": "",
         "occasion": 0,
         "price": 0,
@@ -3014,7 +3190,10 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "弱点付与:胸（中）"
+        }
     },
     {
         "id": 91,
@@ -3051,7 +3230,7 @@
         "hitType": 0,
         "iconIndex": 110,
         "itypeId": 2,
-        "name": "弱点付与:胸（強）",
+        "name": "Inflict Weakness: Chest (Strong)",
         "note": "",
         "occasion": 0,
         "price": 0,
@@ -3059,7 +3238,10 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "弱点付与:胸（強）"
+        }
     },
     {
         "id": 92,
@@ -3096,7 +3278,7 @@
         "hitType": 0,
         "iconIndex": 99,
         "itypeId": 2,
-        "name": "弱点付与:足（弱）",
+        "name": "Inflict Weakness: Feet (Weak)",
         "note": "",
         "occasion": 0,
         "price": 0,
@@ -3104,7 +3286,10 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "弱点付与:足（弱）"
+        }
     },
     {
         "id": 93,
@@ -3141,7 +3326,7 @@
         "hitType": 0,
         "iconIndex": 104,
         "itypeId": 2,
-        "name": "弱点付与:足（中）",
+        "name": "Inflict Weakness: Feet (Medium)",
         "note": "",
         "occasion": 0,
         "price": 0,
@@ -3149,7 +3334,10 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "弱点付与:足（中）"
+        }
     },
     {
         "id": 94,
@@ -3186,7 +3374,7 @@
         "hitType": 0,
         "iconIndex": 109,
         "itypeId": 2,
-        "name": "弱点付与:足（強）",
+        "name": "Grant Weakness: Feet (Strong)",
         "note": "",
         "occasion": 0,
         "price": 0,
@@ -3194,7 +3382,10 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "弱点付与:足（強）"
+        }
     },
     {
         "id": 95,
@@ -3231,7 +3422,7 @@
         "hitType": 0,
         "iconIndex": 97,
         "itypeId": 2,
-        "name": "弱点付与:尻（弱）",
+        "name": "Grant Weakness: Butt (Weak)",
         "note": "",
         "occasion": 0,
         "price": 0,
@@ -3239,7 +3430,10 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "弱点付与:尻（弱）"
+        }
     },
     {
         "id": 96,
@@ -3276,7 +3470,7 @@
         "hitType": 0,
         "iconIndex": 102,
         "itypeId": 2,
-        "name": "弱点付与:尻（中）",
+        "name": "Grant Weakness: Butt (Medium)",
         "note": "",
         "occasion": 0,
         "price": 0,
@@ -3284,7 +3478,10 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "弱点付与:尻（中）"
+        }
     },
     {
         "id": 97,
@@ -3321,7 +3518,7 @@
         "hitType": 0,
         "iconIndex": 107,
         "itypeId": 2,
-        "name": "弱点付与:尻（強）",
+        "name": "Grant Weakness: Butt (Strong)",
         "note": "",
         "occasion": 0,
         "price": 0,
@@ -3329,7 +3526,10 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "弱点付与:尻（強）"
+        }
     },
     {
         "id": 98,
@@ -3366,7 +3566,7 @@
         "hitType": 0,
         "iconIndex": 112,
         "itypeId": 2,
-        "name": "弱点付与:キス（弱）",
+        "name": "Grant Weakness: Kiss (Weak)",
         "note": "",
         "occasion": 0,
         "price": 0,
@@ -3374,7 +3574,10 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "弱点付与:キス（弱）"
+        }
     },
     {
         "id": 99,
@@ -3411,7 +3614,7 @@
         "hitType": 0,
         "iconIndex": 117,
         "itypeId": 2,
-        "name": "弱点付与:キス（中）",
+        "name": "Grant Weakness: Kiss (Medium)",
         "note": "",
         "occasion": 0,
         "price": 0,
@@ -3419,7 +3622,10 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "弱点付与:キス（中）"
+        }
     },
     {
         "id": 100,
@@ -3456,7 +3662,7 @@
         "hitType": 0,
         "iconIndex": 122,
         "itypeId": 2,
-        "name": "弱点付与:キス（強）",
+        "name": "Grant Weakness: Kiss (Strong)",
         "note": "",
         "occasion": 0,
         "price": 0,
@@ -3464,7 +3670,10 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "弱点付与:キス（強）"
+        }
     },
     {
         "id": 101,
@@ -3477,12 +3686,12 @@
             "type": 0,
             "variance": 20
         },
-        "description": "回復アイテムより上位に表示したいアイテム用の枠です。",
+        "description": "A slot for items you want displayed above recovery items.",
         "effects": [],
         "hitType": 0,
         "iconIndex": 0,
         "itypeId": 1,
-        "name": "-----予備",
+        "name": "-----Reserve",
         "note": "",
         "occasion": 3,
         "price": 0,
@@ -3490,7 +3699,11 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "-----予備",
+            "description": "回復アイテムより上位に表示したいアイテム用の枠です。"
+        }
     },
     {
         "id": 102,
@@ -3612,7 +3825,7 @@
         "hitType": 0,
         "iconIndex": 0,
         "itypeId": 1,
-        "name": "-----回復系",
+        "name": "-----Recovery",
         "note": "",
         "occasion": 3,
         "price": 0,
@@ -3620,7 +3833,10 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "-----回復系"
+        }
     },
     {
         "id": 107,
@@ -3633,7 +3849,7 @@
             "type": 0,
             "variance": 20
         },
-        "description": "ＨＰを５００ポイント回復する。",
+        "description": "Restores 500 HP.",
         "effects": [
             {
                 "code": 11,
@@ -3645,7 +3861,7 @@
         "hitType": 0,
         "iconIndex": 176,
         "itypeId": 1,
-        "name": "ポーション",
+        "name": "Potion",
         "note": "",
         "occasion": 0,
         "price": 100,
@@ -3653,7 +3869,11 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "ポーション",
+            "description": "ＨＰを５００ポイント回復する。"
+        }
     },
     {
         "id": 108,
@@ -3666,7 +3886,7 @@
             "type": 0,
             "variance": 20
         },
-        "description": "ＨＰを１５００ポイント回復する。",
+        "description": "Restores 1500 HP.",
         "effects": [
             {
                 "code": 11,
@@ -3678,7 +3898,7 @@
         "hitType": 0,
         "iconIndex": 176,
         "itypeId": 1,
-        "name": "ハイポーション",
+        "name": "Hi-Potion",
         "note": "",
         "occasion": 0,
         "price": 250,
@@ -3686,7 +3906,11 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "ハイポーション",
+            "description": "ＨＰを１５００ポイント回復する。"
+        }
     },
     {
         "id": 109,
@@ -3699,7 +3923,7 @@
             "type": 0,
             "variance": 20
         },
-        "description": "ＨＰを完全に回復する。",
+        "description": "Fully restores HP.",
         "effects": [
             {
                 "code": 11,
@@ -3711,7 +3935,7 @@
         "hitType": 0,
         "iconIndex": 176,
         "itypeId": 1,
-        "name": "フルポーション",
+        "name": "Full Potion",
         "note": "",
         "occasion": 0,
         "price": 550,
@@ -3719,7 +3943,11 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "フルポーション",
+            "description": "ＨＰを完全に回復する。"
+        }
     },
     {
         "id": 110,
@@ -3732,7 +3960,7 @@
             "type": 0,
             "variance": 20
         },
-        "description": "ＭＰを３００ポイント回復する。",
+        "description": "Restores 300 WP.",
         "effects": [
             {
                 "code": 12,
@@ -3744,7 +3972,7 @@
         "hitType": 0,
         "iconIndex": 176,
         "itypeId": 1,
-        "name": "マジックウォーター",
+        "name": "Magic Water",
         "note": "",
         "occasion": 0,
         "price": 300,
@@ -3752,7 +3980,11 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "マジックウォーター",
+            "description": "ＭＰを３００ポイント回復する。"
+        }
     },
     {
         "id": 111,
@@ -3765,7 +3997,7 @@
             "type": 3,
             "variance": 20
         },
-        "description": "戦闘不能から復活させる。（ＨＰ半分回復）",
+        "description": "Revives from incapacitation. (Restores half HP)",
         "effects": [
             {
                 "code": 22,
@@ -3777,7 +4009,7 @@
         "hitType": 0,
         "iconIndex": 176,
         "itypeId": 1,
-        "name": "スティミュラント",
+        "name": "Stimulant",
         "note": "",
         "occasion": 0,
         "price": 500,
@@ -3785,7 +4017,11 @@
         "scope": 9,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "スティミュラント",
+            "description": "戦闘不能から復活させる。（ＨＰ半分回復）"
+        }
     },
     {
         "id": 112,
@@ -3798,7 +4034,7 @@
             "type": 0,
             "variance": 20
         },
-        "description": "戦闘不能以外の状態異常を回復する。",
+        "description": "Cures all status ailments except incapacitation.",
         "effects": [
             {
                 "code": 22,
@@ -3858,7 +4094,7 @@
         "hitType": 0,
         "iconIndex": 176,
         "itypeId": 1,
-        "name": "ディスペルハーブ",
+        "name": "Dispel Herb",
         "note": "",
         "occasion": 0,
         "price": 200,
@@ -3866,7 +4102,11 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "ディスペルハーブ",
+            "description": "戦闘不能以外の状態異常を回復する。"
+        }
     },
     {
         "id": 113,
@@ -3879,7 +4119,7 @@
             "type": 0,
             "variance": 20
         },
-        "description": "毒、麻痺状態を治療する。",
+        "description": "Cures poison and paralysis.",
         "effects": [
             {
                 "code": 22,
@@ -3897,7 +4137,7 @@
         "hitType": 0,
         "iconIndex": 176,
         "itypeId": 1,
-        "name": "アンチドーテ",
+        "name": "Antidote",
         "note": "",
         "occasion": 0,
         "price": 80,
@@ -3905,7 +4145,11 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "アンチドーテ",
+            "description": "毒、麻痺状態を治療する。"
+        }
     },
     {
         "id": 114,
@@ -3918,7 +4162,7 @@
             "type": 0,
             "variance": 20
         },
-        "description": "ＨＰとＭＰを半分回復する。",
+        "description": "Restores half of HP and WP.",
         "effects": [
             {
                 "code": 11,
@@ -3936,7 +4180,7 @@
         "hitType": 0,
         "iconIndex": 176,
         "itypeId": 1,
-        "name": "ミラクルドロップ",
+        "name": "Miracle Drop",
         "note": "",
         "occasion": 0,
         "price": 450,
@@ -3944,7 +4188,11 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "ミラクルドロップ",
+            "description": "ＨＰとＭＰを半分回復する。"
+        }
     },
     {
         "id": 115,
@@ -3957,7 +4205,7 @@
             "type": 0,
             "variance": 20
         },
-        "description": "ＨＰとＭＰを完全に回復する。",
+        "description": "Fully restores HP and WP.",
         "effects": [
             {
                 "code": 11,
@@ -3975,7 +4223,7 @@
         "hitType": 0,
         "iconIndex": 176,
         "itypeId": 1,
-        "name": "エリクサー",
+        "name": "Elixir",
         "note": "",
         "occasion": 0,
         "price": 1200,
@@ -3983,7 +4231,11 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "エリクサー",
+            "description": "ＨＰとＭＰを完全に回復する。"
+        }
     },
     {
         "id": 116,
@@ -4027,7 +4279,7 @@
         "hitType": 0,
         "iconIndex": 0,
         "itypeId": 1,
-        "name": "-----特殊系",
+        "name": "-----Special",
         "note": "",
         "occasion": 3,
         "price": 0,
@@ -4035,7 +4287,10 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "-----特殊系"
+        }
     },
     {
         "id": 118,
@@ -4048,7 +4303,7 @@
             "type": 0,
             "variance": 20
         },
-        "description": "しばらくの間、敵との遭遇率を半減させる。",
+        "description": "Halves the enemy encounter rate for a while.",
         "effects": [
             {
                 "code": 21,
@@ -4060,7 +4315,7 @@
         "hitType": 0,
         "iconIndex": 176,
         "itypeId": 1,
-        "name": "エンカウントダウナー",
+        "name": "Encounter Downer",
         "note": "",
         "occasion": 2,
         "price": 100,
@@ -4068,7 +4323,11 @@
         "scope": 11,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "エンカウントダウナー",
+            "description": "しばらくの間、敵との遭遇率を半減させる。"
+        }
     },
     {
         "id": 119,
@@ -4081,7 +4340,7 @@
             "type": 0,
             "variance": 20
         },
-        "description": "しばらくの間\n戦闘で得られるアイテムや賞金の獲得率を上げる。",
+        "description": "Increases the drop rate of items and prize money from battles for a while.",
         "effects": [
             {
                 "code": 21,
@@ -4093,7 +4352,7 @@
         "hitType": 0,
         "iconIndex": 176,
         "itypeId": 1,
-        "name": "ドロップアッパー",
+        "name": "Drop Upper",
         "note": "",
         "occasion": 0,
         "price": 300,
@@ -4101,7 +4360,11 @@
         "scope": 11,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "ドロップアッパー",
+            "description": "しばらくの間\n戦闘で得られるアイテムや賞金の獲得率を上げる。"
+        }
     },
     {
         "id": 120,
@@ -4171,7 +4434,7 @@
         "hitType": 0,
         "iconIndex": 0,
         "itypeId": 1,
-        "name": "-----強化系",
+        "name": "-----Enhancement",
         "note": "",
         "occasion": 3,
         "price": 0,
@@ -4179,7 +4442,10 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "-----強化系"
+        }
     },
     {
         "id": 123,
@@ -4192,7 +4458,7 @@
             "type": 0,
             "variance": 20
         },
-        "description": "最大ＨＰを５０ポイント上げる。",
+        "description": "Raises Max HP by 50.",
         "effects": [
             {
                 "code": 42,
@@ -4204,7 +4470,7 @@
         "hitType": 0,
         "iconIndex": 32,
         "itypeId": 1,
-        "name": "ライフアップ",
+        "name": "Life Up",
         "note": "",
         "occasion": 2,
         "price": 3000,
@@ -4212,7 +4478,11 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "ライフアップ",
+            "description": "最大ＨＰを５０ポイント上げる。"
+        }
     },
     {
         "id": 124,
@@ -4225,7 +4495,7 @@
             "type": 0,
             "variance": 20
         },
-        "description": "最大ＭＰを１０ポイント上げる。",
+        "description": "Raises Max WP by 10.",
         "effects": [
             {
                 "code": 42,
@@ -4237,7 +4507,7 @@
         "hitType": 0,
         "iconIndex": 33,
         "itypeId": 1,
-        "name": "マナアップ",
+        "name": "Mana Up",
         "note": "",
         "occasion": 2,
         "price": 3000,
@@ -4245,7 +4515,11 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "マナアップ",
+            "description": "最大ＭＰを１０ポイント上げる。"
+        }
     },
     {
         "id": 125,
@@ -4258,7 +4532,7 @@
             "type": 0,
             "variance": 20
         },
-        "description": "攻撃力を３ポイント上げる。",
+        "description": "Raises Attack by 3.",
         "effects": [
             {
                 "code": 42,
@@ -4270,7 +4544,7 @@
         "hitType": 0,
         "iconIndex": 34,
         "itypeId": 1,
-        "name": "パワーアップ",
+        "name": "Power Up",
         "note": "",
         "occasion": 2,
         "price": 3000,
@@ -4278,7 +4552,11 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "パワーアップ",
+            "description": "攻撃力を３ポイント上げる。"
+        }
     },
     {
         "id": 126,
@@ -4291,7 +4569,7 @@
             "type": 0,
             "variance": 20
         },
-        "description": "防御力を３ポイント上げる。",
+        "description": "Raises Defense by 3.",
         "effects": [
             {
                 "code": 42,
@@ -4303,7 +4581,7 @@
         "hitType": 0,
         "iconIndex": 35,
         "itypeId": 1,
-        "name": "ガードアップ",
+        "name": "Guard Up",
         "note": "",
         "occasion": 2,
         "price": 3000,
@@ -4311,7 +4589,11 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "ガードアップ",
+            "description": "防御力を３ポイント上げる。"
+        }
     },
     {
         "id": 127,
@@ -4324,7 +4606,7 @@
             "type": 0,
             "variance": 20
         },
-        "description": "魔法力を３ポイント上げる。",
+        "description": "Raises M. Power by 3.",
         "effects": [
             {
                 "code": 42,
@@ -4336,7 +4618,7 @@
         "hitType": 0,
         "iconIndex": 36,
         "itypeId": 1,
-        "name": "マジックアップ",
+        "name": "Magic Up",
         "note": "",
         "occasion": 2,
         "price": 3000,
@@ -4344,7 +4626,11 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "マジックアップ",
+            "description": "魔法力を３ポイント上げる。"
+        }
     },
     {
         "id": 128,
@@ -4357,7 +4643,7 @@
             "type": 0,
             "variance": 20
         },
-        "description": "魔法防御力を３ポイント上げる。",
+        "description": "Raises M. Defense by 3.",
         "effects": [
             {
                 "code": 42,
@@ -4369,7 +4655,7 @@
         "hitType": 0,
         "iconIndex": 37,
         "itypeId": 1,
-        "name": "レジストアップ",
+        "name": "Resist Up",
         "note": "",
         "occasion": 2,
         "price": 3000,
@@ -4377,7 +4663,11 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "レジストアップ",
+            "description": "魔法防御力を３ポイント上げる。"
+        }
     },
     {
         "id": 129,
@@ -4390,7 +4680,7 @@
             "type": 0,
             "variance": 20
         },
-        "description": "敏捷性を３ポイント上げる。",
+        "description": "Raises Agility by 3.",
         "effects": [
             {
                 "code": 42,
@@ -4402,7 +4692,7 @@
         "hitType": 0,
         "iconIndex": 38,
         "itypeId": 1,
-        "name": "スピードアップ",
+        "name": "Speed Up",
         "note": "",
         "occasion": 2,
         "price": 3000,
@@ -4410,7 +4700,11 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "スピードアップ",
+            "description": "敏捷性を３ポイント上げる。"
+        }
     },
     {
         "id": 130,
@@ -4423,7 +4717,7 @@
             "type": 0,
             "variance": 20
         },
-        "description": "運を３ポイント上げる。",
+        "description": "Raises Luck by 3.",
         "effects": [
             {
                 "code": 42,
@@ -4435,7 +4729,7 @@
         "hitType": 0,
         "iconIndex": 39,
         "itypeId": 1,
-        "name": "ラックアップ",
+        "name": "Luck Up",
         "note": "",
         "occasion": 2,
         "price": 3000,
@@ -4443,7 +4737,11 @@
         "scope": 7,
         "speed": 0,
         "successRate": 100,
-        "tpGain": 0
+        "tpGain": 0,
+        "_original": {
+            "name": "ラックアップ",
+            "description": "運を３ポイント上げる。"
+        }
     },
     {
         "id": 131,

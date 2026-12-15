@@ -153,7 +153,7 @@
         PluginManager.parameters(pluginName);
 
     const COMMAND_NAME =
-        params.commandName || "救護支援";
+        params.commandName || "Medical Support";
 
     const REMAINING_ID =
         Number(params.remainingVariableId || 611);
@@ -1266,11 +1266,11 @@
             this.drawText(
 
                 COMMAND_NAME +
-                "　残り " +
+                "  Left: " +
                 RecoverySupport.remaining() +
                 " / " +
                 RecoverySupport.maximum() +
-                " 回",
+                "",
 
                 0,
 
@@ -1527,9 +1527,9 @@
 
                 this.addCommand(
 
-                    "HP回復 " +
+                    "Heal HP " +
                     HP_RATE +
-                    "%　" +
+                    "%  " +
                     actor.hp +
                     " → " +
                     RecoverySupport.afterHp(actor),
@@ -1542,9 +1542,9 @@
 
                 this.addCommand(
 
-                    "MP回復 " +
+                    "Heal WP " +
                     MP_RATE +
-                    "%　" +
+                    "%  " +
                     actor.mp +
                     " → " +
                     RecoverySupport.afterMp(actor),
@@ -1557,7 +1557,7 @@
 
                 this.addCommand(
 
-                    "キャンセル",
+                    "Cancel",
 
                     "cancel",
 
@@ -1579,8 +1579,8 @@
 
                 this.addCommand(
 
-                    "はい　" +
-                    (isHp ? "HP " : "MP ") +
+                    "Yes  " +
+                    (isHp ? "HP " : "WP ") +
                     before +
                     " → " +
                     after,
@@ -1593,7 +1593,7 @@
 
                 this.addCommand(
 
-                    "いいえ",
+                    "No",
 
                     "cancel",
 

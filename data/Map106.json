@@ -1400,15 +1400,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "私は考えが甘かった。"
-                            ]
+                                "I was naive."
+                            ],
+                            "_original": "私は考えが甘かった。"
                         },
                         {
                             "code": 205,
@@ -1475,15 +1477,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ロセリア教会は、私がいた町を潰した。"
-                            ]
+                                "The Roselia Church destroyed the town I lived in."
+                            ],
+                            "_original": "ロセリア教会は、私がいた町を潰した。"
                         },
                         {
                             "code": 101,
@@ -1493,15 +1497,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "私を殺すためだけに。"
-                            ]
+                                "All just to kill me."
+                            ],
+                            "_original": "私を殺すためだけに。"
                         },
                         {
                             "code": 101,
@@ -1511,15 +1517,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "街の人は記憶操作され、私の記憶を消された。"
-                            ]
+                                "The townspeople had their memories manipulated, and all\nmemory of me was erased."
+                            ],
+                            "_original": "街の人は記憶操作され、私の記憶を消された。"
                         },
                         {
                             "code": 101,
@@ -1529,15 +1537,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "私は間一髪、襲撃から逃れた。"
-                            ]
+                                "I barely escaped the attack."
+                            ],
+                            "_original": "私は間一髪、襲撃から逃れた。"
                         },
                         {
                             "code": 221,
@@ -1552,15 +1562,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "しかし、ロセリア教会の追跡は執拗だった。"
-                            ]
+                                "But the Roselia Church's pursuit was relentless."
+                            ],
+                            "_original": "しかし、ロセリア教会の追跡は執拗だった。"
                         },
                         {
                             "code": 101,
@@ -1570,22 +1582,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "陸ではロセリア教会に追われて、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "海ではロセリア教会と連携した海洋族に追われた。"
-                            ]
+                                "On land, the Roselia Church hunted me, and at sea, the Sea\nFolk working with the Roselia Church hunted me."
+                            ],
+                            "_original": "陸ではロセリア教会に追われて、\n海ではロセリア教会と連携した海洋族に追われた。"
                         },
                         {
                             "code": 101,
@@ -1595,15 +1602,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "私は逃げた。逃げ続けた。"
-                            ]
+                                "I ran. I kept on running."
+                            ],
+                            "_original": "私は逃げた。逃げ続けた。"
                         },
                         {
                             "code": 101,
@@ -1613,15 +1622,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\N[1]に会いたい。"
-                            ]
+                                "I wanted to see \\N[1]."
+                            ],
+                            "_original": "\\N[1]に会いたい。"
                         },
                         {
                             "code": 101,
@@ -1631,15 +1642,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\N[1]に会えるまでは、と。"
-                            ]
+                                "Not until I could see \\N[1] again, I told myself."
+                            ],
+                            "_original": "\\N[1]に会えるまでは、と。"
                         },
                         {
                             "code": 201,

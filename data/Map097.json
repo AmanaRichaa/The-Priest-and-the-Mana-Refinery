@@ -2105,8 +2105,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "いっぱい遊んだ。"
-                            ]
+                                "We played a lot."
+                            ],
+                            "_original": "いっぱい遊んだ。"
                         },
                         {
                             "code": 201,

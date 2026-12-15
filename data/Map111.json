@@ -1478,15 +1478,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "私は何とか、とある人物の元までただりついた。"
-                            ]
+                                "Somehow, I managed to make my way to a certain person."
+                            ],
+                            "_original": "私は何とか、とある人物の元までただりついた。"
                         },
                         {
                             "code": 101,
@@ -1496,15 +1498,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "泣き叫びたかった。"
-                            ]
+                                "I wanted to scream and cry."
+                            ],
+                            "_original": "泣き叫びたかった。"
                         },
                         {
                             "code": 101,
@@ -1514,15 +1518,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "だけど。"
-                            ]
+                                "But."
+                            ],
+                            "_original": "だけど。"
                         },
                         {
                             "code": 101,
@@ -1532,15 +1538,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "今、私がすべきことはそれじゃない。"
-                            ]
+                                "That wasn't what I needed to do right now."
+                            ],
+                            "_original": "今、私がすべきことはそれじゃない。"
                         },
                         {
                             "code": 101,
@@ -1550,15 +1558,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "……許さない。絶対に許さない。"
-                            ]
+                                "...I won't forgive her. I will never forgive her."
+                            ],
+                            "_original": "……許さない。絶対に許さない。"
                         },
                         {
                             "code": 101,
@@ -1568,15 +1578,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "あの場所は、私の場所だ。"
-                            ]
+                                "That place is mine."
+                            ],
+                            "_original": "あの場所は、私の場所だ。"
                         },
                         {
                             "code": 101,
@@ -1586,15 +1598,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "絶対に。絶対に許さない。"
-                            ]
+                                "Never. I will never forgive her."
+                            ],
+                            "_original": "絶対に。絶対に許さない。"
                         },
                         {
                             "code": 101,
@@ -1604,15 +1618,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "しかも、私利私欲のために、\\N[1]の命を奪おうとしている。"
-                            ]
+                                "And on top of that, she's trying to take \\N[1]'s life for her own\nselfish gain."
+                            ],
+                            "_original": "しかも、私利私欲のために、\\N[1]の命を奪おうとしている。"
                         },
                         {
                             "code": 101,
@@ -1622,15 +1638,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "絶対に許さない。"
-                            ]
+                                "I will never forgive her."
+                            ],
+                            "_original": "絶対に許さない。"
                         },
                         {
                             "code": 101,
@@ -1640,15 +1658,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "私の全てを捧げても、絶対に許すわけにはいかない。"
-                            ]
+                                "Even if it costs me everything I have, I absolutely cannot\nforgive her."
+                            ],
+                            "_original": "私の全てを捧げても、絶対に許すわけにはいかない。"
                         },
                         {
                             "code": 101,
@@ -1658,15 +1678,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "泣く暇はなかった。"
-                            ]
+                                "There was no time to cry."
+                            ],
+                            "_original": "泣く暇はなかった。"
                         },
                         {
                             "code": 101,
@@ -1676,15 +1698,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "私はとある人物に聞いた。"
-                            ]
+                                "I asked that person."
+                            ],
+                            "_original": "私はとある人物に聞いた。"
                         },
                         {
                             "code": 101,
@@ -1694,15 +1718,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "どうすればいい？と。"
-                            ]
+                                "\"What should I do?\""
+                            ],
+                            "_original": "どうすればいい？と。"
                         },
                         {
                             "code": 101,
@@ -1712,15 +1738,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\N[1]を取り戻すためなら、救うためなら、何でもすると。"
-                            ]
+                                "I told them I'd do anything to get \\N[1] back, to save him."
+                            ],
+                            "_original": "\\N[1]を取り戻すためなら、救うためなら、何でもすると。"
                         },
                         {
                             "code": 221,
@@ -1735,15 +1763,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "とある人物は教えてくれた。\\N[1]を取り戻す方法を。"
-                            ]
+                                "That person told me. How to get \\N[1] back."
+                            ],
+                            "_original": "とある人物は教えてくれた。\\N[1]を取り戻す方法を。"
                         },
                         {
                             "code": 101,
@@ -1753,15 +1783,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "私しかできないとも言った。"
-                            ]
+                                "They also said I was the only one who could do it."
+                            ],
+                            "_original": "私しかできないとも言った。"
                         },
                         {
                             "code": 101,
@@ -1771,22 +1803,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "まずは、とある人物の手引きで、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "一番古い精製所で働くことになった。"
-                            ]
+                                "First, with that person's help, I started working at the\noldest refinery."
+                            ],
+                            "_original": "まずは、とある人物の手引きで、\n一番古い精製所で働くことになった。"
                         },
                         {
                             "code": 101,
@@ -1796,15 +1823,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ある理由から、精製所で事前の準備が必要だったからだ。"
-                            ]
+                                "For a certain reason, preparations had to be made at the\nRefinery in advance."
+                            ],
+                            "_original": "ある理由から、精製所で事前の準備が必要だったからだ。"
                         },
                         {
                             "code": 101,
@@ -1814,29 +1843,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "名前は、本名ではなく、セラにした。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\N[1]だけが知ってる名前、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "思い出してくれないかと期待を持ちながら。"
-                            ]
+                                "For my name, I didn't use my real one. I chose Sera. A name\nonly \\N[1] knows, hoping he might remember."
+                            ],
+                            "_original": "名前は、本名ではなく、セラにした。\n\\N[1]だけが知ってる名前、\n思い出してくれないかと期待を持ちながら。"
                         },
                         {
                             "code": 101,
@@ -1846,22 +1863,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "次に、\\N[1]を精製所に赴任させる。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "これも、とある人物が手引きしてくれた。"
-                            ]
+                                "Next, \\N[1] had to be assigned to the Refinery. That person\narranged this as well."
+                            ],
+                            "_original": "次に、\\N[1]を精製所に赴任させる。\nこれも、とある人物が手引きしてくれた。"
                         },
                         {
                             "code": 101,
@@ -1871,22 +1883,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "とある人物がここまで、出来ることに疑問を覚えたが、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "私は\\N[1]が救えるなら何でも良かった。"
-                            ]
+                                "I did wonder how that person was able to do this much, but\nas long as I could save \\N[1], nothing else mattered."
+                            ],
+                            "_original": "とある人物がここまで、出来ることに疑問を覚えたが、\n私は\\N[1]が救えるなら何でも良かった。"
                         },
                         {
                             "code": 101,
@@ -1896,29 +1903,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "精製所は、いわゆる陸の孤島。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "強力な結界が張ってある。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "ゼパエルといえども遠隔で干渉しづらい。"
-                            ]
+                                "The Refinery is cut off from the world, like an island on\nland. A powerful barrier surrounds it. Even Zepael would\nhave a hard time interfering from afar."
+                            ],
+                            "_original": "精製所は、いわゆる陸の孤島。\n強力な結界が張ってある。\nゼパエルといえども遠隔で干渉しづらい。"
                         },
                         {
                             "code": 101,
@@ -1928,22 +1923,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "赴任してきたら。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "記憶の水晶で、ゼパエルとの記憶を一度隠す。"
-                            ]
+                                "Once he was assigned here, I would use the Memory Crystal to\ntemporarily hide his memories of Zepael."
+                            ],
+                            "_original": "赴任してきたら。\n記憶の水晶で、ゼパエルとの記憶を一度隠す。"
                         },
                         {
                             "code": 101,
@@ -1953,29 +1943,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "本来であれば、今すぐにでも消したいが、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "消してしまうと、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "即座にゼパエルに気が付かれてしまう可能性が高いようだ。"
-                            ]
+                                "Ideally, I'd want to erase them right away, but it seemed\nthat if I did, there was a high chance Zepael would notice\nimmediately."
+                            ],
+                            "_original": "本来であれば、今すぐにでも消したいが、\n消してしまうと、\n即座にゼパエルに気が付かれてしまう可能性が高いようだ。"
                         },
                         {
                             "code": 101,
@@ -1985,15 +1963,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "あとは、私のイルカ族としての能力が必要だった。"
-                            ]
+                                "After that, my abilities as a member of the Dolphin Clan\nwere needed."
+                            ],
+                            "_original": "あとは、私のイルカ族としての能力が必要だった。"
                         },
                         {
                             "code": 101,
@@ -2003,15 +1983,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "エコーロケーション。"
-                            ]
+                                "Echolocation."
+                            ],
+                            "_original": "エコーロケーション。"
                         },
                         {
                             "code": 101,
@@ -2021,15 +2003,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "キスを通じて、記憶にではなく、魂に訴えかける。"
-                            ]
+                                "Through a kiss, I'd reach out not to his memories, but to\nhis soul."
+                            ],
+                            "_original": "キスを通じて、記憶にではなく、魂に訴えかける。"
                         },
                         {
                             "code": 101,
@@ -2039,22 +2023,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "まさか、こんなところで、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "イルカ族の力が必要にあるとは思わなかった。"
-                            ]
+                                "I never imagined I'd need the power of the Dolphin Clan in a\nplace like this."
+                            ],
+                            "_original": "まさか、こんなところで、\nイルカ族の力が必要にあるとは思わなかった。"
                         },
                         {
                             "code": 101,
@@ -2064,15 +2043,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ここまでお膳立てはできるが、最終的には\\N[1]次第。"
-                            ]
+                                "I can set the stage this far, but in the end, it's all up to\n\\N[1]."
+                            ],
+                            "_original": "ここまでお膳立てはできるが、最終的には\\N[1]次第。"
                         },
                         {
                             "code": 101,
@@ -2082,15 +2063,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ゼパエルにすぐにバレてしまう可能性もある。"
-                            ]
+                                "There's also a chance Zepael will find out right away."
+                            ],
+                            "_original": "ゼパエルにすぐにバレてしまう可能性もある。"
                         },
                         {
                             "code": 101,
@@ -2100,15 +2083,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "そして…準備を進め数年後。"
-                            ]
+                                "And then... after years of preparation."
+                            ],
+                            "_original": "そして…準備を進め数年後。"
                         },
                         {
                             "code": 231,
@@ -2155,15 +2140,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "再び、\\N[1]と出会った。"
-                            ]
+                                "I met \\N[1] once again."
+                            ],
+                            "_original": "再び、\\N[1]と出会った。"
                         },
                         {
                             "code": 101,
@@ -2173,22 +2160,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "私にとって、\\N[1]といることができた日々は、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "本当に幸せだった。"
-                            ]
+                                "The days I got to spend with \\N[1] made me truly happy."
+                            ],
+                            "_original": "私にとって、\\N[1]といることができた日々は、\n本当に幸せだった。"
                         },
                         {
                             "code": 101,
@@ -2198,22 +2180,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "私を忘れている苦しさは当然あった。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "だけど、それ以上に。"
-                            ]
+                                "Of course, it hurt that he'd forgotten me. But even more\nthan that..."
+                            ],
+                            "_original": "私を忘れている苦しさは当然あった。\nだけど、それ以上に。"
                         },
                         {
                             "code": 101,
@@ -2223,15 +2200,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "もう一度会えて、たくさん話せて…"
-                            ]
+                                "Getting to see him again, getting to talk with him so\nmuch..."
+                            ],
+                            "_original": "もう一度会えて、たくさん話せて…"
                         },
                         {
                             "code": 101,
@@ -2241,15 +2220,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "私は幸せだった。"
-                            ]
+                                "I was happy."
+                            ],
+                            "_original": "私は幸せだった。"
                         },
                         {
                             "code": 101,
@@ -2259,15 +2240,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "あと、私ができることは…"
-                            ]
+                                "All that's left for me to do..."
+                            ],
+                            "_original": "あと、私ができることは…"
                         },
                         {
                             "code": 101,
@@ -2277,15 +2260,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\N[1]を信じる。それだけ。"
-                            ]
+                                "Is believe in \\N[1]. That's all."
+                            ],
+                            "_original": "\\N[1]を信じる。それだけ。"
                         },
                         {
                             "code": 221,

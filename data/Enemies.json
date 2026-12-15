@@ -39,7 +39,7 @@
             }
         ],
         "gold": 0,
-        "name": "セラ",
+        "name": "Sera",
         "note": "<characterName:level1>\n<characterIndex:0>\n<faceName:level1>\n<faceIndex:0>\n<maskedFaceName:level1.W>\n<srpgClass: >\n<faceIndex:0>\n<srpgMove:10>\n<hideHpMp:true>\n\n<SRPG_MESSAGE>\n\\FS[25]\\UL[Tier/Type]  [[段階|0:\\I[34]|3:\\I[41]]]\n\\FS[25]\\UL[Debuffs]    [[2|\\I[128]]]\n\n\\FS[25]\\UL[Residue]　[[段階|5:イルカのキャップ]]\n\n</SRPG_MESSAGE>\n\n<SRPG_LEFT_MESSAGE>\n\\FS[23]\\UL[概要]\\FS[18]\n[[1|主人公の秘書兼精製所の運営サポートとして派遣されたイルカの淫魔。]]\n</SRPG_LEFT_MESSAGE>\n\n<SRPG_LEFT_MESSAGE_2>\n\\FS[23]\\UL[個別情報]\\FS[18]\n[[3|非脱走\nC-Vは0、S-Vゲージが10になってもS-Vは点灯しない。]]\n[[4|退室時にHPとWPを全回復してくれる。]]\n</SRPG_LEFT_MESSAGE_2>",
         "params": [
             120,
@@ -50,7 +50,10 @@
             30,
             20,
             20
-        ]
+        ],
+        "_original": {
+            "name": "セラ"
+        }
     },
     {
         "id": 2,
@@ -105,7 +108,7 @@
             }
         ],
         "gold": 0,
-        "name": "ヘイズ",
+        "name": "Haze",
         "note": "<characterName:level1>\n<characterIndex:1>\n<faceName:level1>\n<faceIndex:1>\n<maskedFaceName:level1.W>\n<srpgClass:　>\n<srpgLevel:α>\n<srpgMove:10>\n<hideHpMp:true>\n\n<damageCondition1:physical,1.2+20,102>\n<damageCondition2:physical,1.6,103>\n<damageCondition3:physical,2+9999,104>\n\n<SRPG_MESSAGE>\n\\FS[25]\\UL[Tier/Type]  [[段階|0:\\I[34]|3:\\I[41]]]\n\\FS[25]\\UL[Debuffs]    [[段階|2:\\I[129]\\I[100]|3:\\I[129]\\I[130]\\I[100]\\I[105]|4:\\I[129]\\I[130]\\I[131]\\I[100]\\I[105]\\I[110]]]\n           [[3|\\I[123]]]\n\\FS[25]\\UL[Residue]　[[段階|2:ヘイズのミルク]]\n\n</SRPG_MESSAGE>\n\n<SRPG_MESSAGE_S409>\n\\FS[23]対象情報：確認不能\n</SRPG_MESSAGE_S409>\n\n<SRPG_LEFT_MESSAGE>\n\\FS[23]\\UL[概要]\\FS[18]\n[[1|ご褒美♡をあげることが大好きなおっとりな羊のお姉さん。]]\n\\FS[23]\\UL[C-V情報]\\FS[18]\n[[3|\\I[130]が付与されるごとに-1]]\n</SRPG_LEFT_MESSAGE>\n\n<SRPG_LEFT_MESSAGE_2>\n\\FS[23]\\UL[個別情報]\\FS[18]\n[[4|[脱走時スキル］\nミルクの甘い香り♡：ダメージなし。対象の状況によって、\\I[129]\\I[130]\\I[131]いずれかを付与する。]]\n</SRPG_LEFT_MESSAGE_2>\n\n<SRPG_LEFT_MESSAGE_S409>\n\\FS[23]対象情報：確認不能\n</SRPG_LEFT_MESSAGE_S409>\n\n<SRPG_LEFT_MESSAGE_2_S409>\n\\FS[23]対象情報：確認不能\n</SRPG_LEFT_MESSAGE_2_S409>",
         "params": [
             120,
@@ -116,7 +119,10 @@
             30,
             999,
             100
-        ]
+        ],
+        "_original": {
+            "name": "ヘイズ"
+        }
     },
     {
         "id": 3,
@@ -171,7 +177,7 @@
             }
         ],
         "gold": 0,
-        "name": "ウィチアン",
+        "name": "Wichian",
         "note": "<characterName:level1>\n<characterIndex:2>\n<faceName:level1>\n<faceIndex:2>\n<srpgClass:　>\n<srpgLevel:α>\n<srpgMove:10>\n<hideHpMp:true>\n\n<damageCondition1:physical,1.2+20,105>\n<damageCondition2:physical,1.6,106>\n<damageCondition3:physical,2+9999,107>\n\n<SRPG_MESSAGE>\n\\FS[25]\\UL[Tier/Type]  [[段階|0:\\I[34]|3:\\I[41]]]\n\\FS[25]\\UL[Debuffs]    [[段階|2:\\I[132]\\I[98]|3:\\I[132]\\I[133]\\I[98]\\I[103]|4:\\I[132]\\I[133]\\I[134]\\I[98]\\I[103]\\I[108]]]　\n \n\\FS[25]\\UL[Residue]　[[段階|5:猫パンチ]]\n</SRPG_MESSAGE>\n\n<SRPG_MESSAGE_S409>\n\\FS[23]対象情報：確認不能\n</SRPG_MESSAGE_S409>\n\n\n<SRPG_LEFT_MESSAGE>\n\\FS[23]\\UL[概要]\\FS[18]\n[[1|誰ふり構わず、すりすりする甘えたがりなシャム猫の淫魔。]]\n\\FS[23]\\UL[C-V情報]\\FS[18]\n[[3|\\I[132]\\I[133]\\I[134]のいずれかが従業員に付いた後、\nそのステートが従業員全員から解除されるごとに-1]]\n</SRPG_LEFT_MESSAGE>\n\n<SRPG_LEFT_MESSAGE_2>\n\\FS[23]\\UL[個別情報]\\FS[18]\n[[4|[脱走時スキル]\nウィチアンの甘える♡:\\I[132]\\I[133]\\I[134]いずれかを付与する。]]\n</SRPG_LEFT_MESSAGE_2>\n\n<SRPG_LEFT_MESSAGE_S409>\n\\FS[23]対象情報：確認不能\n</SRPG_LEFT_MESSAGE_S409>\n\n\n<SRPG_LEFT_MESSAGE_2_S409>\n\\FS[23]対象情報：確認不能\n</SRPG_LEFT_MESSAGE_2_S409>",
         "params": [
             120,
@@ -182,7 +188,10 @@
             30,
             999,
             100
-        ]
+        ],
+        "_original": {
+            "name": "ウィチアン"
+        }
     },
     {
         "id": 4,
@@ -237,7 +246,7 @@
             }
         ],
         "gold": 0,
-        "name": "セルル",
+        "name": "Selulu",
         "note": "<characterName:level1>\n<characterIndex:3>\n<faceName:level1>\n<faceIndex:3>\n<srpgClass:　>\n<srpgLevel:α>\n<srpgMove:10>\n<hideHpMp:true>\n\n<damageCondition1:magic,1.2+20,111>\n<damageCondition2:magic,1.6,112>\n<damageCondition3:magic,2+9999,113>\n\n<SRPG_MESSAGE>\n\\FS[25]\\UL[Tier/Type]  [[段階|0:\\I[34]|3:\\I[57]]]\n\\FS[25]\\UL[Debuffs]    [[段階|2:\\I[135]\\I[97]|3:\\I[135]\\I[136]\\I[97]\\I[102]|4:\\I[135]\\I[136]\\I[137]\\I[97]\\I[102]\\I[107]]]　\n \n\\FS[25]\\UL[Residue]　[[段階|2:アザラシの被り物]]\n</SRPG_MESSAGE>\n\n<SRPG_MESSAGE_S409>\n\\FS[23]対象情報：確認不能\n</SRPG_MESSAGE_S409>\n\n\n<SRPG_LEFT_MESSAGE>\n\\FS[23]\\UL[特記事項]\\FS[18]\n[[1|無表情なアザラシの帽子を被った淫魔]]\n\\FS[23]\\UL[C-V情報]\\FS[18]\n[[3|[アザラシの帽子]を装備していない従業員が、精製作業を開始すると-1]]\n[[4|[アザラシの帽子]を装備している従業員が、精製作業を開始すると初期値に戻る。]]\n</SRPG_LEFT_MESSAGE>\n\n<SRPG_LEFT_MESSAGE_2>\n\\FS[23]\\UL[個別情報]\\FS[18]\n[[4|[脱走時スキル]\nセルルの見つめる:[アザラシの帽子]を強制装備。\\I[135]\\I[136]\\I[137]いずれかを付与する。]]\n</SRPG_LEFT_MESSAGE_2>\n\n<SRPG_LEFT_MESSAGE_S409>\n\\FS[23]対象情報：確認不能\n</SRPG_LEFT_MESSAGE_S409>\n\n\n<SRPG_LEFT_MESSAGE_2_S409>\n\\FS[23]対象情報：確認不能\n</SRPG_LEFT_MESSAGE_2_S409>",
         "params": [
             120,
@@ -248,7 +257,10 @@
             30,
             999,
             100
-        ]
+        ],
+        "_original": {
+            "name": "セルル"
+        }
     },
     {
         "id": 5,
@@ -303,7 +315,7 @@
             }
         ],
         "gold": 0,
-        "name": "イマリ",
+        "name": "Imari",
         "note": "<characterName:level1>\n<characterIndex:4>\n<faceName:level1>\n<faceIndex:4>\n<srpgClass:　>\n<srpgLevel:α>\n<srpgMove:10>\n<hideHpMp:true>\n\n<damageCondition1:magic,1.2+20,108>\n<damageCondition2:magic,1.6,109>\n<damageCondition3:magic,2+9999,110>\n\n<SRPG_MESSAGE>\n\\FS[25]\\UL[Tier/Type]  [[段階|0:\\I[34]|3:\\I[57]]]\n\\FS[25]\\UL[Debuffs]    [[段階|2:\\I[138]\\I[100]|3:\\I[138]\\I[139]\\I[100]\\I[105]|4:\\I[138]\\I[139]\\I[140]\\I[100]\\I[105]\\I[110]]]　\n           [[4|\\I[124]\\I[125]]] \n\\FS[25]\\UL[Residue]　[[段階|5:ハートが出る銃]]\n</SRPG_MESSAGE>\n\n<SRPG_MESSAGE_S409>\n\\FS[23]対象情報：確認不能\n</SRPG_MESSAGE_S409>\n\n<SRPG_LEFT_MESSAGE>\n\\FS[23]\\UL[特記事項]\\FS[18]\n[[1|ギャルでオタクに理解があるインプの淫魔]]\n\\FS[23]\\UL[C-V情報]\\FS[18]\n[[3|\\I[114]\\I[119]\\I[124]いずれかのステートが解除されるごとに-1]]\n</SRPG_LEFT_MESSAGE>\n\n<SRPG_LEFT_MESSAGE_2>\n\\FS[23]\\UL[個別情報]\\FS[18]\n[[段階|4:[脱走時スキル]\nイマリのチャーム:\\I[119]\\I[139]以上の状態で\\I[7]になる。　　　　　　　　　\n|5:[脱走時スキル]\nイマリのチャーム:\\I[119]\\I[139]以上の状態で\\I[7]になる。\n　　　　　　　　　イマリに負けた記憶があると\\I[140]が付与される。]]\n</SRPG_LEFT_MESSAGE_2>\n\n<SRPG_LEFT_MESSAGE_S409>\n\\FS[23]対象情報：確認不能\n</SRPG_LEFT_MESSAGE_S409>\n\n<SRPG_LEFT_MESSAGE_2_S409>\n\\FS[23]対象情報：確認不能\n</SRPG_LEFT_MESSAGE_2_S409>",
         "params": [
             120,
@@ -314,7 +326,10 @@
             30,
             999,
             10
-        ]
+        ],
+        "_original": {
+            "name": "イマリ"
+        }
     },
     {
         "id": 6,
@@ -493,7 +508,7 @@
             }
         ],
         "gold": 0,
-        "name": "フラウ",
+        "name": "Frau",
         "note": "<characterName:tier-β>\n<characterIndex:0>\n<faceName:tier-β>\n<faceIndex:0>\n<srpgClass:　>\n<srpgLevel:α>\n<srpgMove:10>\n<hideHpMp:true>\n\n<damageCondition1:physical,1.2+20,117>\n<damageCondition2:physical,1.6,118>\n<damageCondition3:physical,2+9999,119>\n\n<SRPG_MESSAGE>\n\\FS[25]\\UL[Tier/Type]  [[段階|0:\\I[34]|3:\\I[42]]]\n\\FS[25]\\UL[Debuffs]    [[段階|2:\\I[147]\\I[100]|3:\\I[147]\\I[148]\\I[100]\\I[105]|4:\\I[147]\\I[148]\\I[149]\\I[100]\\I[105]\\I[110]]]\n           [[4|\\I[98]\\I[103]\\I[108]\\I[115]\\I[120]\\I[125]]]\n\\FS[25]\\UL[Residue]　[[段階|5:うごめく蔦]]\n\n</SRPG_MESSAGE>\n\n<SRPG_MESSAGE_S409>\n\\FS[23]対象情報：確認不能\n</SRPG_MESSAGE_S409>\n\n<SRPG_LEFT_MESSAGE>\n\\FS[23]\\UL[概要]\\FS[18]\n[[1|あざとく煽るメスガキアルラウネ]]\n\\FS[23]\\UL[C-V情報]\\FS[18]\n[[3|\\I[105]\\I[110]が付与されるごとに-1]]\n[[4|\\I[118]\\I[123]が付与されるごとに-1]]\n[[S368|\\I[160]が付与されるごとに-1]]\n</SRPG_LEFT_MESSAGE>\n\n<SRPG_LEFT_MESSAGE_2>\n\\FS[23]\\UL[個別情報]\\FS[18]\n[[段階|4:[脱走時スキル]\nフラウのドレイン:\\I[115]を段階的に付与される。対象のHPが50％以下で\\I[116]が確率付与。　　　　　　　　　\n|5:[脱走時スキル]\nフラウのドレイン:\\I[115]を段階的に付与される。対象のHPが50％以下で\\I[116]が確率付与。　　\n　　　　　　　　　フラウに負けた記憶があると\\I[147]を段階的に付与される。]]\n</SRPG_LEFT_MESSAGE_2>\n\n<SRPG_LEFT_MESSAGE_S409>\n\\FS[23]対象情報：確認不能\n</SRPG_LEFT_MESSAGE_S409>\n\n<SRPG_LEFT_MESSAGE_2_S409>\n\\FS[23]対象情報：確認不能\n</SRPG_LEFT_MESSAGE_2_S409>",
         "params": [
             180,
@@ -504,7 +519,10 @@
             46,
             999,
             10
-        ]
+        ],
+        "_original": {
+            "name": "フラウ"
+        }
     },
     {
         "id": 9,
@@ -800,7 +818,7 @@
             }
         ],
         "gold": 0,
-        "name": "カロア",
+        "name": "Kaloa",
         "note": "<characterName:tier-β>\n<characterIndex:1>\n<faceName:tier-β>\n<faceIndex:1>\n<srpgClass:　>\n<srpgLevel:α>\n<srpgMove:10>\n<hideHpMp:true>\n\n<damageCondition1:magic,1.2+20,114>\n<damageCondition2:magic,1.6,38,115>\n<damageCondition3:magic,2+9999,116>\n\n<SRPG_MESSAGE>\n\\FS[25]\\UL[Tier/Type]  [[段階|0:\\I[34]|3:\\I[58]]]\n\\FS[25]\\UL[Debuffs]    [[段階|2:\\I[144]\\I[96]|3:\\I[144]\\I[145]\\I[96]\\I[101]|4:\\I[144]\\I[145]\\I[146]\\I[96]\\I[101]\\I[106]]]\n           [[4|\\I[114]\\I[119]\\I[124]]]\n\\FS[25]\\UL[Residue]　[[段階|5:耳バン]]\n\n</SRPG_MESSAGE>\n\n<SRPG_MESSAGE_S409>\n\\FS[23]対象情報：確認不能\n</SRPG_MESSAGE_S409>\n\n<SRPG_LEFT_MESSAGE>\n\\FS[23]\\UL[概要]\\FS[18]\n[[1|癒しの歌を歌うマーメイド]]\n\\FS[23]\\UL[C-V情報]\\FS[18]\n[[3|\\I[7]が付与されるごとに-1]]\n[[4|従業員が\\I[56]状態になるごとに-1]]\n</SRPG_LEFT_MESSAGE>\n\n<SRPG_LEFT_MESSAGE_2>\n\\FS[23]\\UL[個別情報]\\FS[18]\n[[段階|2:[入室情報]\n精製作業中、\n\\I[100],\\I[97],\\I[99],\\I[98],\\I[112],\\I[114],\\I[113],\\I[115]系統の状態異常になっている際に\nランダムで1系統の状態異常を全回復する。\n|3:[入室情報]\n精製作業中、\n\\I[100],\\I[97],\\I[99],\\I[98],\\I[112],\\I[114],\\I[113],\\I[115]系統の状態異常になっている際に\nランダムで1系統の状態異常を全回復する。\n状態異常を回復すると、\\I[145]を付与する。すでに\\I[145]の場合は\\I[146]を付与する。\n回復しなかった時、\\I[144]を段階的に付与する。\n|4:[入室情報]\n精製作業中、\n\\I[100],\\I[97],\\I[99],\\I[98],\\I[112],\\I[114],\\I[113],\\I[115]系統の状態異常になっている際に\nランダムで1系統の状態異常を全回復する。\n状態異常を回復すると、\\I[145]を付与する。すでに\\I[145]の場合は\\I[146]を付与する。\n回復しなかった時、\\I[144]を段階的に付与する。\n[脱走時スキル]\n魅了の歌声:範囲内の従業員を近くまで引き寄せる。\\I[144]の系統を段階的に付与する。]]\n</SRPG_LEFT_MESSAGE_2>\n\n<SRPG_LEFT_MESSAGE_S409>\n\\FS[23]対象情報：確認不能\n</SRPG_LEFT_MESSAGE_S409>\n\n<SRPG_LEFT_MESSAGE_2_S409>\n\\FS[23]対象情報：確認不能\n</SRPG_LEFT_MESSAGE_2_S409>",
         "params": [
             180,
@@ -811,7 +829,10 @@
             46,
             999,
             10
-        ]
+        ],
+        "_original": {
+            "name": "カロア"
+        }
     },
     {
         "id": 14,
@@ -906,7 +927,7 @@
             }
         ],
         "gold": 0,
-        "name": "マリィ",
+        "name": "Marie",
         "note": "<characterName:tier-β>\n<characterIndex:2>\n<faceName:tier-β>\n<faceIndex:2>\n<srpgClass:　>\n<srpgLevel:α>\n<srpgMove:0>\n<hideHpMp:true>\n\n<SRPG_MESSAGE>\n\\FS[25]\\UL[Tier/Type]  [[段階|0:\\I[34]|3:\\I[40]]]\n\\FS[25]\\UL[Debuffs]    [[段階|2:\\I[141]\\I[100]|3:\\I[141]\\I[142]\\I[100]\\I[105]|4:\\I[141]\\I[142]\\I[143]\\I[100]\\I[105]\\I[110]]]\n\n\\FS[25]\\UL[Residue]　[[段階|5:教会の修道服]]\n\n</SRPG_MESSAGE>\n\n<SRPG_MESSAGE_S409>\n\\FS[23]対象情報：確認不能\n</SRPG_MESSAGE_S409>\n\n<SRPG_LEFT_MESSAGE>\n\\FS[23]\\UL[概要]\\FS[18]\n[[1|洗礼のために派遣されたロセリア教会のシスター少女]]\n\\FS[23]\\UL[C-V情報]\\FS[18]\n[[3|\\I[105]\\I[110]が付与されるごとに-1]]\n[[4|\\I[141]系統が解除されるごとに-1]]\n[[5|C-Vが0になると、ランダムな従業員3名に\\I[100]系統を付与する。]]\n</SRPG_LEFT_MESSAGE>\n\n<SRPG_LEFT_MESSAGE_2>\n\\FS[23]\\UL[個別情報]\\FS[18]\n[[段階|4:[入室情報]\n非脱走]]\n</SRPG_LEFT_MESSAGE_2>\n\n<SRPG_LEFT_MESSAGE_S409>\n\\FS[23]対象情報：確認不能\n</SRPG_LEFT_MESSAGE_S409>\n\n<SRPG_LEFT_MESSAGE_2_S409>\n\\FS[23]対象情報：確認不能\n</SRPG_LEFT_MESSAGE_2_S409>\n",
         "params": [
             180,
@@ -917,7 +938,10 @@
             46,
             999,
             10
-        ]
+        ],
+        "_original": {
+            "name": "マリィ"
+        }
     },
     {
         "id": 16,
@@ -958,7 +982,7 @@
             }
         ],
         "gold": 0,
-        "name": "マイ",
+        "name": "Mai",
         "note": "<characterName:tier-γ>\n<characterIndex:0>\n<faceName:tier-γ>\n<faceIndex:0>\n<srpgClass: >\n<srpgMove:0>\n<hideHpMp:true>\n\n<SRPG_MESSAGE>\n\\FS[25]\\UL[Tier/Type]  [[段階|0:\\I[34]|3:\\I[59]]]\n\\FS[25]\\UL[Debuffs]    [[段階|2:\\I[150]\\I[96]|3:\\I[150]\\I[151]\\I[96]\\I[101]|4:\\I[150]\\I[151]\\I[152]\\I[96]\\I[101]\\I[106]]]\n\n\\FS[25]\\UL[Residue]　[[段階|5:キノコの髪留め]]\n\n</SRPG_MESSAGE>\n\n<SRPG_MESSAGE_S409>\n\\FS[23]対象情報：確認不能\n</SRPG_MESSAGE_S409>\n\n<SRPG_LEFT_MESSAGE>\n\\FS[23]\\UL[概要]\\FS[18]\n[[段階|1:引っ込み思案で少し思い込みが強いが、非常に協力的な淫魔。\n|4:自分が気に入った相手を永久に監視する、キノコを操るヤンデレ淫魔。]]\n\\FS[23]\\UL[C-V情報]\\FS[18]\n[[3|精製作業開始から入室しないと2ターンごとに-1]]\n[[4|最初に入室した従業員が入室するごとに初期値に戻る]]\n[[5|C-Vが0になると、従業員全体に固有の状態異常付与＋HPダメージ]]\n</SRPG_LEFT_MESSAGE>\n\n<SRPG_LEFT_MESSAGE_2>\n\\FS[23]\\UL[個別情報]\\FS[18]\n[[段階|3:[脱走情報]\n非脱走\n従業員が状態異常になっている場合、入室不可\n精製作業が他の同じtierより１ターン早く完了する。\n|4:[脱走情報]\n非脱走\n従業員が状態異常になっている場合、入室不可\n精製作業が他の同じtierより１ターン早く完了する。\n最初に入室した従業員以外は入室不可\n最初に入室した従業員が他の部屋で精製作業を行ったり、\n一部の淫魔のスキルを受けると\\I[150]が段階で付与される。\n|5:[脱走情報]\n非脱走\n従業員が状態異常になっている場合、入室不可\n精製作業が他の同じtierより１ターン早く完了する。\n最初に入室した従業員以外は入室不可\n最初に入室した従業員が他の部屋で精製作業を行ったり、\n一部の淫魔のスキルを受けると\\I[150]が段階で付与される。\n最初に入室した従業員が、\n\\I[152]が付与されているor\\I[150]\\I[151]以外の状態異常が付与されている状態で、\n再度、マイの精製部屋に入室すると、彼女に射精する。\n|6:[脱走情報]\n非脱走\n従業員が状態異常になっている場合、入室不可\n精製作業が他の同じtierより１ターン早く完了する。\n最初に入室した従業員以外は入室不可\n最初に入室した従業員が他の部屋で精製作業を行ったり、\n一部の淫魔のスキルを受けると\\I[150]が段階で付与される。\n最初に入室した従業員が、\n\\I[152]が付与されているor\\I[150]\\I[151]以外の状態異常が付与されている状態で、\n再度、マイの精製部屋に入室すると、彼女に射精する。\n彼女に射精した場合は、その部屋は使用不可、従業員は彼女に囚われる。\n彼女に囚われると救助不可、毎敵ターン、全従業員にWPダメージ]]\n</SRPG_LEFT_MESSAGE_2>\n\n<SRPG_LEFT_MESSAGE_S409>\n\\FS[23]対象情報：確認不能\n</SRPG_LEFT_MESSAGE_S409>\n\n<SRPG_LEFT_MESSAGE_2_S409>\n\\FS[23]対象情報：確認不能\n</SRPG_LEFT_MESSAGE_2_S409>",
         "params": [
             240,
@@ -969,7 +993,10 @@
             66,
             20,
             20
-        ]
+        ],
+        "_original": {
+            "name": "マイ"
+        }
     },
     {
         "id": 17,
@@ -1024,7 +1051,7 @@
             }
         ],
         "gold": 0,
-        "name": "ルージュ",
+        "name": "Rouge",
         "note": "<characterName:tier-γ>\n<characterIndex:1>\n<faceName:tier-γ>\n<faceIndex:1>\n<srpgClass:　>\n<srpgMove:10>\n<hideHpMp:true>\n\n\n<SRPG_MESSAGE>\n\\FS[25]\\UL[Tier/Type]  [[段階|0:\\I[34]|3:\\I[59]]]\n\\FS[25]\\UL[Debuffs]    [[段階|2:\\I[154]\\I[97]|3:\\I[155]\\I[97]\\I[102]|4:\\I[156]\\I[97]\\I[102]\\I[107]]]\n           [[4|\\I[99]\\I[104]\\I[109]\\I[114]\\I[119]\\I[124]]] \n\\FS[25]\\UL[Residue]　[[段階|5:怪盗服]]\n\n</SRPG_MESSAGE>\n\n<SRPG_MESSAGE_S409>\n\\FS[23]対象情報：確認不能\n</SRPG_MESSAGE_S409>\n\n<SRPG_LEFT_MESSAGE>\n\\FS[23]\\UL[概要]\\FS[18]\n[[段階|1:夜に咲く一輪の花。巷をにぎわす女怪盗。]]\n\\FS[23]\\UL[C-V情報]\\FS[18]\nNONE\n</SRPG_LEFT_MESSAGE>\n\n<SRPG_LEFT_MESSAGE_2>\n\\FS[23]\\UL[個別情報]\\FS[18]\n[[段階|3:精製作業を行うと、従業員が退室時に必ず脱走する\n|4:精製作業を行うと、従業員が退室時に必ず脱走する\nこのタイミングで脱走する場合、残りWPに関わらず\\I[154]が付与される\n|5:精製作業を行うと、従業員が退室時に必ず脱走する\nこのタイミングで脱走する場合、残りWPに関わらず\\I[154]が付与される\nさらにWPが0の場合、\\I[156]が付与される\n|6:精製作業を行うと、従業員が退室時に必ず脱走する\nこのタイミングで脱走する場合、残りWPに関わらず\\I[154]が付与される\nさらにWPが0の場合、\\I[156]が付与される\n[脱走時スキル]\nルージュの投げキッス：範囲内の従業員一人に\\I[154]を付与した後、ランダムにワープする]]\n</SRPG_LEFT_MESSAGE_2>\n\n<SRPG_LEFT_MESSAGE_S409>\n\\FS[23]対象情報：確認不能\n</SRPG_LEFT_MESSAGE_S409>\n\n<SRPG_LEFT_MESSAGE_2_S409>\n\\FS[23]対象情報：確認不能\n</SRPG_LEFT_MESSAGE_2_S409>\n",
         "params": [
             180,
@@ -1035,7 +1062,10 @@
             50,
             999,
             100
-        ]
+        ],
+        "_original": {
+            "name": "ルージュ"
+        }
     },
     {
         "id": 18,
@@ -1152,7 +1182,7 @@
             }
         ],
         "gold": 0,
-        "name": "ルナ",
+        "name": "Luna",
         "note": "\n<characterName:tier-δ>\n<characterIndex:1>\n<faceName:tier-δ>\n<faceIndex:1>\n<srpgClass:　>\n<srpgMove:10>\n<hideHpMp:true>\n\n<SRPG_MESSAGE>\n\\FS[25]\\UL[Tier/Type]  [[段階|0:\\I[34]|3:\\I[61]]]\n\\FS[25]\\UL[Debuffs]    [[段階|2:\\I[163]\\I[100]|3:\\I[163]\\I[164]\\I[100]\\I[105]|4:\\I[163]\\I[164]\\I[165]\\I[100]\\I[105]\\I[110]]]　\n           [[4|\\I[97]\\I[102]\\I[107]\\I[114]\\I[119]\\I[124]]] \n\\FS[25]\\UL[Residue]　[[段階|5:月光の鎌]]\n</SRPG_MESSAGE>\n\n<SRPG_MESSAGE_S409>\n\\FS[23]対象情報：確認不能\n</SRPG_MESSAGE_S409>\n\n<SRPG_LEFT_MESSAGE>\n\\FS[23]\\UL[特記事項]\\FS[18]\n[[1|魅了の女王の名前で恐れられる上位サキュバス]]\n\\FS[23]\\UL[C-V情報]\\FS[18]\n[[3|ルナの精製部屋に入るごとに-1]]\n[[4|C-Vが0になるときに、入室した従業員に\\I[163]or\\I[165]が付与される。]]\n[[5|C-Vが0になるときに、入室した従業員がルナの部屋で精製作業の完了数が２回以上だと、\\I[165]が付与される。\n入室した従業員がルナの部屋で精製作業の完了数が２回未満だと、\\I[163]が付与される。]]\n</SRPG_LEFT_MESSAGE>\n\n<SRPG_LEFT_MESSAGE_2>\n\\FS[23]\\UL[個別情報]\\FS[18]\n[[段階|3:入室時にWPが規定値以下の従業員は作業できずに射精する。\n|4:入室時に現在のWPが300以下の従業員は作業できずに射精する。\n同じ従業員が2回目以降の入室時に現在のWPが規定値以下の従業員は作業できずに射精する。\n同じ従業員が2回目以降の退室時に、必ず\\I[164]が付与される。\n|5:入室時に現在のWPが300以下の従業員は作業できずに射精する。\n同じ従業員が2回目以降の入室時に現在のWPが350以下の従業員は作業できずに射精する。\n同じ従業員が2回目以降の退室時に、必ず\\I[164]が付与される。\n[脱走時スキル]\n魅了の視線:\\I[97]系統\\I[100]系統\\I[114]系統のいずれかの状態、もしくはWPが半分以下の従業員に\\I[163]を付与する。\n　　　　　　それ以外はWPにダメージ]]\n</SRPG_LEFT_MESSAGE_2>\n\n<SRPG_LEFT_MESSAGE_S409>\n\\FS[23]対象情報：確認不能\n</SRPG_LEFT_MESSAGE_S409>\n\n<SRPG_LEFT_MESSAGE_2_S409>\n\\FS[23]対象情報：確認不能\n</SRPG_LEFT_MESSAGE_2_S409>",
         "params": [
             300,
@@ -1163,7 +1193,10 @@
             86,
             10,
             10
-        ]
+        ],
+        "_original": {
+            "name": "ルナ"
+        }
     },
     {
         "id": 20,
@@ -1218,7 +1251,7 @@
             }
         ],
         "gold": 0,
-        "name": "カトレア",
+        "name": "Cattleya",
         "note": "<characterName:tier-ε>\n<characterIndex:2>\n<faceName:tier-ε>\n<faceIndex:2>\n<srpgClass:　>\n<srpgLevel:α>\n<srpgMove:8>\n<hideHpMp:true>\n\n<damageCondition1:physical,1.2+20,168>\n<damageCondition2:physical,1.6,169>\n<damageCondition3:physical,2+9999,170>\n\n<SRPG_MESSAGE>\n\\FS[25]\\UL[Tier/Type]  [[段階|0:\\I[34]|3:\\I[46]]]\n\\FS[25]\\UL[Debuffs]    [[段階|2:\\I[179]\\I[96]|3:\\I[179]\\I[180]\\I[96]\\I[101]|4:\\I[179]\\I[180]\\I[181]\\I[96]\\I[101]\\I[106]]]　\n           [[4|\\I[97]\\I[102]\\I[107]\\I[112]\\I[117]\\I[122]]] \n\\FS[25]\\UL[Residue]　[[段階|5:純白のベール]]\n</SRPG_MESSAGE>\n\n<SRPG_MESSAGE_S409>\n\\FS[23]対象情報：確認不能\n</SRPG_MESSAGE_S409>\n\n<SRPG_LEFT_MESSAGE>\n\\FS[23]\\UL[特記事項]\\FS[18]\n[[1|夫を探すウェディングサキュバス]]\n\\FS[23]\\UL[C-V情報]\\FS[18]\n[[3|\\I[112]系統、\\I[101]\\I[106]が解除されるごとに-1]]\n</SRPG_LEFT_MESSAGE>\n\n<SRPG_LEFT_MESSAGE_2>\n\\FS[23]\\UL[個別情報]\\FS[18]\n[[段階|3:入室時にレベルが規定値以下または\\I[97]系統が付与されている従業員は\\I[181]になる。\n|4:入室時にレベルが規定値以下または\\I[97]系統が付与されている従業員は\\I[181]になる。\nﾀｽｸ開始時と退室時に\\I[100]\\I[97]\\I[99]\\I[98]いずれかの系統をランダム1つ段階的に付与する。\n|5:入室時にレベルが35以下または\\I[97]系統が付与されている従業員は\\I[181]になる。\nﾀｽｸ開始時と退室時に\\I[100]\\I[97]\\I[99]\\I[98]いずれかの系統をランダム1つ段階的に付与する。\n[脱走時スキル]\n誓いのベル:脱走時の最初に\\I[179]状態の従業員を全て\\I[181]にする。\\I[179]状態の従業員がいない場合\\I[180]を付与する。\n|6:入室時にレベルが35以下または\\I[97]系統が付与されている従業員は\\I[181]になる。\nﾀｽｸ開始時と退室時に\\I[100]\\I[97]\\I[99]\\I[98]いずれかの系統をランダム1つ段階的に付与する。\n[脱走時スキル]\n誓いのベル:脱走時の最初に\\I[179]状態の従業員を全て\\I[181]にする。\\I[179]状態の従業員がいない場合\\I[180]を付与する。\n誓いのキス::\\I[179]\\I[180]\\I[117]\\I[122]が付与されていると、\\I[181]になる。それ以外は、\\I[180]になる。]]\n</SRPG_LEFT_MESSAGE_2>\n\n<SRPG_LEFT_MESSAGE_S409>\n\\FS[23]対象情報：確認不能\n</SRPG_LEFT_MESSAGE_S409>\n\n<SRPG_LEFT_MESSAGE_2_S409>\n\\FS[23]対象情報：確認不能\n</SRPG_LEFT_MESSAGE_2_S409>",
         "params": [
             360,
@@ -1229,7 +1262,10 @@
             106,
             10,
             10
-        ]
+        ],
+        "_original": {
+            "name": "カトレア"
+        }
     },
     {
         "id": 21,
@@ -1277,7 +1313,7 @@
             }
         ],
         "gold": 0,
-        "name": "ヒナ",
+        "name": "Hina",
         "note": "<characterName:tier-δ>\n<characterIndex:2>\n<faceName:tier-δ>\n<faceIndex:2>\n<srpgClass:　>\n<srpgMove:10>\n<hideHpMp:true>\n\n<damageCondition1:physical,1.2+20,147>\n<damageCondition2:physical,1.6,148>\n<damageCondition3:physical,2+9999,149>\n\n<SRPG_MESSAGE>\n\\FS[25]\\UL[Tier/Type]  [[段階|0:\\I[34]|3:\\I[45]]]\n\\FS[25]\\UL[Debuffs]    [[段階|2:\\I[169]|3:\\I[169]\\I[170]]]\n           [[4|\\I[99]\\I[104]\\I[109]\\I[112]\\I[117]\\I[122]]] \n\\FS[25]\\UL[Residue]　[[段階|5:恋の糸]]\n\n</SRPG_MESSAGE>\n\n<SRPG_MESSAGE_S409>\n\\FS[23]対象情報：確認不能\n</SRPG_MESSAGE_S409>\n\n<SRPG_LEFT_MESSAGE>\n\\FS[23]\\UL[概要]\\FS[18]\n[[段階|1:忘れられない恋へ堕とす魅了使いの淫魔]]\n\\FS[23]\\UL[C-V情報]\\FS[18]\n[[3|\\I[56]属性が付与されるごとに-1]]\n[[4|\\I[117]\\I[122]、\\I[119]\\I[124]が付与されるごとに-1]]\n[[5|\\I[128]が従業員に付与されるとC-Vは0になる]]\n</SRPG_LEFT_MESSAGE>\n\n<SRPG_LEFT_MESSAGE_2>\n\\FS[23]\\UL[個別情報]\\FS[18]\n[[段階|4:主人公は一度ヒナに敗北すると、ヒナの虜になる。\n[脱走時スキル]\n忘れられない恋:\\I[170]\\I[171]が付与されていない全従業員に\\I[169]を付与する。\n　　　　　　　 \\I[169]が付与されている全従業員に\\I[170]を付与する。\n段階|5:主人公は一度ヒナに敗北すると、ヒナの虜になる。\nヒナの精製部屋で精製作業を完了した従業員が再度入室すると、ヒナの虜になる。\n[脱走時スキル]\n忘れられない恋:\\I[170]\\I[171]が付与されていない全従業員に\\I[169]を付与する。\n　　　　　　　 \\I[169]が付与されている全従業員に\\I[170]を付与する。]]\n</SRPG_LEFT_MESSAGE_2>\n\n<SRPG_LEFT_MESSAGE_S409>\n\\FS[23]対象情報：確認不能\n</SRPG_LEFT_MESSAGE_S409>\n\n<SRPG_LEFT_MESSAGE_2_S409>\n\\FS[23]対象情報：確認不能\n</SRPG_LEFT_MESSAGE_2_S409>",
         "params": [
             300,
@@ -1288,7 +1324,10 @@
             86,
             10,
             10
-        ]
+        ],
+        "_original": {
+            "name": "ヒナ"
+        }
     },
     {
         "id": 22,
@@ -1383,7 +1422,7 @@
             }
         ],
         "gold": 0,
-        "name": "ラーネ",
+        "name": "Rane",
         "note": "<characterName:tier-γ>\n<characterIndex:2>\n<faceName:tier-γ>\n<faceIndex:2>\n<srpgClass: >\n<srpgMove:0>\n<hideHpMp:true>\n\n\n<SRPG_MESSAGE>\n\\FS[25]\\UL[Tier/Type]  [[段階|0:\\I[34]|3:\\I[60]]]\n\\FS[25]\\UL[Debuffs]    [[段階|2:\\I[157]\\I[100]|3:\\I[157]\\I[158]\\I[100]\\I[105]|4:\\I[157]\\I[158]\\I[159]\\I[100]\\I[105]\\I[110]]]\n           [[4|\\I[99]\\I[104]\\I[109]\\I[113]\\I[118]\\I[123]]] \n\\FS[25]\\UL[Residue]　[[段階|5:香る包帯]]\n\n</SRPG_MESSAGE>\n\n<SRPG_MESSAGE_S409>\n\\FS[23]対象情報：確認不能\n</SRPG_MESSAGE_S409>\n\n<SRPG_LEFT_MESSAGE>\n\\FS[21]\\UL[概要]\\FS[16]\n[[段階|1:どこか気品を感じるミイラの淫魔。]]\n\\FS[21]\\UL[C-V情報]\\FS[16]\n[[3|\\I[118],\\I[123]が全従業員に付与されるたびに-1]]\n[[4|\\I[158]が解除されるたびに-1]]\n</SRPG_LEFT_MESSAGE>\n\n<SRPG_LEFT_MESSAGE_2>\n\\FS[21]\\UL[個別情報]\\FS[16]\n[[段階|3:[脱走情報]\n非脱走\n退室時に必ず\\I[157]が付与される\n|4:[脱走情報]\n非脱走\n退室時に必ず\\I[157]が付与される\n\\I[157]が付与されると、一定ターン後に\\I[158]に変化する\n\\I[158]は他の従業員からスキル「拘束解除」によってのみ解除可能\n|5:[脱走情報]\n非脱走\n退室時に必ず\\I[157]が付与される\n\\I[157]が付与されると、一定ターン後に\\I[158]に変化する\n\\I[158]は他の従業員からスキル「拘束解除」によってのみ解除可能\n\\I[158]からさらに一定ターン後に\\I[159]になってしまう\nC-V,S-Vが0になると、従業員最大３人に\\I[157]が付与される]]\n</SRPG_LEFT_MESSAGE_2>\n\n<SRPG_LEFT_MESSAGE_S409>\n\\FS[23]対象情報：確認不能\n</SRPG_LEFT_MESSAGE_S409>\n\n<SRPG_LEFT_MESSAGE_2_S409>\n\\FS[23]対象情報：確認不能\n</SRPG_LEFT_MESSAGE_2_S409>",
         "params": [
             240,
@@ -1394,7 +1433,10 @@
             66,
             999,
             100
-        ]
+        ],
+        "_original": {
+            "name": "ラーネ"
+        }
     },
     {
         "id": 24,
@@ -1642,7 +1684,7 @@
             }
         ],
         "gold": 0,
-        "name": "ローズ",
+        "name": "Rose",
         "note": "<characterName:tier-γ>\n<characterIndex:3>\n<faceName:tier-γ>\n<faceIndex:3>\n<srpgClass: >\n<srpgMove:10>\n<hideHpMp:true>\n\n<damageCondition1:physical,1.2+20,140>\n<damageCondition2:physical,1.6,141>\n<damageCondition3:physical,2+9999,171>\n\n<SRPG_MESSAGE>\n\\FS[25]\\UL[Tier/Type]  [[段階|0:\\I[34]|3:\\I[43]]]\n\\FS[25]\\UL[Debuffs]  [[段階|2:\\I[160]\\I[96]|3:\\I[160]\\I[161]\\I[96]\\I[101]|4:\\I[160]\\I[161]\\I[162]\\I[200]\\I[96]\\I[101]\\I[106]]]\n         [[4|\\I[100]\\I[105]\\I[110]\\I[113]\\I[118]\\I[123]\\I[116]]] \n\\FS[25]\\UL[Residue]　[[段階|5:花粉砲]]\n\n</SRPG_MESSAGE>\n\n<SRPG_MESSAGE_S409>\n\\FS[23]対象情報：確認不能\n</SRPG_MESSAGE_S409>\n\n<SRPG_LEFT_MESSAGE>\n\\FS[21]\\UL[概要]\\FS[16]\n[[段階|1:甘い香りと優しく微笑むアルラウネの淫魔]]\n\\FS[21]\\UL[C-V情報]\\FS[16]\n[[3|\\I[116]が与されるごとに-1]]\n[[4|\\I[113]系統が付与されるごとに-1]]\n[[5|\\I[162]が付与されるたびに\\C[29]+1\\C[0]]]\n[[S368|\\I[147]が付与されるごとに-1]]\n</SRPG_LEFT_MESSAGE>\n\n<SRPG_LEFT_MESSAGE_2>\n\\FS[21]\\UL[個別情報]\\FS[16]\n[[段階|4:[脱走時スキル]\nローズの花びらの舞:\\I[161]が付与されている全従業員に\\I[7]を付与する。\n　　　　　　　　　 \\I[162]が付与されている全従業員に\\I[200]を付与する。\n                   \\I[161]\\I[162]が付与されていない全従業員に\\I[113]系統を段階的に付与する。\n|5:ローズの花びらの舞:\\I[161]が付与されている全従業員に\\I[7]を付与する。\n　　　　　　　　　 \\I[162]が付与されている全従業員に\\I[200]を付与する。\n                   \\I[161]\\I[162]が付与されていない全従業員に\\I[113]系統を段階的に付与する。\nローズのおすそわけ:ランダムで選ばれた1部屋のC-Vを-1]]\n　　　　　　　　　　　[[S368|フラウがいる場合、フラウの部屋のC-Vを-1]]\n</SRPG_LEFT_MESSAGE_2>\n\n<SRPG_LEFT_MESSAGE_S409>\n\\FS[23]対象情報：確認不能\n</SRPG_LEFT_MESSAGE_S409>\n\n<SRPG_LEFT_MESSAGE_2_S409>\n\\FS[23]対象情報：確認不能\n</SRPG_LEFT_MESSAGE_2_S409>",
         "params": [
             240,
@@ -1653,7 +1695,10 @@
             66,
             999,
             100
-        ]
+        ],
+        "_original": {
+            "name": "ローズ"
+        }
     },
     {
         "id": 28,
@@ -1887,7 +1932,7 @@
             }
         ],
         "gold": 0,
-        "name": "アリス",
+        "name": "Alice",
         "note": "<characterName:tier-δ>\n<characterIndex:0>\n<faceName:tier-δ>\n<faceIndex:0>\n<srpgClass:　>\n<srpgMove:7>\n<hideHpMp:true>\n\n<SRPG_MESSAGE>\n\\FS[25]\\UL[Tier/Type]  [[段階|0:\\I[34]|3:\\I[44]]]\n\\FS[25]\\UL[Debuffs]    [[段階|2:\\I[167]\\I[96]|3:\\I[167]\\I[96]\\I[101]|4:\\I[167]\\I[168]\\I[96]\\I[101]\\I[106]]]　\n           [[4|\\I[112]\\I[117]\\I[122]]] \n\\FS[25]\\UL[Residue]　[[段階|5:アリスのリボン]]\n</SRPG_MESSAGE>\n\n<SRPG_MESSAGE_S409>\n\\FS[23]対象情報：確認不能\n</SRPG_MESSAGE_S409>\n\n<SRPG_LEFT_MESSAGE>\n\\FS[23]\\UL[特記事項]\\FS[18]\n[[1|淫気をまとうボクっ子淫魔]]\n\\FS[23]\\UL[C-V情報]\\FS[18]\n[[3|従業員が\\I[7]属性、\\I[56]属性の状態になる、もしくは死亡するごとに-1]]\n[[4|\\I[117]\\I[122]が付与されるごとに-1]]\n</SRPG_LEFT_MESSAGE>\n\n<SRPG_LEFT_MESSAGE_2>\n\\FS[23]\\UL[個別情報]\\FS[18]\n[[段階|3:\\I[101]\\I[106]系統、\\I[112]系統のいずれかの従業員は作業できずに射精する。\n|4:\\I[101]\\I[106]系統、\\I[112]系統のいずれかの従業員は作業できずに射精する。\n同じ従業員が2回目以降の退室時に、必ず\\I[167]が付与される。\n\\I[167]の状態で、アリスの精製部屋に向かうと射精し、\\I[167]が付与される。\n|5:\\I[101]\\I[106]系統、\\I[112]系統のいずれかの従業員は作業できずに射精する。\n同じ従業員が2回目以降の退室時に、必ず\\I[167]が付与される。\n\\I[167]の状態で、アリスの精製部屋に向かうと射精し、\\I[167]が付与される。\n脱走時は一定ターン後に自分の部屋に戻る。]]\n[[段階|4:[脱走時スキル]\nアリスの淫気:毎敵ターンにHP,WPにダメージ＋\\I[112]系統を段階的に付与する。\n|5:[脱走時スキル]\nアリスの淫気:毎敵ターンにHP,WPにダメージ＋\\I[112]系統を段階的に付与する。\nキスの反撃：アリスに攻撃するとキスで反撃され確定で射精する]]\n</SRPG_LEFT_MESSAGE_2>\n\n<SRPG_LEFT_MESSAGE_S409>\n\\FS[23]対象情報：確認不能\n</SRPG_LEFT_MESSAGE_S409>\n\n<SRPG_LEFT_MESSAGE_2_S409>\n\\FS[23]対象情報：確認不能\n</SRPG_LEFT_MESSAGE_2_S409>",
         "params": [
             999999,
@@ -1898,7 +1943,10 @@
             999,
             10,
             10
-        ]
+        ],
+        "_original": {
+            "name": "アリス"
+        }
     },
     {
         "id": 32,
@@ -2146,7 +2194,7 @@
             }
         ],
         "gold": 0,
-        "name": "シャーロット",
+        "name": "Charlotte",
         "note": "<characterName:tier-ε>\n<characterIndex:0>\n<faceName:tier-ε>\n<faceIndex:0>\n<srpgClass:　>\n<srpgLevel:α>\n<srpgMove:10>\n<hideHpMp:true>\n\n<damageCondition1:physical,1.5+150,28>\n<damageCondition2:physical,2+300,29>\n<damageCondition3:physical,2+9999,30>\n\n<SRPG_MESSAGE>\n\\FS[25]\\UL[Tier/Type]  [[段階|0:\\I[34]|3:\\I[41]]]\n\\FS[25]\\UL[Debuffs]    [[段階|2:\\I[100]|3:\\I[100]\\I[105]|4:\\I[100]\\I[105]\\I[110]]]　\n \n\\FS[25]\\UL[Residue]　unknown\n</SRPG_MESSAGE>\n\n<SRPG_MESSAGE_S177>\n\n\\FS[25]\\UL[Tier/Type]  \\I[47]\n\\FS[25]\\UL[Debuffs]    [[S178|\\I[172]]]\\I[100]\\I[105]\\I[110]　\n           \\I[113]\\I[118]\\I[123]\\I[114]\\I[119]\\I[124]\n\\FS[25]\\UL[Residue]　九尾の衣\n</SRPG_MESSAGE_S177>\n\n<SRPG_MESSAGE_S409>\n\\FS[23]対象情報：確認不能\n</SRPG_MESSAGE_S409>\n\n<SRPG_LEFT_MESSAGE>\n\\FS[23]\\UL[特記事項]\\FS[18]\n[[1|明るい笑顔の人懐っこい狐の淫魔]]\n\\FS[23]\\UL[C-V情報]\\FS[18]\n[[3|\\I[100]系統が付与されるごとに-1]]\n[[4|C-Vが0になると、ランダムで一人の従業員の\\I[100]系統を全て解除する。]]\n\\FS[23]\\UL[個別情報]\\FS[18]\n[[3|非脱走]]\n\n</SRPG_LEFT_MESSAGE>\n\n<SRPG_LEFT_MESSAGE_S177>\n\\FS[23]\\UL[特記事項]\\FS[18]\n[[S177|見るものを狂わす九尾の狐]]　\n\\FS[23]\\UL[C-V情報]\\FS[18]\n[[S177|\\I[100]系統が付与されるごとに-1\n\\I[110]が解除されるごとに\\C[29]+1\\C[0]\nシャーロットの精製終了時、精製した従業員のレベルに応じて確率で-1]]\n</SRPG_LEFT_MESSAGE_S177>\n\n<SRPG_LEFT_MESSAGE_2_S177>　\n\\FS[23]\\UL[個別情報]\\FS[18]\n[[S177|九尾の抱擁:\\I[100]系統の時は、射精する。\\I[100]系統じゃないときは、\\I[105]を付与する。　　　　　　　　　\n九尾の淫香気:範囲内の全従業員に\\I[113]系統を付与する。]]　\n</SRPG_LEFT_MESSAGE_2_S177>\n\n<SRPG_LEFT_MESSAGE_S409>\n\\FS[23]対象情報：確認不能\n</SRPG_LEFT_MESSAGE_S409>\n\n<SRPG_LEFT_MESSAGE_2_S409>\n\\FS[23]対象情報：確認不能\n</SRPG_LEFT_MESSAGE_2_S409>\n",
         "params": [
             360,
@@ -2157,7 +2205,10 @@
             106,
             10,
             10
-        ]
+        ],
+        "_original": {
+            "name": "シャーロット"
+        }
     },
     {
         "id": 36,
@@ -2405,7 +2456,7 @@
             }
         ],
         "gold": 0,
-        "name": "クーラ",
+        "name": "Kula",
         "note": "<characterName:tier-ε>\n<characterIndex:1>\n<faceName:tier-ε>\n<faceIndex:1>\n<srpgClass:　>\n<srpgLevel:α>\n<srpgMove:8>\n<hideHpMp:true>\n\n<damageCondition1:physical,1.2+20,102>\n<damageCondition2:physical,1.6,103>\n<damageCondition3:physical,2+9999,104>\n\n<SRPG_MESSAGE>\n\\FS[25]\\UL[Tier/Type]  [[段階|0:\\I[34]|3:\\I[62]]]\n\\FS[25]\\UL[Debuffs]    [[段階|2:\\I[176]\\I[99]|3:\\I[176]\\I[177]\\I[99]\\I[104]|4:\\I[176]\\I[177]\\I[99]\\I[104]\\I[109]]]　\n           [[4|\\I[115]\\I[120]\\I[125]]]\n\\FS[25]\\UL[Residue]　[[段階|5:海姫の槍]]\n</SRPG_MESSAGE>\n\n<SRPG_MESSAGE_S409>\n\\FS[23]対象情報：確認不能\n</SRPG_MESSAGE_S409>\n\n\n<SRPG_LEFT_MESSAGE>\n\\FS[23]\\UL[特記事項]\\FS[18]\n[[1|海の王の第2王女]]\n\\FS[23]\\UL[C-V情報]\\FS[18]\n[[3|\\I[104]\\I[109]、\\I[120]\\I[125]が付与されるごとに-1]]\n[[4|淫魔が脱走するたびに-1]]\n[[5|従業員が離脱するたびに-1]]\n</SRPG_LEFT_MESSAGE>　　\n\n<SRPG_LEFT_MESSAGE_2>\n\\FS[23]\\UL[個別情報]\\FS[18]\n[[段階|3:入室時にレベルが規定値以下または、\\I[99]系統が付与されている従業員は作業できずに射精する。\n|4:入室時にレベルが規定値以下または、\\I[99]系統が付与されている従業員は作業できずに射精する。\n[脱走時スキル]\n触手拘束:全従業員から\\I[176]をランダムで2人に付与する。\n|5:入室時にレベルが35以下または、\\I[99]系統が付与されている従業員は作業できずに射精する。\n[脱走時スキル]\n触手拘束:全従業員から\\I[176]をランダムで2人に付与する。\n海姫の戯れ：全従業員から\\I[177]をランダムで2人に付与する。]]\n</SRPG_LEFT_MESSAGE_2>\n　　　　　　　\n<SRPG_LEFT_MESSAGE_S409>\n\\FS[23]対象情報：確認不能\n</SRPG_LEFT_MESSAGE_S409>\n\n<SRPG_LEFT_MESSAGE_2_S409>\n\\FS[23]対象情報：確認不能\n</SRPG_LEFT_MESSAGE_2_S409>",
         "params": [
             360,
@@ -2416,7 +2467,10 @@
             106,
             10,
             10
-        ]
+        ],
+        "_original": {
+            "name": "クーラ"
+        }
     },
     {
         "id": 40,
@@ -2533,7 +2587,7 @@
             }
         ],
         "gold": 0,
-        "name": "エリア",
+        "name": "Elia",
         "note": "<characterName:boss>\n<characterIndex:0>\n<faceName:boss>\n<faceIndex:0>\n<srpgClass:　>\n<srpgLevel:α>\n<srpgMove:10>\n<hideHpMp:true>\n\n<SRPG_MESSAGE>\n\\FS[25]\\UL[Tier/Type]  unknown\n\\FS[25]\\UL[Debuffs]    [[段階|2:\\I[182]\\I[99]|3:\\I[183]\\I[104]|4:\\I[184]\\I[109]]]　\n\n\\FS[25]\\UL[Residue]　unknown\n</SRPG_MESSAGE>\n\n\n<SRPG_LEFT_MESSAGE>\n\\FS[23]\\UL[特記事項]\\FS[18]\n[[1|恋を謳う性悪天使]]\n\\FS[23]\\UL[C-V情報]\\FS[18]\nunknown\n\\FS[23]\\UL[個別情報]\\FS[18]\n[[段階|3:キューピットアロー:\\I[183]状態で\\I[184]になる。　　　　　　　　　\n|4:回避:エリアが\\I[175]の状態の時、あらゆる攻撃が通らない。1ターン後解除される。]]\n</SRPG_LEFT_MESSAGE>\n\n<damageCondition1:physical,1.2+20,28,52>\n<damageCondition2:physical,2,29,53>\n<damageCondition3:physical,2+9999,30,54>",
         "params": [
             180,
@@ -2544,7 +2598,10 @@
             30,
             999,
             100
-        ]
+        ],
+        "_original": {
+            "name": "エリア"
+        }
     },
     {
         "id": 42,
@@ -2606,7 +2663,7 @@
             }
         ],
         "gold": 0,
-        "name": "メアリ",
+        "name": "Mary",
         "note": "<characterName:boss>\n<characterIndex:1>\n<faceName:boss>\n<faceIndex:1>\n<srpgClass:　>\n<srpgLevel:α>\n<srpgMove:5>\n<hideHpMp:true>\n\n<damageCondition1:physical,1.2+20,28,52>\n<damageCondition2:physical,2,29,53>\n<damageCondition3:physical,2+9999,30,54>\n\n<SRPG_MESSAGE>\n\\FS[25]\\UL[Tier/Type]  unknown\n\\FS[25]\\UL[Debuffs]    [[段階|2:\\I[192]\\I[99]|3:\\I[192]\\I[193]\\I[104]|4:\\I[192]\\I[193]\\I[194]\\I[109]]]　\n           [[2|\\I[195]\\I[196]\\I[197]\\I[198]\\I[199]]]\n\\FS[25]\\UL[Residue]　unknown\n</SRPG_MESSAGE>\n\n\n<SRPG_LEFT_MESSAGE>\n\\FS[23]\\UL[特記事項]\\FS[18]\n[[1|神出鬼没なスライムメイド]]\n\\FS[23]\\UL[C-V情報]\\FS[18]\nunknown\n\\FS[23]\\UL[個別情報]\\FS[18]\n[[段階|1:分身召喚：最初の行動時に分身を召喚する\n|2:分身召喚：最初の行動時に分身を召喚する\nメアリのキスマーク:\\I[195]系統を段階的に付与する。\n|3:分身召喚：最初の行動時に分身を召喚する\nメアリのキスマーク:\\I[195]系統を段階的に付与する。\nメアリのキス\\I[192]系統を段階的に付与する。\n]]\n</SRPG_LEFT_MESSAGE>",
         "params": [
             210,
@@ -2617,7 +2674,10 @@
             60,
             999,
             100
-        ]
+        ],
+        "_original": {
+            "name": "メアリ"
+        }
     },
     {
         "id": 43,
@@ -2672,7 +2732,7 @@
             }
         ],
         "gold": 0,
-        "name": "マユ",
+        "name": "Mayu",
         "note": "<characterName:boss>\n<characterIndex:2>\n<faceName:boss>\n<faceIndex:2>\n<srpgClass:　>\n<srpgLevel:α>\n<srpgMove:0>\n<hideHpMp:true>\n\n<SRPG_MESSAGE>\n\\FS[25]\\UL[Tier/Type]  unknown\n\\FS[25]\\UL[Debuffs]    [[段階|2:\\I[185]\\I[186]\\I[187]\\I[100]\\I[105]\\I[110]]]　\n\n\\FS[25]\\UL[Residue]　unknown\n</SRPG_MESSAGE>\n\n\n<SRPG_LEFT_MESSAGE>\n\\FS[23]\\UL[特記事項]\\FS[18]\n[[1|推し変禁止の小悪魔アイドル淫魔]]\n\\FS[23]\\UL[C-V情報]\\FS[18]\nunknown\n\\FS[23]\\UL[個別情報]\\FS[18]\n[[段階|2:小悪魔投げキッス:対象の従業員を引き寄せ、\\I[185]系統の状態異常を付与する。　　　　　　　　\nマユのファンサ:\\I[185]系統の状態異常を付与する。\n　　　　　　　　他の淫魔の固有が付いていると\\I[188]になる。　　\nマユのおっぱい握手会:\\I[100]系統の状態異常を付与する。\\I[105]以上で\\I[188]になる。]]\n</SRPG_LEFT_MESSAGE>\n\n<damageCondition1:physical,1.2+20,28,52>\n<damageCondition2:physical,2,29,53>\n<damageCondition3:physical,2+9999,30,54>",
         "params": [
             240,
@@ -2683,7 +2743,10 @@
             66,
             999,
             100
-        ]
+        ],
+        "_original": {
+            "name": "マユ"
+        }
     },
     {
         "id": 44,
@@ -2731,7 +2794,7 @@
             }
         ],
         "gold": 0,
-        "name": "セラ",
+        "name": "Sera",
         "note": "<characterName:boss>\n<characterIndex:4>\n<faceName:boss>\n<faceIndex:4>\n<maskedFaceName:boss.W>\n<srpgClass:　>\n<srpgLevel:α>\n<srpgMove:10>\n<hideHpMp:true>\n\n<damageCondition1:physical,1.2+20,37,40>\n<damageCondition2:physical,2,38,41>\n<damageCondition3:physical,2+9999,39,42>\n\n<SRPG_MESSAGE>\n\\FS[25]\\UL[Tier/Type]  unknown\n\\FS[25]\\UL[Debuffs]   \\I[208]\\I[209]\n\\FS[25]\\UL[Residue]　unknown\n</SRPG_MESSAGE>\n\n\n<SRPG_LEFT_MESSAGE>\n\\FS[23]\\UL[特記事項]\\FS[18]\n[[1|精製所を統べるもの]]\n\\FS[23]\\UL[C-V情報]\\FS[18]\nunknown\n\\FS[23]\\UL[個別情報]\\FS[18]\n・3ターンごとに、特殊なステート付与。\n</SRPG_LEFT_MESSAGE>\n\n",
         "params": [
             400,
@@ -2742,7 +2805,10 @@
             106,
             999,
             100
-        ]
+        ],
+        "_original": {
+            "name": "セラ"
+        }
     },
     {
         "id": 45,
@@ -2790,7 +2856,7 @@
             }
         ],
         "gold": 0,
-        "name": "ゼパエル",
+        "name": "Zepael",
         "note": "<characterName:boss>\n<characterIndex:5>\n<faceName:boss>\n<faceIndex:5>\n<maskedFaceName:boss.W>\n<srpgClass:　>\n<srpgLevel:α>\n<srpgMove:10>\n<hideHpMp:true>\n\n<damageCondition1:physical,1.2+20,28,52>\n<damageCondition2:physical,1.6,29,53>\n<damageCondition3:physical,2+9999,30,54>\n\n<SRPG_MESSAGE_S409>\n\\FS[23]対象情報：確認不能\n</SRPG_MESSAGE_S409>\n\n<SRPG_LEFT_MESSAGE_S409>\n\\FS[23]対象情報：確認不能\n</SRPG_LEFT_MESSAGE_S409>",
         "params": [
             360,
@@ -2801,7 +2867,10 @@
             106,
             999,
             100
-        ]
+        ],
+        "_original": {
+            "name": "ゼパエル"
+        }
     },
     {
         "id": 46,
@@ -2849,7 +2918,7 @@
             }
         ],
         "gold": 0,
-        "name": "ゼパエル（第二）",
+        "name": "Zepael (Second)",
         "note": "<characterName:boss>\n<characterIndex:5>\n<faceName:boss>\n<faceIndex:5>\n<maskedFaceName:boss.W>\n<srpgClass:　>\n<srpgLevel:α>\n<srpgMove:10>\n<hideHpMp:true>\n\n<damageCondition1:physical,1.2+20,28,52>\n<damageCondition2:physical,1.6,29,53>\n<damageCondition3:physical,2+9999,30,54>\n\n<SRPG_MESSAGE>\n\\FS[25]\\UL[Tier/Type]  unknown\n\\FS[25]\\UL[Debuffs]    [[段階|2:\\I[182]\\I[99]|3:\\I[183]\\I[104]|4:\\I[184]\\I[109]]]　\n\n\\FS[25]\\UL[Residue]　unknown\n</SRPG_MESSAGE>\n\n<SRPG_LEFT_MESSAGE_S419>\n\\FS[23]\\UL[特記事項]\\FS[18]\n四天魔『塗リカエルもの』\n\\FS[23]\\UL[C-V情報]\\FS[18]\nunknown\n\\FS[23]\\UL[個別情報]\\FS[18]\n・戦闘開始時、魔法陣を４か所に展開。\n・魔法陣展開時はゼパエルにダメージが通りにくくなる。\n・魔法陣展開中は、一定ターンごとに「塗りカワル世界」を使用\n・「塗りカワル世界」：３度受けてしまうと、強制敗北する。\n・魔法陣は魔法陣で待機することで解除可能。\n・魔法陣解除後、一定ターンで再度魔法陣を展開する。\n</SRPG_LEFT_MESSAGE_S419>",
         "params": [
             1000,
@@ -2860,7 +2929,10 @@
             106,
             999,
             100
-        ]
+        ],
+        "_original": {
+            "name": "ゼパエル（第二）"
+        }
     },
     {
         "id": 47,
@@ -2908,7 +2980,7 @@
             }
         ],
         "gold": 0,
-        "name": "ゼパエル",
+        "name": "Zepael",
         "note": "<characterName:boss>\n<characterIndex:5>\n<faceName:boss>\n<faceIndex:6>\n<maskedFaceName:boss.W>\n<srpgClass:　>\n<srpgLevel:α>\n<srpgMove:5>\n<hideHpMp:true>\n<aiIgnoreAiming>\n<aiIgnoreTgr>\n<aiTarget:1000 / (1 + $gameMap.distance(this.x, this.y, $gameMap.event(174).x, $gameMap.event(174).y))>\n\n<damageCondition1:physical,1.2+20,40>\n<damageCondition2:physical,2,41>\n<damageCondition3:physical,2+9999,42>\n\n<SRPG_MESSAGE>\n\\FS[25]\\UL[Tier/Type]  unknown\n\\FS[25]\\UL[Debuffs]   \\I[112]\\I[117]\\I[122]\n\\FS[25]\\UL[Residue]　unknown\n</SRPG_MESSAGE>\n\n\n<SRPG_LEFT_MESSAGE>\n\\FS[23]\\UL[特記事項]\\FS[18]\nゼパエルの分身\n\\FS[23]\\UL[C-V情報]\\FS[18]\nunknown\n\\FS[23]\\UL[個別情報]\\FS[18]\n・\\I[112]系統の攻撃をする。\n</SRPG_LEFT_MESSAGE>",
         "params": [
             179,
@@ -2919,7 +2991,10 @@
             53,
             999,
             100
-        ]
+        ],
+        "_original": {
+            "name": "ゼパエル"
+        }
     },
     {
         "id": 48,
@@ -2967,7 +3042,7 @@
             }
         ],
         "gold": 0,
-        "name": "ゼパエル",
+        "name": "Zepael",
         "note": "\n<characterName:boss>\n<characterIndex:5>\n<faceName:boss>\n<faceIndex:5>\n<maskedFaceName:boss.W>\n<srpgClass:　>\n<srpgLevel:α>\n<srpgMove:6>\n<hideHpMp:true>\n<aiIgnoreAiming>\n<aiIgnoreTgr>\n<aiTarget:1000 / (1 + $gameMap.distance(this.x, this.y, $gameMap.event(175).x, $gameMap.event(175).y))>\n\n<damageCondition1:physical,1.2+20,25>\n<damageCondition2:physical,2,26>\n<damageCondition3:physical,2+9999,27>\n\n<SRPG_MESSAGE>\n\\FS[25]\\UL[Tier/Type]  unknown\n\\FS[25]\\UL[Debuffs]   \\I[96]\\I[101]\\I[106]\n\\FS[25]\\UL[Residue]　unknown\n</SRPG_MESSAGE>\n\n\n<SRPG_LEFT_MESSAGE>\n\\FS[23]\\UL[特記事項]\\FS[18]\nゼパエルの分身\n\\FS[23]\\UL[C-V情報]\\FS[18]\nunknown\n\\FS[23]\\UL[個別情報]\\FS[18]\n・\\I[96]系統の攻撃をする。\n</SRPG_LEFT_MESSAGE>",
         "params": [
             180,
@@ -2978,7 +3053,10 @@
             53,
             999,
             100
-        ]
+        ],
+        "_original": {
+            "name": "ゼパエル"
+        }
     },
     {
         "id": 49,
@@ -3026,7 +3104,7 @@
             }
         ],
         "gold": 0,
-        "name": "ゼパエル",
+        "name": "Zepael",
         "note": "<characterName:boss>\n<characterIndex:5>\n<faceName:boss>\n<faceIndex:5>\n<maskedFaceName:boss.W>\n<srpgClass:　>\n<srpgLevel:α>\n<srpgMove:6>\n<hideHpMp:true>\n<aiIgnoreAiming>\n<aiIgnoreTgr>\n<aiTarget:1000 / (1 + $gameMap.distance(this.x, this.y, $gameMap.event(176).x, $gameMap.event(176).y))>\n\n<damageCondition1:physical,1.2+20,34>\n<damageCondition2:physical,2,35>\n<damageCondition3:physical,2+9999,36>\n\n<SRPG_MESSAGE>\n\\FS[25]\\UL[Tier/Type]  unknown\n\\FS[25]\\UL[Debuffs]   \\I[99]\\I[104]\\I[109]\n\\FS[25]\\UL[Residue]　unknown\n</SRPG_MESSAGE>\n\n\n<SRPG_LEFT_MESSAGE>\n\\FS[23]\\UL[特記事項]\\FS[18]\nゼパエルの分身\n\\FS[23]\\UL[C-V情報]\\FS[18]\nunknown\n\\FS[23]\\UL[個別情報]\\FS[18]\n・\\I[99]系統の攻撃をする。\n</SRPG_LEFT_MESSAGE>",
         "params": [
             180,
@@ -3037,7 +3115,10 @@
             53,
             999,
             100
-        ]
+        ],
+        "_original": {
+            "name": "ゼパエル"
+        }
     },
     {
         "id": 50,
@@ -3085,7 +3166,7 @@
             }
         ],
         "gold": 0,
-        "name": "ゼパエル",
+        "name": "Zepael",
         "note": "\n<characterName:boss>\n<characterIndex:5>\n<faceName:boss>\n<faceIndex:5>\n<maskedFaceName:boss.W>\n<srpgClass:　>\n<srpgLevel:α>\n<srpgMove:6>\n<hideHpMp:true>\n<aiIgnoreAiming>\n<aiIgnoreTgr>\n<aiTarget:1000 / (1 + $gameMap.distance(this.x, this.y, $gameMap.event(177).x, $gameMap.event(177).y))>\n\n<damageCondition1:physical,1.2+20,31>\n<damageCondition2:physical,2,32>\n<damageCondition3:physical,2+9999,33>\n\n<SRPG_MESSAGE>\n\\FS[25]\\UL[Tier/Type]  unknown\n\\FS[25]\\UL[Debuffs]   \\I[97]\\I[102]\\I[107]\n\\FS[25]\\UL[Residue]　unknown\n</SRPG_MESSAGE>\n\n\n<SRPG_LEFT_MESSAGE>\n\\FS[23]\\UL[特記事項]\\FS[18]\nゼパエルの分身\n\\FS[23]\\UL[C-V情報]\\FS[18]\nunknown\n\\FS[23]\\UL[個別情報]\\FS[18]\n・\\I[97]系統の攻撃をする。\n</SRPG_LEFT_MESSAGE>",
         "params": [
             180,
@@ -3096,7 +3177,10 @@
             53,
             999,
             100
-        ]
+        ],
+        "_original": {
+            "name": "ゼパエル"
+        }
     },
     {
         "id": 51,
@@ -3144,7 +3228,7 @@
             }
         ],
         "gold": 0,
-        "name": "メアリ分身1",
+        "name": "Mary Clone 1",
         "note": "<characterName:boss>\n<characterIndex:3>\n<faceName:boss>\n<faceIndex:3>\n<srpgClass:　>\n<srpgLevel:α>\n<srpgMove:4>\n<hideHpMp:true>\n\n<damageCondition1:physical,1.2+20,40>\n<damageCondition2:physical,2,41>\n<damageCondition3:physical,2+9999,4>",
         "params": [
             60,
@@ -3155,7 +3239,10 @@
             10,
             999,
             100
-        ]
+        ],
+        "_original": {
+            "name": "メアリ分身1"
+        }
     },
     {
         "id": 52,
@@ -3203,7 +3290,7 @@
             }
         ],
         "gold": 0,
-        "name": "メアリ分身2",
+        "name": "Mary Clone 2",
         "note": "<characterName:boss>\n<characterIndex:3>\n<faceName:boss>\n<faceIndex:3>\n<srpgClass:　>\n<srpgLevel:α>\n<srpgMove:4>\n<hideHpMp:true>\n\n<SRPG_MESSAGE>\n\\FS[25]\\UL[Tier/Type]  unknown\n\\FS[25]\\UL[Debuffs]    [[段階|2:\\I[195]]]　\n\n\\FS[25]\\UL[Residue]　unknown\n</SRPG_MESSAGE>\n\n<SRPG_LEFT_MESSAGE>\n\\FS[23]\\UL[概要]\\FS[18]\n[[1|メアリの分身体]]\n\\FS[23]\\UL[C-V情報]\\FS[18]\nunknown\n\\FS[23]\\UL[個別情報]\\FS[18]\n[[段階|3:メアリのキスマーク:\\I[195]系統を段階的に付与する。]]\n\n</SRPG_LEFT_MESSAGE>\n\n\n<damageCondition1:physical,1.2+20,40>\n<damageCondition2:physical,2,41>\n<damageCondition3:physical,2+9999,4>",
         "params": [
             60,
@@ -3214,7 +3301,10 @@
             10,
             999,
             100
-        ]
+        ],
+        "_original": {
+            "name": "メアリ分身2"
+        }
     },
     {
         "id": 53,
@@ -3262,7 +3352,7 @@
             }
         ],
         "gold": 0,
-        "name": "メアリ分身3",
+        "name": "Mary Clone 3",
         "note": "<characterName:boss>\n<characterIndex:3>\n<faceName:boss>\n<faceIndex:3>\n<srpgClass:　>\n<srpgLevel:α>\n<srpgMove:4>\n<hideHpMp:true>\n\n<SRPG_MESSAGE>\n\\FS[25]\\UL[Tier/Type]  unknown\n\\FS[25]\\UL[Debuffs]    [[段階|2:\\I[195]]]　\n\n\\FS[25]\\UL[Residue]　unknown\n</SRPG_MESSAGE>\n\n<SRPG_LEFT_MESSAGE>\n\\FS[23]\\UL[概要]\\FS[18]\n[[1|メアリの分身体]]\n\\FS[23]\\UL[C-V情報]\\FS[18]\nunknown\n\\FS[23]\\UL[個別情報]\\FS[18]\n[[段階|3:メアリのキスマーク:\\I[195]系統を段階的に付与する。]]\n\n</SRPG_LEFT_MESSAGE>\n\n<damageCondition1:physical,1.2+20,40>\n<damageCondition2:physical,2,41>\n<damageCondition3:physical,2+9999,4>\n",
         "params": [
             60,
@@ -3273,7 +3363,10 @@
             10,
             999,
             100
-        ]
+        ],
+        "_original": {
+            "name": "メアリ分身3"
+        }
     },
     {
         "id": 54,
@@ -3321,7 +3414,7 @@
             }
         ],
         "gold": 0,
-        "name": "メアリ分身4",
+        "name": "Mary Clone 4",
         "note": "<characterName:boss>\n<characterIndex:3>\n<faceName:boss>\n<faceIndex:3>\n<srpgClass:　>\n<srpgLevel:α>\n<srpgMove:4>\n<hideHpMp:true>\n\n<SRPG_MESSAGE>\n\\FS[25]\\UL[Tier/Type]  unknown\n\\FS[25]\\UL[Debuffs]    [[段階|2:\\I[195]]]　\n\n\\FS[25]\\UL[Residue]　unknown\n</SRPG_MESSAGE>\n\n<SRPG_LEFT_MESSAGE>\n\\FS[23]\\UL[概要]\\FS[18]\n[[1|メアリの分身体]]\n\\FS[23]\\UL[C-V情報]\\FS[18]\nunknown\n\\FS[23]\\UL[個別情報]\\FS[18]\n[[段階|3:メアリのキスマーク:\\I[195]系統を段階的に付与する。]]\n\n</SRPG_LEFT_MESSAGE>\n\n\n<damageCondition1:physical,1.2+20,40>\n<damageCondition2:physical,2,41>\n<damageCondition3:physical,2+9999,4>",
         "params": [
             60,
@@ -3332,7 +3425,10 @@
             10,
             999,
             100
-        ]
+        ],
+        "_original": {
+            "name": "メアリ分身4"
+        }
     },
     {
         "id": 55,
@@ -3380,7 +3476,7 @@
             }
         ],
         "gold": 0,
-        "name": "メアリ分身5",
+        "name": "Mary Clone 5",
         "note": "<characterName:boss>\n<characterIndex:3>\n<faceName:boss>\n<faceIndex:3>\n<srpgClass:　>\n<srpgLevel:α>\n<srpgMove:4>\n<hideHpMp:true>\n\n<SRPG_MESSAGE>\n\\FS[25]\\UL[Tier/Type]  unknown\n\\FS[25]\\UL[Debuffs]    [[段階|2:\\I[195]]]　\n\n\\FS[25]\\UL[Residue]　unknown\n</SRPG_MESSAGE>\n\n<SRPG_LEFT_MESSAGE>\n\\FS[23]\\UL[概要]\\FS[18]\n[[1|メアリの分身体]]\n\\FS[23]\\UL[C-V情報]\\FS[18]\nunknown\n\\FS[23]\\UL[個別情報]\\FS[18]\n[[段階|3:メアリのキスマーク:\\I[195]系統を段階的に付与する。]]\n\n</SRPG_LEFT_MESSAGE>\n\n<damageCondition1:physical,1.2+20,40>\n<damageCondition2:physical,2,41>\n<damageCondition3:physical,2+9999,4>",
         "params": [
             60,
@@ -3391,7 +3487,10 @@
             10,
             999,
             100
-        ]
+        ],
+        "_original": {
+            "name": "メアリ分身5"
+        }
     },
     {
         "id": 56,

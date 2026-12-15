@@ -208,7 +208,7 @@
         return Math.max(min, Math.min(max, Math.floor(result)));
     }
 
-    const MENU_NAME = String(params.MenuName || "ヘルプ");
+    const MENU_NAME = String(params.MenuName || "Help");
 
     const IMAGE_AREA_HEIGHT = numberParam(
         params.ImageAreaHeight || 270,
@@ -232,11 +232,11 @@
     );
 
     const defaultEntries = [
-        { Name: "基本操作", VisibleSwitch: "0", Pages: "[]" },
-        { Name: "入室", VisibleSwitch: "0", Pages: "[]" },
-        { Name: "残り回数", VisibleSwitch: "0", Pages: "[]" },
-        { Name: "ステート", VisibleSwitch: "0", Pages: "[]" },
-        { Name: "調査値", VisibleSwitch: "0", Pages: "[]" }
+        { Name: "Basic Controls", VisibleSwitch: "0", Pages: "[]" },
+        { Name: "Entering Rooms", VisibleSwitch: "0", Pages: "[]" },
+        { Name: "Remaining Uses", VisibleSwitch: "0", Pages: "[]" },
+        { Name: "States", VisibleSwitch: "0", Pages: "[]" },
+        { Name: "Research Level", VisibleSwitch: "0", Pages: "[]" }
     ];
 
     const rawEntries = params.HelpEntries === undefined
@@ -251,7 +251,7 @@
         }));
 
         return {
-            name: String(entry.Name || "ヘルプ"),
+            name: String(entry.Name || "Help"),
             visibleSwitch: Math.max(
                 0,
                 Math.floor(Number(entry.VisibleSwitch) || 0)
@@ -333,7 +333,7 @@
 
             if (entries.length === 0) {
                 this.addCommand(
-                    "表示できるヘルプがありません",
+                    "No help topics available",
                     "empty",
                     false
                 );
@@ -478,19 +478,19 @@
 
         makeCommandList() {
             this.addCommand(
-                "◀ 前へ",
+                "◀ Prev",
                 "previous",
                 this._pageIndex > 0
             );
 
             this.addCommand(
-                "一覧へ戻る",
+                "Back to List",
                 "back",
                 true
             );
 
             this.addCommand(
-                "次へ ▶",
+                "Next ▶",
                 "next",
                 this._pageIndex < this._pageCount - 1
             );

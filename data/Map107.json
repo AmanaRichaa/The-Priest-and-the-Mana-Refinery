@@ -1459,15 +1459,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "だけど…"
-                            ]
+                                "But..."
+                            ],
+                            "_original": "だけど…"
                         },
                         {
                             "code": 223,
@@ -1496,15 +1498,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ついに私は捕まった。"
-                            ]
+                                "In the end, I was caught."
+                            ],
+                            "_original": "ついに私は捕まった。"
                         },
                         {
                             "code": 212,
@@ -1562,15 +1566,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "拷問を受けた。"
-                            ]
+                                "They tortured me."
+                            ],
+                            "_original": "拷問を受けた。"
                         },
                         {
                             "code": 212,
@@ -1628,15 +1634,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "建前は、何を知ったのか吐き出させるため。"
-                            ]
+                                "On the surface, it was to make me spit out whatever I'd\nlearned."
+                            ],
+                            "_original": "建前は、何を知ったのか吐き出させるため。"
                         },
                         {
                             "code": 212,
@@ -1694,15 +1702,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "そんなこと既に知っているのに。"
-                            ]
+                                "Even though they already knew all of it."
+                            ],
+                            "_original": "そんなこと既に知っているのに。"
                         },
                         {
                             "code": 212,
@@ -1760,15 +1770,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "本音は知ったことを後悔させるように。"
-                            ]
+                                "The real reason was to make me regret ever finding out."
+                            ],
+                            "_original": "本音は知ったことを後悔させるように。"
                         },
                         {
                             "code": 212,
@@ -1826,15 +1838,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "そして、処刑されることになった。"
-                            ]
+                                "And then, I was sentenced to death."
+                            ],
+                            "_original": "そして、処刑されることになった。"
                         },
                         {
                             "code": 205,
@@ -1993,15 +2007,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "処刑される間際。"
-                            ]
+                                "Right before my execution..."
+                            ],
+                            "_original": "処刑される間際。"
                         },
                         {
                             "code": 221,
@@ -2016,15 +2032,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "私の脳裏に浮かんだのは、\\N[1]の顔だった…"
-                            ]
+                                "The face that came to my mind was \\N[1]'s..."
+                            ],
+                            "_original": "私の脳裏に浮かんだのは、\\N[1]の顔だった…"
                         },
                         {
                             "code": 101,
@@ -2034,15 +2052,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "もう一度…"
-                            ]
+                                "Just once more..."
+                            ],
+                            "_original": "もう一度…"
                         },
                         {
                             "code": 101,
@@ -2052,15 +2072,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "もう一度\\N[1]に会いたい…"
-                            ]
+                                "I wanted to see \\N[1] just once more..."
+                            ],
+                            "_original": "もう一度\\N[1]に会いたい…"
                         },
                         {
                             "code": 101,
@@ -2070,15 +2092,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "その時、声が聞こえた。"
-                            ]
+                                "That's when I heard a voice."
+                            ],
+                            "_original": "その時、声が聞こえた。"
                         },
                         {
                             "code": 223,

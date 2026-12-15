@@ -3,60 +3,78 @@
     {
         "id": 1,
         "expanded": true,
-        "name": "ｾﾞﾊﾟｴﾙ戦",
+        "name": "Zepael Battle",
         "order": 95,
         "parentId": 85,
         "scrollX": 1216.5,
-        "scrollY": 676.5
+        "scrollY": 676.5,
+        "_original": {
+            "name": "ｾﾞﾊﾟｴﾙ戦"
+        }
     },
     {
         "id": 2,
         "expanded": false,
-        "name": "回想部屋",
+        "name": "Recollection Room",
         "order": 72,
         "parentId": 27,
         "scrollX": 1216.5,
         "scrollY": 688.5,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "回想部屋"
+        }
     },
     {
         "id": 3,
         "expanded": true,
-        "name": "召喚用マップ",
+        "name": "Summoning Map",
         "order": 1,
         "parentId": 0,
         "scrollX": 1216.5,
-        "scrollY": 676.5
+        "scrollY": 676.5,
+        "_original": {
+            "name": "召喚用マップ"
+        }
     },
     null,
     {
         "id": 5,
         "expanded": true,
-        "name": "R2選択　S162on",
+        "name": "R2 Select　S162on",
         "order": 5,
         "parentId": 10,
         "scrollX": 1390.2857142857142,
-        "scrollY": 786.8571428571428
+        "scrollY": 786.8571428571428,
+        "_original": {
+            "name": "R2選択　S162on"
+        }
     },
     {
         "id": 6,
         "expanded": true,
-        "name": "休憩室",
+        "name": "Break Room",
         "order": 73,
         "parentId": 0,
         "scrollX": 1216.5,
         "scrollY": 676.5,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "休憩室"
+        }
     },
     {
         "id": 7,
         "expanded": true,
-        "name": "入口",
+        "name": "Entrance",
         "order": 2,
         "parentId": 0,
         "scrollX": 1216.5,
         "scrollY": 676.5,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "入口"
+        }
     },
     null,
     {
@@ -71,49 +89,64 @@
     {
         "id": 10,
         "expanded": true,
-        "name": "ST1導入",
+        "name": "ST1 Intro",
         "order": 3,
         "parentId": 0,
         "scrollX": 1228.5,
-        "scrollY": 676.5
+        "scrollY": 676.5,
+        "_original": {
+            "name": "ST1導入"
+        }
     },
     {
         "id": 11,
         "expanded": true,
-        "name": "ST3導入　S163",
+        "name": "ST3 Intro　S163",
         "order": 9,
         "parentId": 0,
         "scrollX": 1228.5,
-        "scrollY": 676.5
+        "scrollY": 676.5,
+        "_original": {
+            "name": "ST3導入　S163"
+        }
     },
     null,
     {
         "id": 13,
         "expanded": true,
-        "name": "R3選択 S163on",
+        "name": "R3 Select S163on",
         "order": 8,
         "parentId": 14,
         "scrollX": 884.7272727272727,
-        "scrollY": 492
+        "scrollY": 492,
+        "_original": {
+            "name": "R3選択 S163on"
+        }
     },
     {
         "id": 14,
         "expanded": true,
-        "name": "ST2導入　S162",
+        "name": "ST2 Intro　S162",
         "order": 6,
         "parentId": 0,
         "scrollX": 1228.5,
-        "scrollY": 676.5
+        "scrollY": 676.5,
+        "_original": {
+            "name": "ST2導入　S162"
+        }
     },
     null,
     {
         "id": 16,
         "expanded": true,
-        "name": "B1選択",
+        "name": "B1 Select",
         "order": 11,
         "parentId": 11,
         "scrollX": 1390.2857142857142,
-        "scrollY": 786.8571428571428
+        "scrollY": 786.8571428571428,
+        "_original": {
+            "name": "B1選択"
+        }
     },
     {
         "id": 17,
@@ -122,34 +155,46 @@
         "order": 10,
         "parentId": 11,
         "scrollX": 1412,
-        "scrollY": 640
+        "scrollY": 640,
+        "_original": {
+            "name": "stage.3　S163"
+        }
     },
     {
         "id": 18,
         "expanded": true,
-        "name": "ST4導入(部屋数3)B1",
+        "name": "ST4 Intro (Rooms: 3) B1",
         "order": 12,
         "parentId": 0,
         "scrollX": 1390.2857142857142,
-        "scrollY": 786.8571428571428
+        "scrollY": 786.8571428571428,
+        "_original": {
+            "name": "ST4導入(部屋数3)B1"
+        }
     },
     {
         "id": 19,
         "expanded": true,
-        "name": "stage.4(部屋数3)B1",
+        "name": "stage.4 (Rooms: 3) B1",
         "order": 13,
         "parentId": 18,
         "scrollX": 1390.2857142857142,
-        "scrollY": 786.8571428571428
+        "scrollY": 786.8571428571428,
+        "_original": {
+            "name": "stage.4(部屋数3)B1"
+        }
     },
     {
         "id": 20,
         "expanded": true,
-        "name": "R5選択 S165on",
+        "name": "R5 Select S165on",
         "order": 17,
         "parentId": 43,
         "scrollX": 832,
-        "scrollY": 624
+        "scrollY": 624,
+        "_original": {
+            "name": "R5選択 S165on"
+        }
     },
     null,
     null,
@@ -158,11 +203,14 @@
     {
         "id": 25,
         "expanded": true,
-        "name": "本番チェック",
+        "name": "Main Act Check",
         "order": 92,
         "parentId": 0,
         "scrollX": 1216.5,
-        "scrollY": 676.5
+        "scrollY": 676.5,
+        "_original": {
+            "name": "本番チェック"
+        }
     },
     {
         "id": 26,
@@ -171,530 +219,701 @@
         "order": 7,
         "parentId": 14,
         "scrollX": 1412,
-        "scrollY": 640
+        "scrollY": 640,
+        "_original": {
+            "name": "stage.2　S162"
+        }
     },
     {
         "id": 27,
         "expanded": true,
-        "name": "自室",
+        "name": "My Room",
         "order": 68,
         "parentId": 0,
         "scrollX": 1390.2857142857142,
         "scrollY": 786.8571428571428,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "自室"
+        }
     },
     null,
     {
         "id": 29,
         "expanded": false,
-        "name": "ｲﾍﾞﾝﾄチェック",
+        "name": "Event Check",
         "order": 97,
         "parentId": 68,
         "scrollX": 1081.3333333333333,
-        "scrollY": 636
+        "scrollY": 636,
+        "_original": {
+            "name": "ｲﾍﾞﾝﾄチェック"
+        }
     },
     null,
     {
         "id": 31,
         "expanded": true,
-        "name": "ヒナ1.2",
+        "name": "Hina 1.2",
         "order": 74,
         "parentId": 6,
         "scrollX": 1390.2857142857142,
         "scrollY": 786.8571428571428,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "ヒナ1.2"
+        }
     },
     {
         "id": 32,
         "expanded": true,
-        "name": "選択チェック1",
+        "name": "Selection Check 1",
         "order": 98,
         "parentId": 68,
         "scrollX": 1390.2857142857142,
-        "scrollY": 786.8571428571428
+        "scrollY": 786.8571428571428,
+        "_original": {
+            "name": "選択チェック1"
+        }
     },
     {
         "id": 33,
         "expanded": true,
-        "name": "選択チェック2",
+        "name": "Selection Check 2",
         "order": 99,
         "parentId": 32,
         "scrollX": 1390.2857142857142,
-        "scrollY": 786.8571428571428
+        "scrollY": 786.8571428571428,
+        "_original": {
+            "name": "選択チェック2"
+        }
     },
     {
         "id": 34,
         "expanded": true,
-        "name": "R6選択 S166on",
+        "name": "R6 Select S166on",
         "order": 20,
         "parentId": 42,
         "scrollX": 1390.2857142857142,
-        "scrollY": 786.8571428571428
+        "scrollY": 786.8571428571428,
+        "_original": {
+            "name": "R6選択 S166on"
+        }
     },
     {
         "id": 35,
         "expanded": true,
-        "name": "ST13導入(部屋数10)S170",
+        "name": "ST13 Intro (Rooms: 10) S170",
         "order": 40,
         "parentId": 0,
         "scrollX": 1216.5,
-        "scrollY": 676.5
+        "scrollY": 676.5,
+        "_original": {
+            "name": "ST13導入(部屋数10)S170"
+        }
     },
     {
         "id": 36,
         "expanded": true,
-        "name": "ST12導入(部屋数9)B3",
+        "name": "ST12 Intro (Rooms: 9) B3",
         "order": 37,
         "parentId": 0,
         "scrollX": 1216.5,
-        "scrollY": 676.5
+        "scrollY": 676.5,
+        "_original": {
+            "name": "ST12導入(部屋数9)B3"
+        }
     },
     {
         "id": 37,
         "expanded": true,
-        "name": "ST11導入(部屋数9)S169",
+        "name": "ST11 Intro (Rooms: 9) S169",
         "order": 34,
         "parentId": 0,
         "scrollX": 884.7272727272727,
-        "scrollY": 492
+        "scrollY": 492,
+        "_original": {
+            "name": "ST11導入(部屋数9)S169"
+        }
     },
     {
         "id": 38,
         "expanded": true,
-        "name": "ST10導入(部屋数8)S168",
+        "name": "ST10 Intro (Rooms: 8) S168",
         "order": 30,
         "parentId": 0,
         "scrollX": 1216.5,
-        "scrollY": 676.5
+        "scrollY": 676.5,
+        "_original": {
+            "name": "ST10導入(部屋数8)S168"
+        }
     },
     {
         "id": 39,
         "expanded": true,
-        "name": "ST9導入(部屋数7)S167",
+        "name": "ST9 Intro (Rooms: 7) S167",
         "order": 27,
         "parentId": 0,
         "scrollX": 1216.5,
-        "scrollY": 676.5
+        "scrollY": 676.5,
+        "_original": {
+            "name": "ST9導入(部屋数7)S167"
+        }
     },
     {
         "id": 40,
         "expanded": true,
-        "name": "ST8導入(部屋数6)B2",
+        "name": "ST8 Intro (Rooms: 6) B2",
         "order": 24,
         "parentId": 0,
         "scrollX": 1390.2857142857142,
-        "scrollY": 786.8571428571428
+        "scrollY": 786.8571428571428,
+        "_original": {
+            "name": "ST8導入(部屋数6)B2"
+        }
     },
     {
         "id": 41,
         "expanded": true,
-        "name": "ST7導入(部屋数6)S166",
+        "name": "ST7 Intro (Rooms: 6) S166",
         "order": 21,
         "parentId": 0,
         "scrollX": 832,
-        "scrollY": 624
+        "scrollY": 624,
+        "_original": {
+            "name": "ST7導入(部屋数6)S166"
+        }
     },
     {
         "id": 42,
         "expanded": true,
-        "name": "ST6導入(部屋数5)S165",
+        "name": "ST6 Intro (Rooms: 5) S165",
         "order": 18,
         "parentId": 0,
         "scrollX": 1216.5,
-        "scrollY": 676.5
+        "scrollY": 676.5,
+        "_original": {
+            "name": "ST6導入(部屋数5)S165"
+        }
     },
     {
         "id": 43,
         "expanded": true,
-        "name": "ST5導入(部屋数4)S164",
+        "name": "ST5 Intro (Rooms: 4) S164",
         "order": 15,
         "parentId": 0,
         "scrollX": 832,
-        "scrollY": 624
+        "scrollY": 624,
+        "_original": {
+            "name": "ST5導入(部屋数4)S164"
+        }
     },
     {
         "id": 44,
         "expanded": true,
-        "name": "ST15導入(部屋数12)S172",
+        "name": "ST15 Intro (Rooms: 12) S172",
         "order": 46,
         "parentId": 0,
         "scrollX": 1216.5,
-        "scrollY": 676.5
+        "scrollY": 676.5,
+        "_original": {
+            "name": "ST15導入(部屋数12)S172"
+        }
     },
     {
         "id": 45,
         "expanded": true,
-        "name": "ST14導入(部屋数11)S171",
+        "name": "ST14 Intro (Rooms: 11) S171",
         "order": 43,
         "parentId": 0,
         "scrollX": 884.7272727272727,
-        "scrollY": 492
+        "scrollY": 492,
+        "_original": {
+            "name": "ST14導入(部屋数11)S171"
+        }
     },
     {
         "id": 46,
         "expanded": true,
-        "name": "stage.5(部屋数4)S164",
+        "name": "stage.5 (Rooms: 4) S164",
         "order": 16,
         "parentId": 43,
         "scrollX": 1216,
-        "scrollY": 640
+        "scrollY": 640,
+        "_original": {
+            "name": "stage.5(部屋数4)S164"
+        }
     },
     {
         "id": 47,
         "expanded": true,
-        "name": "stage.6(部屋数5)S165",
+        "name": "stage.6 (Rooms: 5) S165",
         "order": 19,
         "parentId": 42,
         "scrollX": 1216,
-        "scrollY": 640
+        "scrollY": 640,
+        "_original": {
+            "name": "stage.6(部屋数5)S165"
+        }
     },
     {
         "id": 48,
         "expanded": true,
-        "name": "stage.7(部屋数6)S166",
+        "name": "stage.7 (Rooms: 6) S166",
         "order": 22,
         "parentId": 41,
         "scrollX": 1216,
-        "scrollY": 640
+        "scrollY": 640,
+        "_original": {
+            "name": "stage.7(部屋数6)S166"
+        }
     },
     {
         "id": 49,
         "expanded": true,
-        "name": "stage.8(部屋数6)B2",
+        "name": "stage.8 (Rooms: 6) B2",
         "order": 25,
         "parentId": 40,
         "scrollX": 1216.5,
-        "scrollY": 676.5
+        "scrollY": 676.5,
+        "_original": {
+            "name": "stage.8(部屋数6)B2"
+        }
     },
     {
         "id": 50,
         "expanded": true,
-        "name": "stage.9(部屋数7)S167",
+        "name": "stage.9 (Rooms: 7) S167",
         "order": 28,
         "parentId": 39,
         "scrollX": 1216.5,
-        "scrollY": 676.5
+        "scrollY": 676.5,
+        "_original": {
+            "name": "stage.9(部屋数7)S167"
+        }
     },
     {
         "id": 51,
         "expanded": true,
-        "name": "stage.10(部屋数8)S168",
+        "name": "stage.10 (Rooms: 8) S168",
         "order": 31,
         "parentId": 38,
         "scrollX": 1216.5,
-        "scrollY": 676.5
+        "scrollY": 676.5,
+        "_original": {
+            "name": "stage.10(部屋数8)S168"
+        }
     },
     {
         "id": 52,
         "expanded": true,
-        "name": "stage.11(部屋数9)S169",
+        "name": "stage.11 (Rooms: 9) S169",
         "order": 35,
         "parentId": 37,
         "scrollX": 1216.5,
-        "scrollY": 676.5
+        "scrollY": 676.5,
+        "_original": {
+            "name": "stage.11(部屋数9)S169"
+        }
     },
     {
         "id": 53,
         "expanded": true,
-        "name": "stage.12(部屋数9)B3",
+        "name": "stage.12 (Rooms: 9) B3",
         "order": 38,
         "parentId": 36,
         "scrollX": 1216.5,
-        "scrollY": 676.5
+        "scrollY": 676.5,
+        "_original": {
+            "name": "stage.12(部屋数9)B3"
+        }
     },
     {
         "id": 54,
         "expanded": true,
-        "name": "stage.13(部屋数10)S170",
+        "name": "stage.13 (Rooms: 10) S170",
         "order": 41,
         "parentId": 35,
         "scrollX": 1228.5,
-        "scrollY": 799.5
+        "scrollY": 799.5,
+        "_original": {
+            "name": "stage.13(部屋数10)S170"
+        }
     },
     {
         "id": 55,
         "expanded": true,
-        "name": "stage.14(部屋数11)S171",
+        "name": "stage.14 (Rooms: 11) S171",
         "order": 44,
         "parentId": 45,
         "scrollX": 1216.5,
-        "scrollY": 676.5
+        "scrollY": 676.5,
+        "_original": {
+            "name": "stage.14(部屋数11)S171"
+        }
     },
     {
         "id": 56,
         "expanded": true,
-        "name": "stage.15(部屋数12)S172",
+        "name": "stage.15 (Rooms: 12) S172",
         "order": 47,
         "parentId": 44,
         "scrollX": 1216.5,
-        "scrollY": 676.5
+        "scrollY": 676.5,
+        "_original": {
+            "name": "stage.15(部屋数12)S172"
+        }
     },
     {
         "id": 57,
         "expanded": true,
-        "name": "R7選択 S167on",
+        "name": "R7 Select S167on",
         "order": 26,
         "parentId": 40,
         "scrollX": 1216.5,
-        "scrollY": 676.5
+        "scrollY": 676.5,
+        "_original": {
+            "name": "R7選択 S167on"
+        }
     },
     {
         "id": 58,
         "expanded": true,
-        "name": "B2選択",
+        "name": "B2 Select",
         "order": 23,
         "parentId": 41,
         "scrollX": 1390.2857142857142,
-        "scrollY": 786.8571428571428
+        "scrollY": 786.8571428571428,
+        "_original": {
+            "name": "B2選択"
+        }
     },
     {
         "id": 59,
         "expanded": true,
-        "name": "R8選択 S168on",
+        "name": "R8 Select S168on",
         "order": 29,
         "parentId": 39,
         "scrollX": 1216.5,
-        "scrollY": 676.5
+        "scrollY": 676.5,
+        "_original": {
+            "name": "R8選択 S168on"
+        }
     },
     {
         "id": 60,
         "expanded": true,
-        "name": "R9選択 S169on",
+        "name": "R9 Select S169on",
         "order": 32,
         "parentId": 51,
         "scrollX": 1390.2857142857142,
-        "scrollY": 786.8571428571428
+        "scrollY": 786.8571428571428,
+        "_original": {
+            "name": "R9選択 S169on"
+        }
     },
     {
         "id": 61,
         "expanded": true,
-        "name": "R10選択 S170on",
+        "name": "R10 Select S170on",
         "order": 39,
         "parentId": 53,
         "scrollX": 1390.2857142857142,
-        "scrollY": 786.8571428571428
+        "scrollY": 786.8571428571428,
+        "_original": {
+            "name": "R10選択 S170on"
+        }
     },
     {
         "id": 62,
         "expanded": true,
-        "name": "B3選択",
+        "name": "B3 Select",
         "order": 36,
         "parentId": 52,
         "scrollX": 816,
-        "scrollY": 624
+        "scrollY": 624,
+        "_original": {
+            "name": "B3選択"
+        }
     },
     {
         "id": 63,
         "expanded": true,
-        "name": "R11選択 S171on",
+        "name": "R11 Select S171on",
         "order": 42,
         "parentId": 35,
         "scrollX": 1390.2857142857142,
-        "scrollY": 786.8571428571428
+        "scrollY": 786.8571428571428,
+        "_original": {
+            "name": "R11選択 S171on"
+        }
     },
     {
         "id": 64,
         "expanded": true,
-        "name": "R12選択 S172on",
+        "name": "R12 Select S172on",
         "order": 45,
         "parentId": 55,
         "scrollX": 1216.5,
-        "scrollY": 676.5
+        "scrollY": 676.5,
+        "_original": {
+            "name": "R12選択 S172on"
+        }
     },
     {
         "id": 65,
         "expanded": true,
-        "name": "ヒナ4",
+        "name": "Hina 4",
         "order": 76,
         "parentId": 6,
         "scrollX": 832,
         "scrollY": 624,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "ヒナ4"
+        }
     },
     null,
     null,
     {
         "id": 68,
         "expanded": true,
-        "name": "6人用試験1",
+        "name": "6-Person Test 1",
         "order": 93,
         "parentId": 25,
         "scrollX": 1216.5,
-        "scrollY": 676.5
+        "scrollY": 676.5,
+        "_original": {
+            "name": "6人用試験1"
+        }
     },
     null,
     null,
     {
         "id": 71,
         "expanded": true,
-        "name": "stage.16（通常→セラ戦）",
+        "name": "stage.16 (Normal → Sera Battle)",
         "order": 50,
         "parentId": 76,
         "scrollX": 1411.5,
-        "scrollY": 787.5
+        "scrollY": 787.5,
+        "_original": {
+            "name": "stage.16（通常→セラ戦）"
+        }
     },
     null,
     null,
     {
         "id": 74,
         "expanded": true,
-        "name": "セラ部屋",
+        "name": "Sera's Room",
         "order": 81,
         "parentId": 0,
         "scrollX": 1390.2857142857142,
         "scrollY": 786.8571428571428,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "セラ部屋"
+        }
     },
     {
         "id": 75,
         "expanded": true,
-        "name": "15最終",
+        "name": "15 Final",
         "order": 96,
         "parentId": 68,
         "scrollX": 1404,
-        "scrollY": 855.4285714285713
+        "scrollY": 855.4285714285713,
+        "_original": {
+            "name": "15最終"
+        }
     },
     {
         "id": 76,
         "expanded": true,
-        "name": "ST16導入(部屋数12)B4",
+        "name": "ST16 Intro (12 Rooms) B4",
         "order": 49,
         "parentId": 0,
         "scrollX": 1216.5,
-        "scrollY": 676.5
+        "scrollY": 676.5,
+        "_original": {
+            "name": "ST16導入(部屋数12)B4"
+        }
     },
     {
         "id": 77,
         "expanded": true,
-        "name": "セラ記憶",
+        "name": "Sera's Memories",
         "order": 53,
         "parentId": 91,
         "scrollX": 1390.2857142857142,
-        "scrollY": 786.8571428571428
+        "scrollY": 786.8571428571428,
+        "_original": {
+            "name": "セラ記憶"
+        }
     },
     {
         "id": 78,
         "expanded": true,
-        "name": "B4選択",
+        "name": "B4 Select",
         "order": 48,
         "parentId": 56,
         "scrollX": 884.7272727272727,
-        "scrollY": 492
+        "scrollY": 492,
+        "_original": {
+            "name": "B4選択"
+        }
     },
     {
         "id": 79,
         "expanded": true,
-        "name": "R4選択 S164on",
+        "name": "R4 Select S164on",
         "order": 14,
         "parentId": 18,
         "scrollX": 1390.2857142857142,
-        "scrollY": 786.8571428571428
+        "scrollY": 786.8571428571428,
+        "_original": {
+            "name": "R4選択 S164on"
+        }
     },
     {
         "id": 80,
         "expanded": true,
-        "name": "ヒナ5",
+        "name": "Hina 5",
         "order": 78,
         "parentId": 82,
         "scrollX": 816,
         "scrollY": 624,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "ヒナ5"
+        }
     },
     {
         "id": 81,
         "expanded": true,
-        "name": "ヒナ部屋",
+        "name": "Hina's Room",
         "order": 79,
         "parentId": 80,
         "scrollX": 1081.3333333333333,
         "scrollY": 601.3333333333334,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "ヒナ部屋"
+        }
     },
     {
         "id": 82,
         "expanded": true,
-        "name": "ヒナ5（選択肢）",
+        "name": "Hina 5 (Choices)",
         "order": 77,
         "parentId": 6,
         "scrollX": 1390.2857142857142,
-        "scrollY": 786.8571428571428
+        "scrollY": 786.8571428571428,
+        "_original": {
+            "name": "ヒナ5（選択肢）"
+        }
     },
     {
         "id": 83,
         "expanded": true,
-        "name": "ヒナ敗北後",
+        "name": "After Hina's Defeat",
         "order": 80,
         "parentId": 81,
         "scrollX": 1390.2857142857142,
-        "scrollY": 786.8571428571428
+        "scrollY": 786.8571428571428,
+        "_original": {
+            "name": "ヒナ敗北後"
+        }
     },
     {
         "id": 84,
         "expanded": true,
-        "name": "R9選択（ヒナのみ） S169on",
+        "name": "R9 Select (Hina Only) S169on",
         "order": 33,
         "parentId": 60,
         "scrollX": 1390.2857142857142,
-        "scrollY": 786.8571428571428
+        "scrollY": 786.8571428571428,
+        "_original": {
+            "name": "R9選択（ヒナのみ） S169on"
+        }
     },
     {
         "id": 85,
         "expanded": true,
-        "name": "12最終",
+        "name": "12 Final",
         "order": 94,
         "parentId": 68,
         "scrollX": 1216.5,
-        "scrollY": 676.5
+        "scrollY": 676.5,
+        "_original": {
+            "name": "12最終"
+        }
     },
     null,
     {
         "id": 87,
         "expanded": false,
-        "name": "自室（ゼパエル敗北）",
+        "name": "Own Room (Zepael Defeated)",
         "order": 70,
         "parentId": 27,
         "scrollX": 1390.2857142857142,
         "scrollY": 786.8571428571428,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "自室（ゼパエル敗北）"
+        }
     },
     {
         "id": 88,
         "expanded": true,
-        "name": "ゼパエル敗北",
+        "name": "Zepael Defeated",
         "order": 71,
         "parentId": 87,
         "scrollX": 1390.2857142857142,
-        "scrollY": 786.8571428571428
+        "scrollY": 786.8571428571428,
+        "_original": {
+            "name": "ゼパエル敗北"
+        }
     },
     {
         "id": 89,
         "expanded": true,
-        "name": "セラ部屋（trueのみ）",
+        "name": "Sera's Room (True Only)",
         "order": 82,
         "parentId": 74,
         "scrollX": 1216.5,
         "scrollY": 676.5,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "セラ部屋（trueのみ）"
+        }
     },
     {
         "id": 90,
         "expanded": true,
-        "name": "セラ隠し部屋（セラ戦前）",
+        "name": "Sera's Hidden Room (Before Sera Battle)",
         "order": 83,
         "parentId": 89,
         "scrollX": 1216.5,
         "scrollY": 676.5,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "セラ隠し部屋（セラ戦前）"
+        }
     },
     {
         "id": 91,
         "expanded": false,
-        "name": "セラ戦後",
+        "name": "After Sera Battle",
         "order": 51,
         "parentId": 76,
         "scrollX": 1216.5,
         "scrollY": 676.5,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "セラ戦後"
+        }
     },
     {
         "id": 92,
@@ -709,239 +928,311 @@
     {
         "id": 93,
         "expanded": true,
-        "name": "ｾﾞﾊﾟｴﾙ戦",
+        "name": "Zepael Battle",
         "order": 65,
         "parentId": 0,
         "scrollX": 1216.5,
-        "scrollY": 763.5
+        "scrollY": 763.5,
+        "_original": {
+            "name": "ｾﾞﾊﾟｴﾙ戦"
+        }
     },
     {
         "id": 94,
         "expanded": true,
-        "name": "過去1",
+        "name": "Past 1",
         "order": 84,
         "parentId": 0,
         "scrollX": 1216.5,
         "scrollY": 676.5,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "過去1"
+        }
     },
     {
         "id": 95,
         "expanded": false,
-        "name": "自室（イベント用）",
+        "name": "Own Room (For Events)",
         "order": 69,
         "parentId": 27,
         "scrollX": 1216.5,
         "scrollY": 676.5,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "自室（イベント用）"
+        }
     },
     {
         "id": 96,
         "expanded": true,
-        "name": "過去2-2",
+        "name": "Past 2-2",
         "order": 85,
         "parentId": 94,
         "scrollX": 1216.5,
         "scrollY": 676.5,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "過去2-2"
+        }
     },
     {
         "id": 97,
         "expanded": true,
-        "name": "過去3-3",
+        "name": "Past 3-3",
         "order": 88,
         "parentId": 98,
         "scrollX": 1216.5,
         "scrollY": 676.5,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "過去3-3"
+        }
     },
     {
         "id": 98,
         "expanded": true,
-        "name": "過去3-2",
+        "name": "Past 3-2",
         "order": 87,
         "parentId": 99,
         "scrollX": 1216.5,
         "scrollY": 676.5,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "過去3-2"
+        }
     },
     {
         "id": 99,
         "expanded": true,
-        "name": "過去3-1",
+        "name": "Past 3-1",
         "order": 86,
         "parentId": 94,
         "scrollX": 1216.5,
         "scrollY": 676.5,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "過去3-1"
+        }
     },
     {
         "id": 100,
         "expanded": true,
-        "name": "過去3-3",
+        "name": "Past 3-3",
         "order": 89,
         "parentId": 97,
         "scrollX": 1216.5,
         "scrollY": 676.5,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "過去3-3"
+        }
     },
     {
         "id": 101,
         "expanded": true,
-        "name": "過去3-4",
+        "name": "Past 3-4",
         "order": 90,
         "parentId": 100,
         "scrollX": 1216.5,
         "scrollY": 676.5,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "過去3-4"
+        }
     },
     {
         "id": 102,
         "expanded": true,
-        "name": "過去4",
+        "name": "Past 4",
         "order": 91,
         "parentId": 94,
         "scrollX": 1216.5,
         "scrollY": 676.5,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "過去4"
+        }
     },
     {
         "id": 103,
         "expanded": true,
-        "name": "セラ記憶1",
+        "name": "Sera's Memory 1",
         "order": 54,
         "parentId": 77,
         "scrollX": 1216.5,
         "scrollY": 676.5,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "セラ記憶1"
+        }
     },
     {
         "id": 104,
         "expanded": true,
-        "name": "セラ記憶2",
+        "name": "Sera's Memory 2",
         "order": 55,
         "parentId": 103,
         "scrollX": 1216.5,
         "scrollY": 676.5,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "セラ記憶2"
+        }
     },
     {
         "id": 105,
         "expanded": true,
-        "name": "セラ記憶3",
+        "name": "Sera's Memory 3",
         "order": 56,
         "parentId": 104,
         "scrollX": 1216.5,
         "scrollY": 676.5,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "セラ記憶3"
+        }
     },
     {
         "id": 106,
         "expanded": true,
-        "name": "セラ記憶4",
+        "name": "Sera's Memory 4",
         "order": 57,
         "parentId": 105,
         "scrollX": 1216.5,
         "scrollY": 676.5,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "セラ記憶4"
+        }
     },
     {
         "id": 107,
         "expanded": true,
-        "name": "セラ記憶5",
+        "name": "Sera's Memory 5",
         "order": 58,
         "parentId": 106,
         "scrollX": 1216.5,
         "scrollY": 676.5,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "セラ記憶5"
+        }
     },
     {
         "id": 108,
         "expanded": true,
-        "name": "セラ記憶6",
+        "name": "Sera's Memory 6",
         "order": 59,
         "parentId": 107,
         "scrollX": 1216.5,
         "scrollY": 676.5,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "セラ記憶6"
+        }
     },
     {
         "id": 109,
         "expanded": true,
-        "name": "セラ記憶7",
+        "name": "Sera's Memory 7",
         "order": 60,
         "parentId": 108,
         "scrollX": 1216.5,
         "scrollY": 676.5,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "セラ記憶7"
+        }
     },
     {
         "id": 110,
         "expanded": true,
-        "name": "セラ記憶8",
+        "name": "Sera's Memory 8",
         "order": 61,
         "parentId": 109,
         "scrollX": 884.7272727272727,
         "scrollY": 500.72727272727275,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "セラ記憶8"
+        }
     },
     {
         "id": 111,
         "expanded": true,
-        "name": "セラ記憶10",
+        "name": "Sera's Memory 10",
         "order": 63,
         "parentId": 112,
         "scrollX": 884.7272727272727,
         "scrollY": 500.72727272727275,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "セラ記憶10"
+        }
     },
     {
         "id": 112,
         "expanded": true,
-        "name": "セラ記憶9",
+        "name": "Sera's Memory 9",
         "order": 62,
         "parentId": 110,
         "scrollX": 893.4545454545455,
         "scrollY": 502.90909090909093,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "セラ記憶9"
+        }
     },
     {
         "id": 113,
         "expanded": true,
-        "name": "セラ記憶11",
+        "name": "Sera's Memory 11",
         "order": 64,
         "parentId": 111,
         "scrollX": 1216.5,
-        "scrollY": 676.5
+        "scrollY": 676.5,
+        "_original": {
+            "name": "セラ記憶11"
+        }
     },
     {
         "id": 114,
         "expanded": true,
-        "name": "ゼパエル戦後",
+        "name": "After Zepael Battle",
         "order": 66,
         "parentId": 93,
         "scrollX": 1296,
         "scrollY": 688.5,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "ゼパエル戦後"
+        }
     },
     {
         "id": 115,
         "expanded": true,
-        "name": "ヒナ3",
+        "name": "Hina 3",
         "order": 75,
         "parentId": 6,
         "scrollX": 1390.2857142857142,
         "scrollY": 786.8571428571428,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "ヒナ3"
+        }
     },
     {
         "id": 116,
         "expanded": true,
-        "name": "trueエンド",
+        "name": "True End",
         "order": 67,
         "parentId": 114,
         "scrollX": 1216.5,
         "scrollY": 676.5,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "trueエンド"
+        }
     }
 ]

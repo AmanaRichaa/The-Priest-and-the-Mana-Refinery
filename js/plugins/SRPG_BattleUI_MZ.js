@@ -122,7 +122,7 @@
 
   var parameters = PluginManager.parameters('SRPG_BattleUI_MZ');
   var _useTurnWindow = parameters['useTurnWindow'] || 'true';
-  var _textTurn = parameters['textTurn'] || 'ターン';
+  var _textTurn = parameters['textTurn'] || 'Turn';
   var _menuActorDisplayCount = Number(parameters['menuActorDisplayCount'] || 1);
   var _menuActorGraphicType = Number(parameters['menuActorGraphicType'] || 1);
 

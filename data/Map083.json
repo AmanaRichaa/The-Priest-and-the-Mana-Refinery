@@ -1483,15 +1483,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "お疲れ様です。"
-                            ]
+                                "Thank you for your hard work."
+                            ],
+                            "_original": "お疲れ様です。"
                         },
                         {
                             "code": 118,
@@ -1508,29 +1510,36 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "私に何か御用ですか？"
-                            ]
+                                "Is there something you need from me?"
+                            ],
+                            "_original": "私に何か御用ですか？"
                         },
                         {
                             "code": 102,
                             "indent": 0,
                             "parameters": [
                                 [
-                                    "職員の状態異常を回復",
-                                    "職員の記憶を消去",
-                                    "特になし"
+                                    "Cure staff status ailments",
+                                    "Erase staff memories",
+                                    "Nothing in particular"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "職員の状態異常を回復",
+                                "職員の記憶を消去",
+                                "特になし"
                             ]
                         },
                         {
@@ -1549,35 +1558,34 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "職員さん全員の状態異常を回復させます。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "よろしいですか？"
-                            ]
+                                "I'll cure the status ailments of all staff members. Is that\nall right?"
+                            ],
+                            "_original": "職員さん全員の状態異常を回復させます。\nよろしいですか？"
                         },
                         {
                             "code": 102,
                             "indent": 1,
                             "parameters": [
                                 [
-                                    "はい",
-                                    "いいえ"
+                                    "Yes",
+                                    "No"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "はい",
+                                "いいえ"
                             ]
                         },
                         {
@@ -1628,8 +1636,9 @@
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "全員の状態異常が回復した。"
-                            ]
+                                "All staff members' status ailments have been cured."
+                            ],
+                            "_original": "全員の状態異常が回復した。"
                         },
                         {
                             "code": 0,
@@ -1683,35 +1692,34 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "職員さん全員の淫魔との記憶を消去します。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "よろしいですか？"
-                            ]
+                                "I'll erase all staff members' memories of the succubi. Is\nthat all right?"
+                            ],
+                            "_original": "職員さん全員の淫魔との記憶を消去します。\nよろしいですか？"
                         },
                         {
                             "code": 102,
                             "indent": 1,
                             "parameters": [
                                 [
-                                    "はい",
-                                    "いいえ"
+                                    "Yes",
+                                    "No"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "はい",
+                                "いいえ"
                             ]
                         },
                         {
@@ -1761,8 +1769,9 @@
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "全員の淫魔との遭遇、敗北記憶が解除された。"
-                            ]
+                                "All staff members' memories of succubus encounters and\ndefeats have been cleared."
+                            ],
+                            "_original": "全員の淫魔との遭遇、敗北記憶が解除された。"
                         },
                         {
                             "code": 0,

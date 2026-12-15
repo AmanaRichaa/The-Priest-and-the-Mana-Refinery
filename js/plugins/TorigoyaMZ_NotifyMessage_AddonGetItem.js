@@ -246,15 +246,15 @@
             base: parseStringParam(parameters['base'], ''),
             baseGainSingleMessage: parseStringParam(
                 parameters['baseGainSingleMessage'],
-                '\\c[2]\\name\\c[0] を手に入れた！',
+                '\\c[2]\\name\\c[0] obtained!',
             ),
             baseGainMultiMessage: parseStringParam(
                 parameters['baseGainMultiMessage'],
-                '\\c[2]\\name\\c[0] ×\\count を手に入れた！',
+                '\\c[2]\\name\\c[0] ×\\count obtained!',
             ),
             baseGainMoneyMessage: parseStringParam(
                 parameters['baseGainMoneyMessage'],
-                '\\gold\\c[4]\\G\\c[0] を手に入れた！',
+                '\\gold\\c[4]\\G\\c[0] obtained!',
             ),
             baseGainMoneyIcon: parseIntegerParam(parameters['baseGainMoneyIcon'], 0),
             advanced: parseStringParam(parameters['advanced'], ''),

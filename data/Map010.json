@@ -1457,21 +1457,26 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "業務を開始しますか？"
-                            ]
+                                "Begin work?"
+                            ],
+                            "_original": "業務を開始しますか？"
                         },
                         {
                             "code": 102,
                             "indent": 0,
                             "parameters": [
                                 [
-                                    "はい",
-                                    "いいえ"
+                                    "Yes",
+                                    "No"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "はい",
+                                "いいえ"
                             ]
                         },
                         {
@@ -2173,15 +2178,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "では、早速、仕事の説明に入らせてもらいます。"
-                            ]
+                                "Well then, let me get right into explaining the job."
+                            ],
+                            "_original": "では、早速、仕事の説明に入らせてもらいます。"
                         },
                         {
                             "code": 101,
@@ -2198,15 +2205,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(一通り施設内の案内を受けた後、ここ所長室に通された。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "ここから仕事場にも行けるようだ。)"
-                            ]
+                                "(After a full tour of the facility, I was shown here to the\nDirector's office. Looks like I can get to the workplace\nfrom here, too.)"
+                            ],
+                            "_original": "(一通り施設内の案内を受けた後、ここ所長室に通された。\nここから仕事場にも行けるようだ。)"
                         },
                         {
                             "code": 101,
@@ -2216,15 +2217,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "失礼しました。その前に"
-                            ]
+                                "Pardon me. Before that..."
+                            ],
+                            "_original": "失礼しました。その前に"
                         },
                         {
                             "code": 101,
@@ -2234,15 +2237,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "こちらの水晶を触ってください。"
-                            ]
+                                "Please touch this crystal."
+                            ],
+                            "_original": "こちらの水晶を触ってください。"
                         },
                         {
                             "code": 235,
@@ -2306,8 +2311,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "これは…？"
-                            ]
+                                "What's this...?"
+                            ],
+                            "_original": "これは…？"
                         },
                         {
                             "code": 101,
@@ -2317,22 +2323,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "これは記憶の水晶という魔道具で、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "記憶に関わる操作や保存が出来る代物です。"
-                            ]
+                                "This is a magic tool called a Memory Crystal, a device\ncapable of manipulating and storing memories."
+                            ],
+                            "_original": "これは記憶の水晶という魔道具で、\n記憶に関わる操作や保存が出来る代物です。"
                         },
                         {
                             "code": 101,
@@ -2349,8 +2350,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "記憶の操作や保存…？"
-                            ]
+                                "Manipulating and storing memories...?"
+                            ],
+                            "_original": "記憶の操作や保存…？"
                         },
                         {
                             "code": 101,
@@ -2360,15 +2362,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "今回で言えば記憶を変更するためのものです。"
-                            ]
+                                "In this case, it's for altering your memories."
+                            ],
+                            "_original": "今回で言えば記憶を変更するためのものです。"
                         },
                         {
                             "code": 213,
@@ -2394,8 +2398,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "記憶を！？"
-                            ]
+                                "My memories!?"
+                            ],
+                            "_original": "記憶を！？"
                         },
                         {
                             "code": 231,
@@ -2421,15 +2426,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "はい、ここは重要施設、ということは知っていますよね？"
-                            ]
+                                "Yes. You're aware that this is a critical facility, correct?"
+                            ],
+                            "_original": "はい、ここは重要施設、ということは知っていますよね？"
                         },
                         {
                             "code": 101,
@@ -2446,8 +2453,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "あ、ああ…"
-                            ]
+                                "Y-Yeah..."
+                            ],
+                            "_original": "あ、ああ…"
                         },
                         {
                             "code": 101,
@@ -2457,22 +2465,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ここの場所が万が一にもバレて、襲われてしまうと、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "人々の生活に大きな影響が出てしまいます。"
-                            ]
+                                "If, by some chance, this location were exposed and attacked,\nit would have a huge impact on people's lives."
+                            ],
+                            "_original": "ここの場所が万が一にもバレて、襲われてしまうと、\n人々の生活に大きな影響が出てしまいます。"
                         },
                         {
                             "code": 101,
@@ -2482,22 +2485,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "そのため、私含めてここの従業員は、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "この施設へ向かっている記憶だけ変更させてもらってます。"
-                            ]
+                                "That's why every employee here, myself included, has had\nonly their memories of the journey to this facility altered."
+                            ],
+                            "_original": "そのため、私含めてここの従業員は、\nこの施設へ向かっている記憶だけ変更させてもらってます。"
                         },
                         {
                             "code": 101,
@@ -2507,22 +2505,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "それ以外の記憶には何も影響はありませんから。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "安心してください。"
-                            ]
+                                "None of your other memories will be affected. Please rest\nassured."
+                            ],
+                            "_original": "それ以外の記憶には何も影響はありませんから。\n安心してください。"
                         },
                         {
                             "code": 101,
@@ -2539,15 +2532,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(…確かに、世界のインフラの中心と言ってもいい施設だ…"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "それくらいは当然か…)"
-                            ]
+                                "(...True, this place could practically be called the heart\nof the world's infrastructure... I guess that much is only\nnatural...)"
+                            ],
+                            "_original": "(…確かに、世界のインフラの中心と言ってもいい施設だ…\nそれくらいは当然か…)"
                         },
                         {
                             "code": 101,
@@ -2564,8 +2551,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "分かった。"
-                            ]
+                                "Got it."
+                            ],
+                            "_original": "分かった。"
                         },
                         {
                             "code": 235,
@@ -2704,15 +2692,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ありがとうございます。これで終わりです。"
-                            ]
+                                "Thank you. That's all."
+                            ],
+                            "_original": "ありがとうございます。これで終わりです。"
                         },
                         {
                             "code": 101,
@@ -2729,8 +2719,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "もう終わったの？"
-                            ]
+                                "It's over already?"
+                            ],
+                            "_original": "もう終わったの？"
                         },
                         {
                             "code": 101,
@@ -2740,33 +2731,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "はい。試しに、魔力精製所に来た道を教えてください。"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                ""
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "え？えっと…"
-                            ]
+                                "Yes. As a test, please tell me the route you took to get to\nthe Mana Refinery."
+                            ],
+                            "_original": "はい。試しに、魔力精製所に来た道を教えてください。"
                         },
                         {
                             "code": 101,
@@ -2783,26 +2758,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "……あれ？"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "セラ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "分からないですよね、自分で来たのに。"
-                            ]
+                                "Huh? Um..."
+                            ],
+                            "_original": "え？えっと…"
                         },
                         {
                             "code": 101,
@@ -2819,8 +2777,29 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "あ、ああ…"
-                            ]
+                                "......Huh?"
+                            ],
+                            "_original": "……あれ？"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Sera"
+                            ],
+                            "_original": "セラ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "You don't know, do you? Even though you came here yourself."
+                            ],
+                            "_original": "分からないですよね、自分で来たのに。"
                         },
                         {
                             "code": 101,
@@ -2837,40 +2816,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "（大丈夫だと思うけど、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "こうやって記憶が無くなるの怖いな…）"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "セラ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "戸惑うかもしれませんが、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "この施設を守るためなので、ご了承ください。"
-                            ]
+                                "Y-Yeah..."
+                            ],
+                            "_original": "あ、ああ…"
                         },
                         {
                             "code": 101,
@@ -2887,8 +2835,29 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…ああ、分かった。"
-                            ]
+                                "(I'm sure it's fine, but losing memories like this is kind\nof scary...)"
+                            ],
+                            "_original": "（大丈夫だと思うけど、\nこうやって記憶が無くなるの怖いな…）"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Sera"
+                            ],
+                            "_original": "セラ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "It may be unsettling, but it's to protect this facility, so\nwe ask for your understanding."
+                            ],
+                            "_original": "戸惑うかもしれませんが、\nこの施設を守るためなので、ご了承ください。"
                         },
                         {
                             "code": 101,
@@ -2905,8 +2874,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "（あまり深くは考えないようにしよう…）"
-                            ]
+                                "...Yeah, I understand."
+                            ],
+                            "_original": "…ああ、分かった。"
                         },
                         {
                             "code": 101,
@@ -2916,15 +2886,16 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
+                                ""
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "では改めて、ここでの業務の説明に入らせてもらいます。"
-                            ]
+                                "(Better not to think about it too deeply...)"
+                            ],
+                            "_original": "（あまり深くは考えないようにしよう…）"
                         },
                         {
                             "code": 101,
@@ -2934,22 +2905,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "とは言っても、あれこれここで説明するよりも、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "実際に精製業務に携わった方が早いと思いますので。"
-                            ]
+                                "Now then, allow me to begin explaining your duties here."
+                            ],
+                            "_original": "では改めて、ここでの業務の説明に入らせてもらいます。"
                         },
                         {
                             "code": 101,
@@ -2959,22 +2925,37 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "早速、精製エリアへ向かいましょう。"
-                            ]
+                                "That said, I think it'll be quicker for you to actually take\npart in the refining work than for me to explain everything\nhere."
+                            ],
+                            "_original": "とは言っても、あれこれここで説明するよりも、\n実際に精製業務に携わった方が早いと思いますので。"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "私の後ろから飛べますので、そちらへ向かってください。"
-                            ]
+                                "Let's head straight to the refining area. You can warp from\nbehind me, so please go over there."
+                            ],
+                            "_original": "早速、精製エリアへ向かいましょう。\n私の後ろから飛べますので、そちらへ向かってください。"
                         },
                         {
                             "code": 221,
@@ -3144,15 +3125,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "精製作業の説明をしますので、中央へ進んでください。"
-                            ]
+                                "I'll explain the Refining Work, so please proceed to the\ncenter."
+                            ],
+                            "_original": "精製作業の説明をしますので、中央へ進んでください。"
                         },
                         {
                             "code": 235,

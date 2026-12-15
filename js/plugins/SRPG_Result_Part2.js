@@ -343,7 +343,7 @@
         drawNoActor() {
 
             this.drawText(
-                "参加者はいません。",
+                "No participants.",
                 0,
                 0,
                 this.contentsWidth(),
@@ -376,7 +376,7 @@
 
 
             this.drawText(
-                "参加者",
+                "Participants",
                 padding,
                 0,
                 100,
@@ -440,7 +440,7 @@
 
 
             this.drawText(
-                "レベル",
+                "Level",
                 padding,
                 levelY,
                 100,
@@ -473,7 +473,7 @@
 
 
             this.drawText(
-                "獲得EXP",
+                "EXP Gained",
                 padding,
                 expLabelY,
                 100,
@@ -520,7 +520,7 @@
 
 
             this.drawText(
-                "能力値",
+                "Stats",
                 padding,
                 statusY,
                 150,
@@ -549,9 +549,9 @@
             // ============================================================
 
             this.drawStatusPair(
-                "攻撃力",
+                "Attack",
                 data.atk,
-                "魔法攻撃力",
+                "M. Attack",
                 data.mat,
                 statusY + lh * 2.2
             );
@@ -562,9 +562,9 @@
             // ============================================================
 
             this.drawStatusPair(
-                "防御力",
+                "Defense",
                 data.def,
-                "魔法防御力",
+                "M. Defense",
                 data.mdf,
                 statusY + lh * 3.4
             );
@@ -961,7 +961,7 @@
 
 
             this.drawText(
-                "ターン数",
+                "Turns",
                 10,
                 y,
                 100,
@@ -993,7 +993,7 @@
 
 
             this.drawText(
-                "ME精製量",
+                "ME Refined",
                 half,
                 y,
                 130,
@@ -1045,7 +1045,7 @@
 
 
             this.drawText(
-                "リザルト画面を終了しますか？",
+                "Close the results screen?",
                 0,
                 0,
                 this.contentsWidth(),
@@ -1082,13 +1082,13 @@
         makeCommandList() {
 
             this.addCommand(
-                "終了する",
+                "Close",
                 "exit"
             );
 
 
             this.addCommand(
-                "キャンセル",
+                "Cancel",
                 "cancel"
             );
         }

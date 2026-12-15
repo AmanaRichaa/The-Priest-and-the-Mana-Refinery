@@ -1601,15 +1601,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\N[1]が本部へ向かう日になった。"
-                            ]
+                                "The day came for \\N[1] to leave for headquarters."
+                            ],
+                            "_original": "\\N[1]が本部へ向かう日になった。"
                         },
                         {
                             "code": 101,
@@ -1619,15 +1621,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "私は離れたくなかった。"
-                            ]
+                                "I didn't want us to be apart."
+                            ],
+                            "_original": "私は離れたくなかった。"
                         },
                         {
                             "code": 101,
@@ -1637,15 +1641,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "泣いてずっとに一緒にいようって駄々をこねたかった。"
-                            ]
+                                "I wanted to cry and throw a tantrum, begging him to stay\nwith me forever."
+                            ],
+                            "_original": "泣いてずっとに一緒にいようって駄々をこねたかった。"
                         },
                         {
                             "code": 101,
@@ -1655,15 +1661,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "でも、出来なかった。"
-                            ]
+                                "But I couldn't."
+                            ],
+                            "_original": "でも、出来なかった。"
                         },
                         {
                             "code": 101,
@@ -1673,15 +1681,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "そうして、私は\\N[1]を見送ることしかできなかった。"
-                            ]
+                                "And so, all I could do was see \\N[1] off."
+                            ],
+                            "_original": "そうして、私は\\N[1]を見送ることしかできなかった。"
                         },
                         {
                             "code": 221,

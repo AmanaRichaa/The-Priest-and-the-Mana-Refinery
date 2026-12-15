@@ -1403,13 +1403,17 @@
                             "indent": 0,
                             "parameters": [
                                 [
-                                    "はい",
-                                    "いいえ"
+                                    "Yes",
+                                    "No"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "はい",
+                                "いいえ"
                             ]
                         },
                         {
@@ -1607,13 +1611,17 @@
                             "indent": 0,
                             "parameters": [
                                 [
-                                    "はい",
-                                    "いいえ"
+                                    "Yes",
+                                    "No"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "はい",
+                                "いいえ"
                             ]
                         },
                         {
@@ -1811,13 +1819,17 @@
                             "indent": 0,
                             "parameters": [
                                 [
-                                    "はい",
-                                    "いいえ"
+                                    "Yes",
+                                    "No"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "はい",
+                                "いいえ"
                             ]
                         },
                         {
@@ -2232,8 +2244,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "………？ここは一体…？"
-                            ]
+                                ".........? Where am I...?"
+                            ],
+                            "_original": "………？ここは一体…？"
                         },
                         {
                             "code": 101,
@@ -2393,8 +2406,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "（今、何か聞こえたような気がしたけど…）"
-                            ]
+                                "(I thought I just heard something, but...)"
+                            ],
+                            "_original": "（今、何か聞こえたような気がしたけど…）"
                         },
                         {
                             "code": 101,
@@ -2411,8 +2425,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "（…気のせいか…？）"
-                            ]
+                                "(...Was it just my imagination...?)"
+                            ],
+                            "_original": "（…気のせいか…？）"
                         },
                         {
                             "code": 213,
@@ -2438,8 +2453,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…３つの魔法陣…選べってことか…？"
-                            ]
+                                "...Three magic circles... Am I supposed to choose one...?"
+                            ],
+                            "_original": "…３つの魔法陣…選べってことか…？"
                         },
                         {
                             "code": 123,

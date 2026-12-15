@@ -10486,9 +10486,16 @@
                                 "勝敗条件文の設定",
                                 {
                                     "key": "win",
-                                    "text": "ゼパエルの撃破"
+                                    "text": "Defeat Zepael"
                                 }
-                            ]
+                            ],
+                            "_original": {
+                                "parameters": {
+                                    "3": {
+                                        "text": "ゼパエルの撃破"
+                                    }
+                                }
+                            }
                         },
                         {
                             "code": 657,
@@ -10523,9 +10530,16 @@
                                 "勝敗条件文の設定",
                                 {
                                     "key": "lose",
-                                    "text": "従業員の全滅"
+                                    "text": "Annihilation of the employees"
                                 }
-                            ]
+                            ],
+                            "_original": {
+                                "parameters": {
+                                    "3": {
+                                        "text": "従業員の全滅"
+                                    }
+                                }
+                            }
                         },
                         {
                             "code": 657,

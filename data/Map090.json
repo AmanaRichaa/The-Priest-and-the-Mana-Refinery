@@ -1084,8 +1084,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "隠し部屋…？"
-                            ]
+                                "A hidden room...?"
+                            ],
+                            "_original": "隠し部屋…？"
                         },
                         {
                             "code": 101,
@@ -1102,8 +1103,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ここは一体…"
-                            ]
+                                "What on earth is this place..."
+                            ],
+                            "_original": "ここは一体…"
                         },
                         {
                             "code": 123,
@@ -1320,8 +1322,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…これは？"
-                            ]
+                                "...What's this?"
+                            ],
+                            "_original": "…これは？"
                         },
                         {
                             "code": 101,
@@ -1338,8 +1341,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…記憶の水晶？"
-                            ]
+                                "...A Memory Crystal?"
+                            ],
+                            "_original": "…記憶の水晶？"
                         },
                         {
                             "code": 101,
@@ -1356,8 +1360,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "（記憶に関わる操作や保存が出来る代物ってセラが言ってたな。）"
-                            ]
+                                "(Sera said it's something that can manipulate or store\nmemories.)"
+                            ],
+                            "_original": "（記憶に関わる操作や保存が出来る代物ってセラが言ってたな。）"
                         },
                         {
                             "code": 213,
@@ -1383,8 +1388,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "（一応持っていくか。）"
-                            ]
+                                "(I'll take it with me, just in case.)"
+                            ],
+                            "_original": "（一応持っていくか。）"
                         },
                         {
                             "code": 126,

@@ -1485,15 +1485,17 @@
                                 0,
                                 0,
                                 2,
-                                "シスター"
-                            ]
+                                "Sister"
+                            ],
+                            "_original": "シスター"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…あの子大丈夫かしら…"
-                            ]
+                                "...I wonder if that child is all right..."
+                            ],
+                            "_original": "…あの子大丈夫かしら…"
                         },
                         {
                             "code": 101,
@@ -1503,15 +1505,17 @@
                                 0,
                                 0,
                                 2,
-                                "シスター"
-                            ]
+                                "Sister"
+                            ],
+                            "_original": "シスター"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…そうね、何を考えているか分からないときある…"
-                            ]
+                                "...True, sometimes I can't tell what he's thinking..."
+                            ],
+                            "_original": "…そうね、何を考えているか分からないときある…"
                         },
                         {
                             "code": 101,
@@ -1521,15 +1525,17 @@
                                 0,
                                 0,
                                 2,
-                                "シスター"
-                            ]
+                                "Sister"
+                            ],
+                            "_original": "シスター"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…他の子ともうまくいってないみたい…"
-                            ]
+                                "...He doesn't seem to be getting along with the other\nchildren, either..."
+                            ],
+                            "_original": "…他の子ともうまくいってないみたい…"
                         },
                         {
                             "code": 101,
@@ -1539,33 +1545,17 @@
                                 0,
                                 0,
                                 2,
-                                "シスター"
-                            ]
+                                "Sister"
+                            ],
+                            "_original": "シスター"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…何かいいきっかけがあれば…"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                ""
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "………。"
-                            ]
+                                "...If only something could give him a push..."
+                            ],
+                            "_original": "…何かいいきっかけがあれば…"
                         },
                         {
                             "code": 101,
@@ -1582,8 +1572,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "俺は戦争孤児だった。"
-                            ]
+                                "........."
+                            ],
+                            "_original": "………。"
                         },
                         {
                             "code": 101,
@@ -1600,15 +1591,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "人間と魔族ではなく、人間同士の争いに巻き込まれて、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "村は壊滅、両親も仲良かった友達も全て殺された。"
-                            ]
+                                "I was a war orphan."
+                            ],
+                            "_original": "俺は戦争孤児だった。"
                         },
                         {
                             "code": 101,
@@ -1625,8 +1610,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "自分だけ生き残った。"
-                            ]
+                                "Caught up not in a war between humans and demonkind, but in\na conflict between humans themselves, my village was wiped\nout, and my parents and all my close friends were killed."
+                            ],
+                            "_original": "人間と魔族ではなく、人間同士の争いに巻き込まれて、\n村は壊滅、両親も仲良かった友達も全て殺された。"
                         },
                         {
                             "code": 101,
@@ -1643,8 +1629,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "………生き残ってしまった。"
-                            ]
+                                "I was the only one who survived."
+                            ],
+                            "_original": "自分だけ生き残った。"
                         },
                         {
                             "code": 101,
@@ -1661,8 +1648,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "孤児院に保護された後も、誰にも心を開けなかった。"
-                            ]
+                                ".........The only one who had to survive."
+                            ],
+                            "_original": "………生き残ってしまった。"
                         },
                         {
                             "code": 101,
@@ -1679,8 +1667,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "……心を開くのが怖かった。"
-                            ]
+                                "Even after the orphanage took me in, I couldn't open my\nheart to anyone."
+                            ],
+                            "_original": "孤児院に保護された後も、誰にも心を開けなかった。"
                         },
                         {
                             "code": 101,
@@ -1697,8 +1686,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "仲の良い人たちが目の前で殺されていくのをもう見たくなかった。"
-                            ]
+                                "......I was scared to open up."
+                            ],
+                            "_original": "……心を開くのが怖かった。"
                         },
                         {
                             "code": 101,
@@ -1715,8 +1705,28 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "あの時までは。"
+                                "I never wanted to watch the people I cared about get killed\nright in front of me again."
+                            ],
+                            "_original": "仲の良い人たちが目の前で殺されていくのをもう見たくなかった。"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                ""
                             ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "Not until that day."
+                            ],
+                            "_original": "あの時までは。"
                         },
                         {
                             "code": 205,
@@ -1800,8 +1810,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…また困らせちゃった…"
-                            ]
+                                "...I made them worry again..."
+                            ],
+                            "_original": "…また困らせちゃった…"
                         },
                         {
                             "code": 101,
@@ -1818,8 +1829,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "（孤児院のシスターも一緒に住む子達も、とても優しかった。）"
-                            ]
+                                "(The Sisters at the orphanage and the kids who lived with me\nwere all so kind.)"
+                            ],
+                            "_original": "（孤児院のシスターも一緒に住む子達も、とても優しかった。）"
                         },
                         {
                             "code": 101,
@@ -1836,8 +1848,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "（何度も声をかけてくれた。けど、無視してしまった。）"
-                            ]
+                                "(They reached out to me again and again. But I ignored\nthem.)"
+                            ],
+                            "_original": "（何度も声をかけてくれた。けど、無視してしまった。）"
                         },
                         {
                             "code": 213,
@@ -1863,8 +1876,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…どうして…"
-                            ]
+                                "...Why..."
+                            ],
+                            "_original": "…どうして…"
                         },
                         {
                             "code": 101,
@@ -1881,8 +1895,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…どうして、僕だけ生き残っちゃったんだろう…"
-                            ]
+                                "...Why was I the only one who survived...?"
+                            ],
+                            "_original": "…どうして、僕だけ生き残っちゃったんだろう…"
                         },
                         {
                             "code": 221,
@@ -1904,8 +1919,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…どう…して…"
-                            ]
+                                "...Wh...y..."
+                            ],
+                            "_original": "…どう…して…"
                         },
                         {
                             "code": 101,
@@ -1940,8 +1956,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…何してるの？こんなところで？"
-                            ]
+                                "...What are you doing? Out here?"
+                            ],
+                            "_original": "…何してるの？こんなところで？"
                         },
                         {
                             "code": 101,
@@ -1958,8 +1975,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…え？"
-                            ]
+                                "...Huh?"
+                            ],
+                            "_original": "…え？"
                         },
                         {
                             "code": 205,
@@ -2074,8 +2092,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…き、君は？"
-                            ]
+                                "...Wh-Who are you?"
+                            ],
+                            "_original": "…き、君は？"
                         },
                         {
                             "code": 101,
@@ -2092,8 +2111,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "私？私はーーーー。"
-                            ]
+                                "Me? I'm ――."
+                            ],
+                            "_original": "私？私はーーーー。"
                         },
                         {
                             "code": 213,
@@ -2119,8 +2139,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…え？"
-                            ]
+                                "...Huh?"
+                            ],
+                            "_original": "…え？"
                         },
                         {
                             "code": 101,
@@ -2137,8 +2158,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ごめんね、私の名前、長くて覚えられないよね…"
-                            ]
+                                "Sorry, my name's way too long to remember, huh..."
+                            ],
+                            "_original": "ごめんね、私の名前、長くて覚えられないよね…"
                         },
                         {
                             "code": 101,
@@ -2182,8 +2204,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…いい…"
-                            ]
+                                "...That's nice..."
+                            ],
+                            "_original": "…いい…"
                         },
                         {
                             "code": 213,
@@ -2209,8 +2232,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…え？"
-                            ]
+                                "...Huh?"
+                            ],
+                            "_original": "…え？"
                         },
                         {
                             "code": 101,
@@ -2227,8 +2251,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "それいいかも、□□！"
-                            ]
+                                "Yeah, I like that! □□!"
+                            ],
+                            "_original": "それいいかも、□□！"
                         },
                         {
                             "code": 101,
@@ -2245,8 +2270,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "私は今日から□□！君は？"
-                            ]
+                                "Starting today, I'm □□! What about you?"
+                            ],
+                            "_original": "私は今日から□□！君は？"
                         },
                         {
                             "code": 213,
@@ -2451,8 +2477,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…ふーん。"
-                            ]
+                                "...Hmm."
+                            ],
+                            "_original": "…ふーん。"
                         },
                         {
                             "code": 205,
@@ -2623,8 +2650,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "お名前は？（ニッコリ）"
-                            ]
+                                "What's your name? (Smiles)"
+                            ],
+                            "_original": "お名前は？（ニッコリ）"
                         },
                         {
                             "code": 213,
@@ -2677,8 +2705,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "良く言えました、よろしくね、\\N[1]。"
-                            ]
+                                "Good job saying it. Nice to meet you, \\N[1]."
+                            ],
+                            "_original": "良く言えました、よろしくね、\\N[1]。"
                         },
                         {
                             "code": 221,
@@ -2794,8 +2823,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "（それが彼女との初めての出会いだった。）"
-                            ]
+                                "(That was the first time I met her.)"
+                            ],
+                            "_original": "（それが彼女との初めての出会いだった。）"
                         },
                         {
                             "code": 201,

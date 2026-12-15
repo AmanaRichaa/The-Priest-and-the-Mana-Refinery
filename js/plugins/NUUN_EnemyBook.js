@@ -9274,7 +9274,7 @@ Window_EnemyBook_Percent.prototype.refresh = function() {
   
 Window_EnemyBook_Percent.prototype.getPercentParam = function(content) {
     if (!content) {
-        return '完成度 : '+ (this._defeat.complete || 0) +' %';
+        return 'Completion : '+ (this._defeat.complete || 0) +' %';
     }
     switch (content.ContentDate) {
       case 0:
@@ -10366,41 +10366,41 @@ Window_EnemyBook.prototype.paramNameShow = function(list, enemy) {
         case 11:
             return TextManager.param(params - 2);
         case 12:
-            return this.language_Jp ? "会心率" : 'Critcal Rate';
+            return this.language_Jp ? "Critical Rate" : 'Critcal Rate';
         case 13:
-            return this.language_Jp ? "会心回避率" : 'Critical Evade';
+            return this.language_Jp ? "Critical Evade" : 'Critical Evade';
         case 14:
-            return this.language_Jp ? "魔法回避率" : 'Magic Evade';
+            return this.language_Jp ? "Magic Evade" : 'Magic Evade';
         case 15:
-            return this.language_Jp ? "魔法反射率" : 'Magic Reflect';
+            return this.language_Jp ? "Magic Reflect" : 'Magic Reflect';
         case 16:
-            return this.language_Jp ? "反撃率" : 'Counter';
+            return this.language_Jp ? "Counter" : 'Counter';
         case 17:
-            return this.language_Jp ? "HP再生率" : 'HP Regen';
+            return this.language_Jp ? "HP Regen" : 'HP Regen';
         case 18:
-            return this.language_Jp ? "MP再生率" : 'MP Regen';
+            return this.language_Jp ? "WP Regen" : 'MP Regen';
         case 19:
-            return this.language_Jp ? "TP再生率" : 'TP Regen';
+            return this.language_Jp ? "TP Regen" : 'TP Regen';
         case 20:
-            return this.language_Jp ? "狙われ率" : 'Aggro';
+            return this.language_Jp ? "Aggro" : 'Aggro';
         case 21:
-            return this.language_Jp ? "防御効果率" : 'Guard';
+            return this.language_Jp ? "Guard" : 'Guard';
         case 22:
-            return this.language_Jp ? "回復効果率" : 'Recovery';
+            return this.language_Jp ? "Recovery" : 'Recovery';
         case 23:
-            return this.language_Jp ? "薬の知識" : 'Item Effect';
+            return this.language_Jp ? "Item Effect" : 'Item Effect';
         case 24:
-            return this.language_Jp ? "MP消費率" : 'MP Cost';
+            return this.language_Jp ? "WP Cost" : 'MP Cost';
         case 25:
-            return this.language_Jp ? "TPチャージ率" : 'TP Charge';
+            return this.language_Jp ? "TP Charge" : 'TP Charge';
         case 26:
-            return this.language_Jp ? "物理ダメージ率" : 'Physical Damage';
+            return this.language_Jp ? "Physical Damage" : 'Physical Damage';
         case 27:
-            return this.language_Jp ? "魔法ダメージ率" : 'Magical Damage';
+            return this.language_Jp ? "Magical Damage" : 'Magical Damage';
         case 28:
-            return this.language_Jp ? "床ダメージ率" : 'Floor Damage';
+            return this.language_Jp ? "Floor Damage" : 'Floor Damage';
         case 29:
-            return this.language_Jp ? "獲得経験率" : 'EXP Gain';
+            return this.language_Jp ? "EXP Gain" : 'EXP Gain';
         default:
             return null;
     }
@@ -10485,7 +10485,7 @@ Window_EnemyBook.prototype.horzLine = function(list, enemy, x, y, width) {
 Window_EnemyBook.prototype.enemyPageSwitching = function(list, enemy, x, y, width) {
     this.contents.fontSize = $gameSystem.mainFontSize() + list.FontSize + EnemyBookDefaultFontSize;
     this.changeTextColor(NuunManager.getColorCode(list.NameColor));
-    const nameText = list.paramName ? list.paramName : '←→キー：ページ切り替え';
+    const nameText = list.paramName ? list.paramName : '←→: Switch Page';
     this.drawText(nameText, x, y, width, list.namePosition);
 };
 
@@ -10665,7 +10665,7 @@ Window_EnemyBook.prototype.enemyGold = function(list, enemy, x, y, width) {
         this.drawIcon(list.IconId, x, y + list.IconY);
         margin = ImageManager.iconWidth + 4;
     }
-    const nameText = list.paramName ? list.paramName : (this.language_Jp ? "獲得金額" : 'Gold Gain');
+    const nameText = list.paramName ? list.paramName : (this.language_Jp ? "Gold Gain" : 'Gold Gain');
     const systemWidth = list.SystemItemWidth || 100;
     this.drawText(nameText, x + margin, y, systemWidth - margin);
     this.resetTextColor();
@@ -10692,7 +10692,7 @@ Window_EnemyBook.prototype.defeat = function(list, enemy, x, y, width) {
         this.drawIcon(list.IconId, x, y + list.IconY);
         margin = ImageManager.iconWidth + 4;
     }
-    const nameText = list.paramName ? list.paramName : (this.language_Jp ? "倒した数" : 'Eefeat Enemy');
+    const nameText = list.paramName ? list.paramName : (this.language_Jp ? "Defeated" : 'Eefeat Enemy');
     const systemWidth = list.SystemItemWidth || 100;
     this.drawText(nameText, x + margin, y, systemWidth - margin);
     this.resetTextColor();
@@ -10857,7 +10857,7 @@ Window_EnemyBook.prototype.stealItems = function(list, enemy, x, y, width) {
             }
         });
     } else {
-        this.drawText('盗みスキルプラグイン(NUUN_StealableItems)が導入されていません。', x, y, width, 'left');
+        this.drawText('Steal skill plugin (NUUN_StealableItems) is not installed.', x, y, width, 'left');
     }
 };
 
@@ -10903,7 +10903,7 @@ Window_EnemyBook.prototype.condDropItems = function(list, enemy, x, y, width) {
             dropIndex++;
         });
     } else {
-        this.drawText('条件付きドロップアイテムプラグイン(Imported.NUUN_ConditionalDrops)が導入されていません。', x, y, width, 'left');
+        this.drawText('Conditional drops plugin (Imported.NUUN_ConditionalDrops) is not installed.', x, y, width, 'left');
     }
 };
 
@@ -10950,7 +10950,7 @@ Window_EnemyBook.prototype.attackElement = function(list, enemy, x, y, width) {
     this.contents.fontSize = $gameSystem.mainFontSize() + list.FontSize + EnemyBookDefaultFontSize;
     this.changeTextColor(NuunManager.getColorCode(list.NameColor));
     const lineHeight = this.lineHeight();
-    const nameText = list.paramName || "攻撃時属性";
+    const nameText = list.paramName || "Attack Element";
     if (nameText) {
         let margin = 0;
         if (list.IconId > 0) {
@@ -11102,7 +11102,7 @@ Window_EnemyBook.prototype.drawResistElement = function(list, enemy, x, y, width
     this.contents.fontSize = $gameSystem.mainFontSize() + list.FontSize + EnemyBookDefaultFontSize;
     this.changeTextColor(NuunManager.getColorCode(list.NameColor));
     const lineHeight = this.lineHeight();
-    const nameText = list.paramName ? list.paramName : (this.language_Jp ? "耐性属性" : 'Resist Element');
+    const nameText = list.paramName ? list.paramName : (this.language_Jp ? "Resist Element" : 'Resist Element');
     let Unknown = false;
     if (nameText) {
         let margin = 0;
@@ -11154,7 +11154,7 @@ Window_EnemyBook.prototype.drawWeakElement = function(list, enemy, x, y, width) 
     this.contents.fontSize = $gameSystem.mainFontSize() + list.FontSize + EnemyBookDefaultFontSize;
     this.changeTextColor(NuunManager.getColorCode(list.NameColor));
     const lineHeight = this.lineHeight();
-    const nameText = list.paramName ? list.paramName : (this.language_Jp ? "弱点属性" : 'Weak Element');
+    const nameText = list.paramName ? list.paramName : (this.language_Jp ? "Weak Element" : 'Weak Element');
     let Unknown = false;
     if (nameText) {
         let margin = 0;
@@ -11198,7 +11198,7 @@ Window_EnemyBook.prototype.drawNoEffectElement = function(list, enemy, x, y, wid
     this.contents.fontSize = $gameSystem.mainFontSize() + list.FontSize + EnemyBookDefaultFontSize;
     this.changeTextColor(NuunManager.getColorCode(list.NameColor));
     const lineHeight = this.lineHeight();
-    const nameText = list.paramName ? list.paramName : (this.language_Jp ? "無効属性" : 'Invalid Element');
+    const nameText = list.paramName ? list.paramName : (this.language_Jp ? "Invalid Element" : 'Invalid Element');
     let Unknown = false;
     if (nameText) {
         let margin = 0;
@@ -11244,7 +11244,7 @@ Window_EnemyBook.prototype.drawAbsorpElement = function(list, enemy, x, y, width
     this.contents.fontSize = $gameSystem.mainFontSize() + list.FontSize + EnemyBookDefaultFontSize;
     this.changeTextColor(NuunManager.getColorCode(list.NameColor));
     const lineHeight = this.lineHeight();
-    const nameText = list.paramName ? list.paramName : (this.language_Jp ? "吸収属性" : 'Absorp Element');
+    const nameText = list.paramName ? list.paramName : (this.language_Jp ? "Absorb Element" : 'Absorp Element');
     let Unknown = false;
     if (nameText) {
         let margin = 0;
@@ -11288,7 +11288,7 @@ Window_EnemyBook.prototype.drawResistStates = function(list, enemy, x, y, width)
     this.contents.fontSize = $gameSystem.mainFontSize() + list.FontSize + EnemyBookDefaultFontSize;
     this.changeTextColor(NuunManager.getColorCode(list.NameColor));
     const lineHeight = this.lineHeight();
-    const nameText = list.paramName ? list.paramName : (this.language_Jp ? "耐性ステート" : 'Resist State');
+    const nameText = list.paramName ? list.paramName : (this.language_Jp ? "Resist State" : 'Resist State');
     let Unknown = false;
     if (nameText) {
         let margin = 0;
@@ -11350,7 +11350,7 @@ Window_EnemyBook.prototype.drawWeakStates = function(list, enemy, x, y, width) {
     this.contents.fontSize = $gameSystem.mainFontSize() + list.FontSize + EnemyBookDefaultFontSize;
     this.changeTextColor(NuunManager.getColorCode(list.NameColor));
     const lineHeight = this.lineHeight();
-    const nameText = list.paramName ? list.paramName : (this.language_Jp ? "弱点ステート" : 'Weak State');
+    const nameText = list.paramName ? list.paramName : (this.language_Jp ? "Weak State" : 'Weak State');
     let Unknown = false;
     if (nameText) {
         let margin = 0;
@@ -11409,7 +11409,7 @@ Window_EnemyBook.prototype.drawNoEffectStates = function(list, enemy, x, y, widt
     this.contents.fontSize = $gameSystem.mainFontSize() + list.FontSize + EnemyBookDefaultFontSize;
     this.changeTextColor(NuunManager.getColorCode(list.NameColor));
     const lineHeight = this.lineHeight();
-    const nameText = list.paramName ? list.paramName : (this.language_Jp ? "無効ステート" : 'Invalid State');
+    const nameText = list.paramName ? list.paramName : (this.language_Jp ? "Invalid State" : 'Invalid State');
     let Unknown = false;
     if (nameText) {
         let margin = 0;
@@ -11468,7 +11468,7 @@ Window_EnemyBook.prototype.drawWeakDebuff = function(list, enemy, x, y, width) {
     this.contents.fontSize = $gameSystem.mainFontSize() + list.FontSize + EnemyBookDefaultFontSize;
     this.changeTextColor(NuunManager.getColorCode(list.NameColor));
     const lineHeight = this.lineHeight();
-    const nameText = list.paramName ? list.paramName : (this.language_Jp ? "弱点デバフ" : 'Weak Debuff');
+    const nameText = list.paramName ? list.paramName : (this.language_Jp ? "Weak Debuff" : 'Weak Debuff');
     let Unknown = false;
     if (nameText) {
         let margin = 0;
@@ -11509,7 +11509,7 @@ Window_EnemyBook.prototype.drawResistDebuff = function(list, enemy, x, y, width)
     this.contents.fontSize = $gameSystem.mainFontSize() + list.FontSize + EnemyBookDefaultFontSize;
     this.changeTextColor(NuunManager.getColorCode(list.NameColor));
     const lineHeight = this.lineHeight();
-    const nameText = list.paramName ? list.paramName : (this.language_Jp ? "耐性デバフ" : 'Resist Debuff');
+    const nameText = list.paramName ? list.paramName : (this.language_Jp ? "Resist Debuff" : 'Resist Debuff');
     let Unknown = false;
     if (nameText) {
         let margin = 0;
@@ -11550,7 +11550,7 @@ Window_EnemyBook.prototype.drawNoEffectDebuff = function(list, enemy, x, y, widt
     this.contents.fontSize = $gameSystem.mainFontSize() + list.FontSize + EnemyBookDefaultFontSize;
     this.changeTextColor(NuunManager.getColorCode(list.NameColor));
     const lineHeight = this.lineHeight();
-    const nameText = list.paramName ? list.paramName : (this.language_Jp ? "無効デバフ" : 'NoEffect Debuff');
+    const nameText = list.paramName ? list.paramName : (this.language_Jp ? "NoEffect Debuff" : 'NoEffect Debuff');
     let Unknown = false;
     if (nameText) {
         let margin = 0;
@@ -11670,7 +11670,7 @@ Window_EnemyBook.prototype.enemyElementChart = function(list, enemy, x, y, width
     }
     this.contents.fontSize = $gameSystem.mainFontSize() + list.FontSize + EnemyBookDefaultFontSize;
     this.changeTextColor(NuunManager.getColorCode(list.NameColor));
-    const nameText = list.paramName ? list.paramName : (this.language_Jp ? "耐性属性" : 'Resist Element');
+    const nameText = list.paramName ? list.paramName : (this.language_Jp ? "Resist Element" : 'Resist Element');
     let margin = 0;
     if (list.IconId > 0) {
         this.drawIcon(list.IconId, x, y + list.IconY);
@@ -11687,7 +11687,7 @@ Window_EnemyBook.prototype.enemyStateChart = function(list, enemy, x, y, width) 
     }
     this.contents.fontSize = $gameSystem.mainFontSize() + list.FontSize + EnemyBookDefaultFontSize;
     this.changeTextColor(NuunManager.getColorCode(list.NameColor));
-    const nameText = list.paramName ? list.paramName : (this.language_Jp ? "耐性ステート" : 'Resist State');
+    const nameText = list.paramName ? list.paramName : (this.language_Jp ? "Resist State" : 'Resist State');
     let margin = 0;
     if (list.IconId > 0) {
         this.drawIcon(list.IconId, x, y + list.IconY);
@@ -12105,7 +12105,7 @@ Window_BattleEnemyBook.prototype.turn = function(list, enemy, x, y, width) {
             this.drawIcon(list.IconId, x, y + list.IconY);
             margin = ImageManager.iconWidth + 4;
         }
-        const nameText = list.paramName ? list.paramName : (this.language_Jp ? "ターン" : 'Turn');
+        const nameText = list.paramName ? list.paramName : (this.language_Jp ? "Turn" : 'Turn');
         const systemWidth = nameText ? (list.SystemItemWidth || 100) : 0;
         this.drawText(nameText, x + margin, y, systemWidth - margin);
         this.resetTextColor();
@@ -12133,7 +12133,7 @@ Window_BattleEnemyBook.prototype.enemyLevel = function(list, enemy, x, y, width)
         this.drawIcon(list.IconId, x, y + list.IconY);
         margin = ImageManager.iconWidth + 4;
     }
-    const nameText = list.paramName ? list.paramName : (this.language_Jp ? "レベル" : 'Level');
+    const nameText = list.paramName ? list.paramName : (this.language_Jp ? "Level" : 'Level');
     const systemWidth = list.SystemItemWidth || 100;
     this.drawText(nameText, x + margin, y, systemWidth - margin);
     this.resetTextColor();
@@ -12593,7 +12593,7 @@ Sprite_EnemyBookCharacter.prototype.setup = function(battler) {
 
 function getElementTextName(no) {
     if (no < 0) {
-      return no === -1 ? (this.language_Jp ? '物理ダメージ率' : 'Physical Damage') : (this.language_Jp ? '魔法ダメージ率' : 'Magical Damage');
+      return no === -1 ? (this.language_Jp ? 'Physical Damage' : 'Physical Damage') : (this.language_Jp ? 'Magical Damage' : 'Magical Damage');
     } else {
       return $dataSystem.elements[no];
     }

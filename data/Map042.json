@@ -1406,21 +1406,26 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "業務を開始しますか？"
-                            ]
+                                "Begin work?"
+                            ],
+                            "_original": "業務を開始しますか？"
                         },
                         {
                             "code": 102,
                             "indent": 0,
                             "parameters": [
                                 [
-                                    "はい",
-                                    "いいえ"
+                                    "Yes",
+                                    "No"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "はい",
+                                "いいえ"
                             ]
                         },
                         {
@@ -1781,15 +1786,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "お疲れ様です。"
-                            ]
+                                "Thank you for your hard work."
+                            ],
+                            "_original": "お疲れ様です。"
                         },
                         {
                             "code": 117,
@@ -2194,15 +2201,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "おはようございます、\\N[1]さん。"
-                            ]
+                                "Good morning, \\N[1]-san."
+                            ],
+                            "_original": "おはようございます、\\N[1]さん。"
                         },
                         {
                             "code": 101,
@@ -2219,8 +2228,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "おはよう、セラ。"
-                            ]
+                                "Morning, Sera."
+                            ],
+                            "_original": "おはよう、セラ。"
                         },
                         {
                             "code": 101,
@@ -2230,22 +2240,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "お仕事にも慣れて来た頃だと思いますが、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "今後はさらに強力な淫魔を扱っていただくことになります。"
-                            ]
+                                "I imagine you're getting used to the job by now, but from\nhere on, you'll be handling even more powerful succubi."
+                            ],
+                            "_original": "お仕事にも慣れて来た頃だと思いますが、\n今後はさらに強力な淫魔を扱っていただくことになります。"
                         },
                         {
                             "code": 101,
@@ -2255,15 +2260,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "そのため、少しではありますが、私の力をお貸しします。"
-                            ]
+                                "So I'll be lending you a bit of my power, even if it's only\na little."
+                            ],
+                            "_original": "そのため、少しではありますが、私の力をお貸しします。"
                         },
                         {
                             "code": 101,
@@ -2280,8 +2287,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "セラの力を？"
-                            ]
+                                "Your power, Sera?"
+                            ],
+                            "_original": "セラの力を？"
                         },
                         {
                             "code": 231,
@@ -2307,15 +2315,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "はい。私はただのエッチなイルカ族の淫魔じゃありませんよ？♡"
-                            ]
+                                "Yes. I'm not just some naughty Dolphin Clan succubus, you\nknow?♡"
+                            ],
+                            "_original": "はい。私はただのエッチなイルカ族の淫魔じゃありませんよ？♡"
                         },
                         {
                             "code": 101,
@@ -2332,8 +2342,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "（お、思ってないって…）"
-                            ]
+                                "(I-I never said you were...)"
+                            ],
+                            "_original": "（お、思ってないって…）"
                         },
                         {
                             "code": 231,
@@ -2359,15 +2370,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "話が逸れましたね。"
-                            ]
+                                "But I'm getting off track."
+                            ],
+                            "_original": "話が逸れましたね。"
                         },
                         {
                             "code": 221,
@@ -2403,22 +2416,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "今後、精製作業中に私をメニューから呼び出して、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "従業員さんのHP、もしくはWPを回復することができます。"
-                            ]
+                                "From now on, during Refining Work, you can call me up from\nthe menu to restore an employee's HP or WP."
+                            ],
+                            "_original": "今後、精製作業中に私をメニューから呼び出して、\n従業員さんのHP、もしくはWPを回復することができます。"
                         },
                         {
                             "code": 231,
@@ -2444,22 +2452,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "といっても、量はそこまで多くないですし、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "使える回数も限られていますから。"
-                            ]
+                                "That said, it won't restore all that much, and the number of\ntimes you can use it is limited."
+                            ],
+                            "_original": "といっても、量はそこまで多くないですし、\n使える回数も限られていますから。"
                         },
                         {
                             "code": 101,
@@ -2469,22 +2472,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "あとちょっとで精製作業が終わるのに…！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "なんて時に使うと良いかもしれません。"
-                            ]
+                                "It might be best saved for moments like, \"The Refining Work\nis almost done...!\""
+                            ],
+                            "_original": "あとちょっとで精製作業が終わるのに…！\nなんて時に使うと良いかもしれません。"
                         },
                         {
                             "code": 221,
@@ -2527,15 +2525,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "なるほど、ありがとう、セラ。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "いつも色々と整えてくれて。"
-                            ]
+                                "I see. Thanks, Sera. You're always getting everything ready\nfor me."
+                            ],
+                            "_original": "なるほど、ありがとう、セラ。\nいつも色々と整えてくれて。"
                         },
                         {
                             "code": 231,
@@ -2561,22 +2553,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "任せてください。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "これからも精製作業に集中できるように、お手伝いしますね。"
-                            ]
+                                "Leave it to me. I'll keep helping out so you can focus on\nyour Refining Work."
+                            ],
+                            "_original": "任せてください。\nこれからも精製作業に集中できるように、お手伝いしますね。"
                         },
                         {
                             "code": 101,
@@ -2593,8 +2580,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "うん、よろしくね、セラ。"
-                            ]
+                                "Yeah, I'm counting on you, Sera."
+                            ],
+                            "_original": "うん、よろしくね、セラ。"
                         },
                         {
                             "code": 101,
@@ -2604,15 +2592,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "はい♡"
-                            ]
+                                "Okay♡"
+                            ],
+                            "_original": "はい♡"
                         },
                         {
                             "code": 221,

@@ -1413,21 +1413,26 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "このキャラを選択しますか？"
-                            ]
+                                "Select this character?"
+                            ],
+                            "_original": "このキャラを選択しますか？"
                         },
                         {
                             "code": 102,
                             "indent": 0,
                             "parameters": [
                                 [
-                                    "はい",
-                                    "いいえ"
+                                    "Yes",
+                                    "No"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "はい",
+                                "いいえ"
                             ]
                         },
                         {
@@ -1682,21 +1687,26 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "このキャラを選択しますか？"
-                            ]
+                                "Select this character?"
+                            ],
+                            "_original": "このキャラを選択しますか？"
                         },
                         {
                             "code": 102,
                             "indent": 0,
                             "parameters": [
                                 [
-                                    "はい",
-                                    "いいえ"
+                                    "Yes",
+                                    "No"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "はい",
+                                "いいえ"
                             ]
                         },
                         {
@@ -1951,21 +1961,26 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "このキャラを選択しますか？"
-                            ]
+                                "Select this character?"
+                            ],
+                            "_original": "このキャラを選択しますか？"
                         },
                         {
                             "code": 102,
                             "indent": 0,
                             "parameters": [
                                 [
-                                    "はい",
-                                    "いいえ"
+                                    "Yes",
+                                    "No"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "はい",
+                                "いいえ"
                             ]
                         },
                         {

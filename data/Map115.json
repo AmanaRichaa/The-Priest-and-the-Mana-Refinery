@@ -1160,21 +1160,26 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "どこへ向かいますか？"
-                            ]
+                                "Where would you like to go?"
+                            ],
+                            "_original": "どこへ向かいますか？"
                         },
                         {
                             "code": 102,
                             "indent": 0,
                             "parameters": [
                                 [
-                                    "所長室",
-                                    "自室"
+                                    "Director's Office",
+                                    "My Room"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "所長室",
+                                "自室"
                             ]
                         },
                         {

@@ -1935,8 +1935,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "色んなところに行った。"
-                            ]
+                                "We went all sorts of places."
+                            ],
+                            "_original": "色んなところに行った。"
                         },
                         {
                             "code": 201,

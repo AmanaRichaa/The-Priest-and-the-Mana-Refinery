@@ -3345,22 +3345,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "この画面では、みなさんの装備や状況の確認、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "作業開始位置の変更、１日の必要ME量等の確認など。"
-                            ]
+                                "On this screen, you can check everyone's equipment and\nstatus, change the work starting position, check the daily\nrequired ME amount, and more."
+                            ],
+                            "_original": "この画面では、みなさんの装備や状況の確認、\n作業開始位置の変更、１日の必要ME量等の確認など。"
                         },
                         {
                             "code": 101,
@@ -3370,15 +3365,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "事前に確認、変更を行ってから作業に向かいましょう！"
-                            ]
+                                "Be sure to check and make any changes beforehand, then head\nout to work!"
+                            ],
+                            "_original": "事前に確認、変更を行ってから作業に向かいましょう！"
                         },
                         {
                             "code": 235,
@@ -3396,9 +3393,16 @@
                                 "勝敗条件文の設定",
                                 {
                                     "key": "win",
-                                    "text": "MEの目標値の達成"
+                                    "text": "Reach the ME target value"
                                 }
-                            ]
+                            ],
+                            "_original": {
+                                "parameters": {
+                                    "3": {
+                                        "text": "MEの目標値の達成"
+                                    }
+                                }
+                            }
                         },
                         {
                             "code": 657,
@@ -3432,9 +3436,16 @@
                                 "勝敗条件文の設定",
                                 {
                                     "key": "win",
-                                    "text": "エリアの撃退"
+                                    "text": "Repel Elia"
                                 }
-                            ]
+                            ],
+                            "_original": {
+                                "parameters": {
+                                    "3": {
+                                        "text": "エリアの撃退"
+                                    }
+                                }
+                            }
                         },
                         {
                             "code": 657,
@@ -3478,9 +3489,16 @@
                                 "勝敗条件文の設定",
                                 {
                                     "key": "win",
-                                    "text": "メアリの撃退"
+                                    "text": "Repel Mary"
                                 }
-                            ]
+                            ],
+                            "_original": {
+                                "parameters": {
+                                    "3": {
+                                        "text": "メアリの撃退"
+                                    }
+                                }
+                            }
                         },
                         {
                             "code": 657,
@@ -3524,9 +3542,16 @@
                                 "勝敗条件文の設定",
                                 {
                                     "key": "win",
-                                    "text": "マユの撃退"
+                                    "text": "Repel Mayu"
                                 }
-                            ]
+                            ],
+                            "_original": {
+                                "parameters": {
+                                    "3": {
+                                        "text": "マユの撃退"
+                                    }
+                                }
+                            }
                         },
                         {
                             "code": 657,
@@ -3570,9 +3595,16 @@
                                 "勝敗条件文の設定",
                                 {
                                     "key": "win",
-                                    "text": "セラの撃退"
+                                    "text": "Repel Sera"
                                 }
-                            ]
+                            ],
+                            "_original": {
+                                "parameters": {
+                                    "3": {
+                                        "text": "セラの撃退"
+                                    }
+                                }
+                            }
                         },
                         {
                             "code": 657,
@@ -3616,9 +3648,16 @@
                                 "勝敗条件文の設定",
                                 {
                                     "key": "win",
-                                    "text": "ゼパエルの撃退"
+                                    "text": "Repel Zepael"
                                 }
-                            ]
+                            ],
+                            "_original": {
+                                "parameters": {
+                                    "3": {
+                                        "text": "ゼパエルの撃退"
+                                    }
+                                }
+                            }
                         },
                         {
                             "code": 657,
@@ -3653,9 +3692,16 @@
                                 "勝敗条件文の設定",
                                 {
                                     "key": "lose",
-                                    "text": "従業員の全滅"
+                                    "text": "All employees wiped out"
                                 }
-                            ]
+                            ],
+                            "_original": {
+                                "parameters": {
+                                    "3": {
+                                        "text": "従業員の全滅"
+                                    }
+                                }
+                            }
                         },
                         {
                             "code": 657,
@@ -4263,15 +4309,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "それでは、１日の仕事内容について説明しますね。"
-                            ]
+                                "Now then, let me explain what a day's work involves."
+                            ],
+                            "_original": "それでは、１日の仕事内容について説明しますね。"
                         },
                         {
                             "code": 232,
@@ -4300,15 +4348,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "まず、左上バーを見てください。"
-                            ]
+                                "First, please look at the bar in the upper left."
+                            ],
+                            "_original": "まず、左上バーを見てください。"
                         },
                         {
                             "code": 250,
@@ -4346,22 +4396,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "この数字が、一日で精製する必要がある、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "魔力エネルギー（ME）の量になります。"
-                            ]
+                                "This number is the amount of Magic Energy (ME) that needs to\nbe refined in a single day."
+                            ],
+                            "_original": "この数字が、一日で精製する必要がある、\n魔力エネルギー（ME）の量になります。"
                         },
                         {
                             "code": 101,
@@ -4371,29 +4416,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "この数字を超えるMEを精製しないと、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "１日を終わることができませんので、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "まずは、この数字を超えるMEを精製しましょう。"
-                            ]
+                                "You can't end the day unless you refine more ME than this\nnumber, so first, let's aim to exceed it."
+                            ],
+                            "_original": "この数字を超えるMEを精製しないと、\n１日を終わることができませんので、\nまずは、この数字を超えるMEを精製しましょう。"
                         },
                         {
                             "code": 235,
@@ -4410,15 +4443,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "では、具体的な精製方法ですが。"
-                            ]
+                                "Next, as for how refining actually works..."
+                            ],
+                            "_original": "では、具体的な精製方法ですが。"
                         },
                         {
                             "code": 204,
@@ -4448,15 +4483,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "私がいる部屋、ここを精製部屋と言います。"
-                            ]
+                                "The room I'm in right now is called a Refining Room."
+                            ],
+                            "_original": "私がいる部屋、ここを精製部屋と言います。"
                         },
                         {
                             "code": 101,
@@ -4466,22 +4503,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "この部屋の装置（緑色の場所）に職員さんが進むことで、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "MEの精製が開始されます。"
-                            ]
+                                "ME refining begins when a staff member moves onto the device\nin this room (the green spot)."
+                            ],
+                            "_original": "この部屋の装置（緑色の場所）に職員さんが進むことで、\nMEの精製が開始されます。"
                         },
                         {
                             "code": 101,
@@ -4491,22 +4523,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "ただし、精製部屋は淫魔と職員さんの１対１の危険な部屋。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "入室する際は、万全な状態で挑みましょう。"
-                            ]
+                                "However, a Refining Room is a dangerous place where a staff\nmember faces a succubus one-on-one. Make sure they're in top\ncondition before entering."
+                            ],
+                            "_original": "ただし、精製部屋は淫魔と職員さんの１対１の危険な部屋。\n入室する際は、万全な状態で挑みましょう。"
                         },
                         {
                             "code": 204,
@@ -4536,29 +4563,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "職員さんのすぐ近くにある、緑色のマスは自動で回復。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "中央の魔法陣で状態異常を回復できます。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "しっかり回復してから挑みましょう。"
-                            ]
+                                "The green tiles right near the staff automatically restore\nthem. The magic circle in the center cures status ailments.\nBe sure to recover fully before going in."
+                            ],
+                            "_original": "職員さんのすぐ近くにある、緑色のマスは自動で回復。\n中央の魔法陣で状態異常を回復できます。\nしっかり回復してから挑みましょう。"
                         },
                         {
                             "code": 101,
@@ -4568,15 +4583,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "精製部屋の状態を説明しますね。"
-                            ]
+                                "Let me explain the states of a Refining Room."
+                            ],
+                            "_original": "精製部屋の状態を説明しますね。"
                         },
                         {
                             "code": 250,
@@ -4630,15 +4647,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "まずは、今の精製部屋の状態です。"
-                            ]
+                                "First, this is the Refining Room's current state."
+                            ],
+                            "_original": "まずは、今の精製部屋の状態です。"
                         },
                         {
                             "code": 101,
@@ -4648,15 +4667,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "誰も精製していない状態で、どの職員さんでも入室できます、"
-                            ]
+                                "No one is refining here, so any staff member can enter."
+                            ],
+                            "_original": "誰も精製していない状態で、どの職員さんでも入室できます、"
                         },
                         {
                             "code": 250,
@@ -4694,15 +4715,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "こちらは職員さんが入室して、精製を開始している状況です。"
-                            ]
+                                "This shows a staff member who has entered and started\nrefining."
+                            ],
+                            "_original": "こちらは職員さんが入室して、精製を開始している状況です。"
                         },
                         {
                             "code": 101,
@@ -4712,22 +4735,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "職員さんが入室しているときは、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "他の職員さんが同じ部屋に入ることはできません。"
-                            ]
+                                "While a staff member is inside, no other staff member can\nenter the same room."
+                            ],
+                            "_original": "職員さんが入室しているときは、\n他の職員さんが同じ部屋に入ることはできません。"
                         },
                         {
                             "code": 101,
@@ -4737,22 +4755,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "また、入室した職員さんも、精製が終わるまで、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "部屋から出ることができないので、気を付けてください。"
-                            ]
+                                "Also, a staff member who has entered can't leave the room\nuntil refining is finished, so please be careful."
+                            ],
+                            "_original": "また、入室した職員さんも、精製が終わるまで、\n部屋から出ることができないので、気を付けてください。"
                         },
                         {
                             "code": 250,
@@ -4790,15 +4803,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "こちらは、MEの精製が完了した状態ですね。"
-                            ]
+                                "This is the state when ME refining has been completed."
+                            ],
+                            "_original": "こちらは、MEの精製が完了した状態ですね。"
                         },
                         {
                             "code": 101,
@@ -4808,22 +4823,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "この状態で再度、職員さんをその場で待機させることで、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "精製したMEの輸送が完了し、右上のMEの量も増えていきます。"
-                            ]
+                                "In this state, have the staff member wait in place once\nmore, and the refined ME will be transported, increasing the\nME total in the upper right."
+                            ],
+                            "_original": "この状態で再度、職員さんをその場で待機させることで、\n精製したMEの輸送が完了し、右上のMEの量も増えていきます。"
                         },
                         {
                             "code": 101,
@@ -4833,22 +4843,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "輸送が完了したら、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "その部屋にいた職員さんは自動的に精製部屋から退室します。"
-                            ]
+                                "Once transport is complete, the staff member in that room\nwill automatically exit the Refining Room."
+                            ],
+                            "_original": "輸送が完了したら、\nその部屋にいた職員さんは自動的に精製部屋から退室します。"
                         },
                         {
                             "code": 235,
@@ -4872,15 +4877,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "では、今度は職員さんの移動方法を説明しますね。"
-                            ]
+                                "Now, let me explain how to move your staff."
+                            ],
+                            "_original": "では、今度は職員さんの移動方法を説明しますね。"
                         },
                         {
                             "code": 250,
@@ -4918,15 +4925,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "まずは、移動させたい職員さんを選択（クリック）します。"
-                            ]
+                                "First, select (click) the staff member you want to move."
+                            ],
+                            "_original": "まずは、移動させたい職員さんを選択（クリック）します。"
                         },
                         {
                             "code": 250,
@@ -4964,15 +4973,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "移動させたい場所を選択（クリック）します。"
-                            ]
+                                "Then select (click) the place you want to move them to."
+                            ],
+                            "_original": "移動させたい場所を選択（クリック）します。"
                         },
                         {
                             "code": 250,
@@ -5010,15 +5021,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「待機」を選択することで、MEの精製を開始してくれます。"
-                            ]
+                                "Selecting \"Wait\" will have them start refining ME."
+                            ],
+                            "_original": "「待機」を選択することで、MEの精製を開始してくれます。"
                         },
                         {
                             "code": 235,
@@ -5054,15 +5067,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "以上が一連の流れになります。"
-                            ]
+                                "That's the whole process."
+                            ],
+                            "_original": "以上が一連の流れになります。"
                         },
                         {
                             "code": 101,
@@ -5072,22 +5087,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "では、実際に職員さんを移動させて、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "MEの精製を開始してみましょう！"
-                            ]
+                                "Now, let's actually move a staff member and start refining\nsome ME!"
+                            ],
+                            "_original": "では、実際に職員さんを移動させて、\nMEの精製を開始してみましょう！"
                         },
                         {
                             "code": 235,
@@ -5132,8 +5142,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\{キーの割り振り"
-                            ]
+                                "\\{Key Bindings"
+                            ],
+                            "_original": "\\{キーの割り振り"
                         },
                         {
                             "code": 101,
@@ -5150,15 +5161,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "A：オート会話"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "S：会話スキップ（押してる間）"
-                            ]
+                                "A: Auto Dialogue S: Skip Dialogue (while held)"
+                            ],
+                            "_original": "A：オート会話\nS：会話スキップ（押してる間）"
                         },
                         {
                             "code": 101,
@@ -5175,15 +5180,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "上下キー/マウスホイール：従業員切り替え（精製作業時のみ）"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "Q：ズームアウト２段階（精製作業時のみ）"
-                            ]
+                                "Up/Down Keys / Mouse Wheel: Switch Staff (Refining Work\nonly) Q: Zoom Out, 2 Levels (Refining Work only)"
+                            ],
+                            "_original": "上下キー/マウスホイール：従業員切り替え（精製作業時のみ）\nQ：ズームアウト２段階（精製作業時のみ）"
                         },
                         {
                             "code": 0,
@@ -5305,15 +5304,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 5,
                             "parameters": [
-                                "精製部屋の水晶が青くなりましたね。"
-                            ]
+                                "The crystal in the Refining Room has turned blue."
+                            ],
+                            "_original": "精製部屋の水晶が青くなりましたね。"
                         },
                         {
                             "code": 101,
@@ -5323,15 +5324,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 5,
                             "parameters": [
-                                "これで、この精製部屋で、MEの精製は完了しました。"
-                            ]
+                                "That means ME refining in this Refining Room is complete."
+                            ],
+                            "_original": "これで、この精製部屋で、MEの精製は完了しました。"
                         },
                         {
                             "code": 101,
@@ -5341,22 +5344,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 5,
                             "parameters": [
-                                "もう一度、その場所で待機することで、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 5,
-                            "parameters": [
-                                "MEの輸送が完了し、部屋から出ることができます。"
-                            ]
+                                "By waiting in that spot once more, the ME transport will be\ncompleted and they'll be able to leave the room."
+                            ],
+                            "_original": "もう一度、その場所で待機することで、\nMEの輸送が完了し、部屋から出ることができます。"
                         },
                         {
                             "code": 235,
@@ -5430,29 +5428,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "今のように、精製部屋は淫魔が発する淫気によって、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 2,
-                            "parameters": [
-                                "ダメージを受けてしまいます。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 2,
-                            "parameters": [
-                                "職員さんのHP/WPには充分に注意してください。"
-                            ]
+                                "As you just saw, staff take damage in a Refining Room from\nthe Lust Miasma the succubus gives off. Please keep a close\neye on your staff's HP/WP."
+                            ],
+                            "_original": "今のように、精製部屋は淫魔が発する淫気によって、\nダメージを受けてしまいます。\n職員さんのHP/WPには充分に注意してください。"
                         },
                         {
                             "code": 101,
@@ -5462,29 +5448,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "職員さんを選択（クリック）して、待機させるか、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 2,
-                            "parameters": [
-                                "右クリックのメニュー、「ターン終了」でも、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 2,
-                            "parameters": [
-                                "職員さんは精製作業を進めてくれます。"
-                            ]
+                                "You can select (click) a staff member and have them wait, or\nchoose \"End Turn\" from the right-click menu, and they'll\ncontinue the Refining Work."
+                            ],
+                            "_original": "職員さんを選択（クリック）して、待機させるか、\n右クリックのメニュー、「ターン終了」でも、\n職員さんは精製作業を進めてくれます。"
                         },
                         {
                             "code": 121,
@@ -5732,15 +5706,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "よくできました、さすがですね。"
-                            ]
+                                "Well done, just as I'd expect from you."
+                            ],
+                            "_original": "よくできました、さすがですね。"
                         },
                         {
                             "code": 101,
@@ -5750,15 +5726,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "何度も言いますが、精製部屋は淫魔がいる部屋になります。"
-                            ]
+                                "I know I keep saying this, but a Refining Room is a room\nwhere a succubus is kept."
+                            ],
+                            "_original": "何度も言いますが、精製部屋は淫魔がいる部屋になります。"
                         },
                         {
                             "code": 101,
@@ -5768,22 +5746,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "私たち淫魔がいる部屋は、淫気が充満していますので、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 2,
-                            "parameters": [
-                                "入るだけでも、人族の方は、ダメージを受けてしまいます。"
-                            ]
+                                "Rooms where we succubi reside are filled with Lust Miasma,\nso humans take damage just by stepping inside."
+                            ],
+                            "_original": "私たち淫魔がいる部屋は、淫気が充満していますので、\n入るだけでも、人族の方は、ダメージを受けてしまいます。"
                         },
                         {
                             "code": 101,
@@ -5793,22 +5766,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "また、淫魔達は、皆さんが精製中、話しかけてきます。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 2,
-                            "parameters": [
-                                "単純に話がしたい者や、準備を手伝ってくれる者もいます。"
-                            ]
+                                "Also, the succubi will talk to everyone while they're\nrefining. Some simply want to chat, and some will even help\nwith preparations."
+                            ],
+                            "_original": "また、淫魔達は、皆さんが精製中、話しかけてきます。\n単純に話がしたい者や、準備を手伝ってくれる者もいます。"
                         },
                         {
                             "code": 101,
@@ -5818,15 +5786,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "ただ、知っての通り。"
-                            ]
+                                "However, as you know..."
+                            ],
+                            "_original": "ただ、知っての通り。"
                         },
                         {
                             "code": 231,
@@ -5852,15 +5822,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "淫魔は人族の精気が大好物です♡"
-                            ]
+                                "Succubi absolutely love human Vital Essence♡"
+                            ],
+                            "_original": "淫魔は人族の精気が大好物です♡"
                         },
                         {
                             "code": 101,
@@ -5870,22 +5842,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "中の淫魔たちは、あの手この手で、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 2,
-                            "parameters": [
-                                "精気目当てに職員さんを誘惑して来ることがあります♡"
-                            ]
+                                "The succubi inside may try every trick in the book to seduce\nstaff members, all for their Vital Essence♡"
+                            ],
+                            "_original": "中の淫魔たちは、あの手この手で、\n精気目当てに職員さんを誘惑して来ることがあります♡"
                         },
                         {
                             "code": 101,
@@ -5895,15 +5862,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "そんな淫魔の誘惑に負けてしまうと…♡"
-                            ]
+                                "And if someone gives in to a succubus's temptation...♡"
+                            ],
+                            "_original": "そんな淫魔の誘惑に負けてしまうと…♡"
                         },
                         {
                             "code": 101,
@@ -5913,15 +5882,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "\\C[27]とってもエッチな事されちゃいます…♡"
-                            ]
+                                "\\C[27]They'll have very naughty things done to them...♡"
+                            ],
+                            "_original": "\\C[27]とってもエッチな事されちゃいます…♡"
                         },
                         {
                             "code": 101,
@@ -5931,15 +5902,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "それと引き換えに、精気も根こそぎ吸われてしまいますけど♡"
-                            ]
+                                "Though in exchange, every last drop of their Vital Essence\ngets sucked out♡"
+                            ],
+                            "_original": "それと引き換えに、精気も根こそぎ吸われてしまいますけど♡"
                         },
                         {
                             "code": 101,
@@ -5949,22 +5922,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "精気を吸った淫魔は、力を取り戻してしまいますから、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 2,
-                            "parameters": [
-                                "部屋から簡単に脱出できてしまいます♡"
-                            ]
+                                "A succubus who's drained Vital Essence regains her strength,\nso she can easily escape from her room♡"
+                            ],
+                            "_original": "精気を吸った淫魔は、力を取り戻してしまいますから、\n部屋から簡単に脱出できてしまいます♡"
                         },
                         {
                             "code": 101,
@@ -5974,15 +5942,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "なので、絶対に誘惑に負けて、精気を与えちゃ、だめですよ？"
-                            ]
+                                "So you must never give in to temptation and give them your\nVital Essence, okay?"
+                            ],
+                            "_original": "なので、絶対に誘惑に負けて、精気を与えちゃ、だめですよ？"
                         },
                         {
                             "code": 231,
@@ -6008,15 +5978,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "\\C[27]絶対に、\\|ダ\\|メ\\|、ですからね？♡"
-                            ]
+                                "\\C[27]Absolutely \\|no \\| way \\|, got it?♡"
+                            ],
+                            "_original": "\\C[27]絶対に、\\|ダ\\|メ\\|、ですからね？♡"
                         },
                         {
                             "code": 231,
@@ -6042,15 +6014,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "クスクス♡"
-                            ]
+                                "Hehe♡"
+                            ],
+                            "_original": "クスクス♡"
                         },
                         {
                             "code": 101,
@@ -6060,22 +6034,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "なので、職員の皆さんが誘惑に負けないように、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 2,
-                            "parameters": [
-                                "ちゃんと見張っておいてくださいね♡"
-                            ]
+                                "So please keep a close eye on the staff so they don't give\nin to temptation♡"
+                            ],
+                            "_original": "なので、職員の皆さんが誘惑に負けないように、\nちゃんと見張っておいてくださいね♡"
                         },
                         {
                             "code": 235,
@@ -6111,8 +6080,9 @@
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "※精製部屋の状態について（追記）"
-                            ]
+                                "*Regarding Refining Room Status (Addendum)"
+                            ],
+                            "_original": "※精製部屋の状態について（追記）"
                         },
                         {
                             "code": 250,
@@ -6173,8 +6143,9 @@
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "精製部屋の内扉を開けてしまった状態。"
-                            ]
+                                "The Refining Room's inner door has been opened."
+                            ],
+                            "_original": "精製部屋の内扉を開けてしまった状態。"
                         },
                         {
                             "code": 101,
@@ -6191,22 +6162,9 @@
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "精製中に部屋内の扉を開けてしまうと、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 2,
-                            "parameters": [
-                                "・職員は、再度、精製場所に戻るまで、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 2,
-                            "parameters": [
-                                "その部屋の精製を進めることができません。"
-                            ]
+                                "If the inner door of a room is opened during refining,\n・Staff cannot continue refining in that room until they\nreturn to the refining spot."
+                            ],
+                            "_original": "精製中に部屋内の扉を開けてしまうと、\n・職員は、再度、精製場所に戻るまで、\nその部屋の精製を進めることができません。"
                         },
                         {
                             "code": 250,
@@ -6251,8 +6209,9 @@
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "脱走している状態。"
-                            ]
+                                "A Breakout is in progress."
+                            ],
+                            "_original": "脱走している状態。"
                         },
                         {
                             "code": 101,
@@ -6269,15 +6228,9 @@
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "職員たちが淫魔に精気を奪われてしまうと、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 2,
-                            "parameters": [
-                                "部屋から脱走する淫魔もいます。"
-                            ]
+                                "If staff members have their Vital Essence stolen by a\nsuccubus, some succubi may escape from their rooms."
+                            ],
+                            "_original": "職員たちが淫魔に精気を奪われてしまうと、\n部屋から脱走する淫魔もいます。"
                         },
                         {
                             "code": 101,
@@ -6294,8 +6247,9 @@
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "脱走した淫魔は、さらなる精気を求めて、職員に襲い掛かります。"
-                            ]
+                                "An escaped succubus will attack staff in search of more\nVital Essence."
+                            ],
+                            "_original": "脱走した淫魔は、さらなる精気を求めて、職員に襲い掛かります。"
                         },
                         {
                             "code": 101,
@@ -6312,15 +6266,9 @@
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "淫魔が脱走した場合は、速やかに職員を派遣し、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 2,
-                            "parameters": [
-                                "鎮圧（攻撃）を開始してください。"
-                            ]
+                                "If a succubus breaks out, promptly dispatch staff and begin\nsuppression (Attack)."
+                            ],
+                            "_original": "淫魔が脱走した場合は、速やかに職員を派遣し、\n鎮圧（攻撃）を開始してください。"
                         },
                         {
                             "code": 101,
@@ -6337,15 +6285,9 @@
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "脱走した淫魔を鎮圧するまで、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 2,
-                            "parameters": [
-                                "その部屋での精製作業は出来なくなります。"
-                            ]
+                                "Refining Work cannot be performed in that room until the\nescaped succubus is suppressed."
+                            ],
+                            "_original": "脱走した淫魔を鎮圧するまで、\nその部屋での精製作業は出来なくなります。"
                         },
                         {
                             "code": 101,
@@ -6362,15 +6304,9 @@
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "鎮圧された淫魔が元の部屋に戻ることで、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 2,
-                            "parameters": [
-                                "再度、その部屋での精製が可能になります。"
-                            ]
+                                "Once the suppressed succubus returns to her original room,\nrefining in that room becomes possible again."
+                            ],
+                            "_original": "鎮圧された淫魔が元の部屋に戻ることで、\n再度、その部屋での精製が可能になります。"
                         },
                         {
                             "code": 235,
@@ -6394,8 +6330,9 @@
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "状況に応じた対応を心がけましょう。"
-                            ]
+                                "Be sure to respond according to the situation."
+                            ],
+                            "_original": "状況に応じた対応を心がけましょう。"
                         },
                         {
                             "code": 235,
@@ -6438,15 +6375,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "移動させる場所が違いますよ？"
-                            ]
+                                "That's not the right place to move them, you know?"
+                            ],
+                            "_original": "移動させる場所が違いますよ？"
                         },
                         {
                             "code": 101,
@@ -6456,15 +6395,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "職員の皆さんも困ってしまいます。"
-                            ]
+                                "The staff will be at a loss, too."
+                            ],
+                            "_original": "職員の皆さんも困ってしまいます。"
                         },
                         {
                             "code": 101,
@@ -6474,15 +6415,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "緑の場所へ移動させてくださいね。"
-                            ]
+                                "Please move them to the green area."
+                            ],
+                            "_original": "緑の場所へ移動させてくださいね。"
                         },
                         {
                             "code": 235,
@@ -10523,21 +10466,26 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "本日の精製作業を終了しますか？"
-                            ]
+                                "End today's Refining Work?"
+                            ],
+                            "_original": "本日の精製作業を終了しますか？"
                         },
                         {
                             "code": 102,
                             "indent": 0,
                             "parameters": [
                                 [
-                                    "はい",
-                                    "いいえ"
+                                    "Yes",
+                                    "No"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "はい",
+                                "いいえ"
                             ]
                         },
                         {
@@ -11881,15 +11829,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "お疲れ様でした。これで精製部屋での作業は完了です。"
-                            ]
+                                "Good work. That completes your work in the Refining Room."
+                            ],
+                            "_original": "お疲れ様でした。これで精製部屋での作業は完了です。"
                         },
                         {
                             "code": 101,
@@ -11899,22 +11849,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "一日の必要量のMEを精製したら、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 2,
-                            "parameters": [
-                                "初期地点（緑のタイル）の付近に、青いシンボルが点滅します。"
-                            ]
+                                "Once you've refined the day's required amount of ME, a blue\nsymbol will flash near the starting point (the green tile)."
+                            ],
+                            "_original": "一日の必要量のMEを精製したら、\n初期地点（緑のタイル）の付近に、青いシンボルが点滅します。"
                         },
                         {
                             "code": 101,
@@ -11924,15 +11869,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "そのシンボルをクリックすれば、一日を終了することができます。"
-                            ]
+                                "Click that symbol, and you can end the day."
+                            ],
+                            "_original": "そのシンボルをクリックすれば、一日を終了することができます。"
                         },
                         {
                             "code": 101,
@@ -11942,15 +11889,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "もちろん、必要量を超えてMEを精製しても、問題ありません。"
-                            ]
+                                "Of course, there's no problem with refining more ME than the\nrequired amount."
+                            ],
+                            "_original": "もちろん、必要量を超えてMEを精製しても、問題ありません。"
                         },
                         {
                             "code": 111,
@@ -11987,22 +11936,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 3,
                             "parameters": [
-                                "もちろん、今回のように、淫魔の誘いに乗りながら、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 3,
-                            "parameters": [
-                                "精製作業をしても大丈夫ですよ？♡"
-                            ]
+                                "And of course, it's perfectly fine to do your Refining Work\nwhile giving in to a succubus's temptations, like you did\nthis time, you know?♡"
+                            ],
+                            "_original": "もちろん、今回のように、淫魔の誘いに乗りながら、\n精製作業をしても大丈夫ですよ？♡"
                         },
                         {
                             "code": 101,
@@ -12012,15 +11956,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 3,
                             "parameters": [
-                                "クスクス♡"
-                            ]
+                                "Hehe♡"
+                            ],
+                            "_original": "クスクス♡"
                         },
                         {
                             "code": 0,
@@ -12056,15 +12002,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "改めて、お疲れ様でした。"
-                            ]
+                                "Once again, good work today."
+                            ],
+                            "_original": "改めて、お疲れ様でした。"
                         },
                         {
                             "code": 101,
@@ -12074,15 +12022,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "引き続き精製作業、頑張ってください！"
-                            ]
+                                "Please keep up the good work with your Refining Work!"
+                            ],
+                            "_original": "引き続き精製作業、頑張ってください！"
                         },
                         {
                             "code": 235,
@@ -12355,22 +12305,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "お疲れ様でした。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "いつでも待ってますね？♡"
-                            ]
+                                "Thank you for your hard work. I'll be waiting for you\nanytime, okay?♡"
+                            ],
+                            "_original": "お疲れ様でした。\nいつでも待ってますね？♡"
                         },
                         {
                             "code": 235,

@@ -5194,9 +5194,16 @@
                                 "勝敗条件文の設定",
                                 {
                                     "key": "lose",
-                                    "text": "従業員の全滅"
+                                    "text": "Total Loss of Employees"
                                 }
-                            ]
+                            ],
+                            "_original": {
+                                "parameters": {
+                                    "3": {
+                                        "text": "従業員の全滅"
+                                    }
+                                }
+                            }
                         },
                         {
                             "code": 657,
@@ -8679,21 +8686,26 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "本日の精製作業を終了しますか？"
-                            ]
+                                "End today's Refining Work?"
+                            ],
+                            "_original": "本日の精製作業を終了しますか？"
                         },
                         {
                             "code": 102,
                             "indent": 0,
                             "parameters": [
                                 [
-                                    "はい",
-                                    "いいえ"
+                                    "Yes",
+                                    "No"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "はい",
+                                "いいえ"
                             ]
                         },
                         {
@@ -9416,21 +9428,26 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "本日の精製作業を終了しますか？"
-                            ]
+                                "End today's Refining Work?"
+                            ],
+                            "_original": "本日の精製作業を終了しますか？"
                         },
                         {
                             "code": 102,
                             "indent": 0,
                             "parameters": [
                                 [
-                                    "はい",
-                                    "いいえ"
+                                    "Yes",
+                                    "No"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "はい",
+                                "いいえ"
                             ]
                         },
                         {
@@ -10273,22 +10290,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "お疲れ様でした。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "いつでも待ってますね？♡"
-                            ]
+                                "Thank you for your hard work. I'll be waiting for you\nanytime, okay?♡"
+                            ],
+                            "_original": "お疲れ様でした。\nいつでも待ってますね？♡"
                         },
                         {
                             "code": 235,

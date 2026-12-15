@@ -40,22 +40,22 @@
     // key は変更せず、name の文章を編集してください。
     // 一括初期化も、ここで指定した回数項目だけが対象です。
     // =============================================================
-    const NO_RECORD_MESSAGE = "削除できる記憶を持つ従業員はいません。";
+    const NO_RECORD_MESSAGE = "There are no staff members with memories to erase.";
 
     const RECORD_ITEMS = [
         {
             key: "workCount",
-            name: "作業回数",
+            name: "Work Count",
             keys: ["enter", "stay", "approach", "leave"]
         },
         {
             key: "uniqueDefeatCount",
-            name: "固有敗北回数",
+            name: "Unique Defeat Count",
             keys: ["stateATalkMiss", "stateCTalkMiss"]
         },
         {
             key: "stateBTalkMiss",
-            name: "ステートB中の会話失敗回数",
+            name: "State B Talk Failure Count",
             keys: ["stateBTalkMiss"]
         }
     ];
@@ -103,7 +103,7 @@
     function enemyName(enemyNo) {
         return ENEMY_NAMES[enemyNo] ||
             ($dataEnemies[enemyNo] && $dataEnemies[enemyNo].name) ||
-            `敵 ${enemyNo}`;
+            `Enemy ${enemyNo}`;
     }
     function positiveItems(actorId, enemyNo) {
         return targetItems().filter(item =>
@@ -174,8 +174,8 @@
                 confirmWidth, confirmHeight
             ));
             this._confirmWindow.setRows([
-                { name: "初期化しない", symbol: "no" },
-                { name: "初期化する", symbol: "yes" }
+                { name: "Cancel", symbol: "no" },
+                { name: "Reset", symbol: "yes" }
             ]);
             this._confirmWindow.setHandler("ok", this.onConfirm.bind(this));
             this._confirmWindow.setHandler("cancel", this.cancelConfirm.bind(this));
@@ -194,8 +194,8 @@
             this._page = "employees";
 
             this.help(
-                "従業員の記録初期化\n" +
-                "記録を初期化する従業員を選択してください。"
+                "Reset Staff Records\n" +
+                "Select a staff member whose records to reset."
             );
 
             const employees = employeesWithRecords();
@@ -214,7 +214,7 @@
             }));
 
             rows.push({
-                name: "閉じる",
+                name: "Close",
                 symbol: "back"
             });
 
@@ -232,11 +232,11 @@
             }
 
             this.help(
-                `${$gameActors.actor(this._actorId).name()}：淫魔別の記録`
+                `${$gameActors.actor(this._actorId).name()}: Records by Succubus`
             );
 
             const rows = [{
-                name: "この従業員の対象記録を一括初期化",
+                name: "Reset All Records for This Staff Member",
                 symbol: "bulk",
                 enabled: true
             }];
@@ -250,7 +250,7 @@
             }
 
             rows.push({
-                name: "従業員選択へ戻る",
+                name: "Back to Staff Select",
                 symbol: "back"
             });
 
@@ -268,9 +268,9 @@
             this._page = "records";
 
             this.help(
-                `${$gameActors.actor(this._actorId).name()} ／ ` +
+                `${$gameActors.actor(this._actorId).name()} / ` +
                 `${enemyName(this._enemyNo)}\n` +
-                "削除する記憶を選択してください。"
+                "Select a memory to erase."
             );
 
             const rows = items.map(item => ({
@@ -280,7 +280,7 @@
             }));
 
             rows.push({
-                name: "淫魔選択へ戻る",
+                name: "Back to Succubus Select",
                 symbol: "back"
             });
 
@@ -304,9 +304,9 @@
                 this._pending = { bulk: symbol === "bulk", key: ext };
                 const item = targetItems().find(row => row.key === ext);
                 const text = symbol === "bulk"
-                    ? "全ての淫魔に対する対象の回数項目を0にします。"
-                    : `${item.name}を0にします。`;
-                this._helpWindow.setText(`${text}\n初期化してよろしいですか？`);
+                    ? "This will reset all tracked counts against every succubus to 0."
+                    : `This will reset "${item.name}" to 0.`;
+                this._helpWindow.setText(`${text}\nProceed with reset?`);
                 this._confirmWindow.select(0);
                 this._confirmWindow.show();
                 this._confirmWindow.activate();
@@ -385,7 +385,7 @@
         if (!recordApi || !["get", "resetRecord", "settings", "recordTypes"].every(
             name => typeof recordApi[name] === "function"
         )) {
-            $gameMessage.add("記録プラグインを確認してください。\nActorEnemyRecordMZを上に配置してください。");
+            $gameMessage.add("Please check the record plugin.\nPlace ActorEnemyRecordMZ above this plugin.");
             this.setWaitMode("message");
             return;
         }

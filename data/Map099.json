@@ -1570,8 +1570,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "□□のおかげで、孤児院の人たちと和解できた。"
-                            ]
+                                "Thanks to □□, I was able to make up with everyone at the\norphanage."
+                            ],
+                            "_original": "□□のおかげで、孤児院の人たちと和解できた。"
                         },
                         {
                             "code": 101,
@@ -1588,8 +1589,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "シスターや孤児院の子供たち、みんなに謝った。"
-                            ]
+                                "I apologized to everyone, the Sisters and the orphanage kids\nalike."
+                            ],
+                            "_original": "シスターや孤児院の子供たち、みんなに謝った。"
                         },
                         {
                             "code": 101,
@@ -1606,8 +1608,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "みんな笑って許してくれた。"
-                            ]
+                                "They all just smiled and forgave me."
+                            ],
+                            "_original": "みんな笑って許してくれた。"
                         },
                         {
                             "code": 101,
@@ -1624,15 +1627,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "謝るときも□□はずっとそばにいてくれて、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "□□は悪くないのに一緒に謝ってくれた。"
-                            ]
+                                "□□ stayed by my side the whole time I was apologizing, and\neven though □□ hadn't done anything wrong, □□ apologized\nright along with me."
+                            ],
+                            "_original": "謝るときも□□はずっとそばにいてくれて、\n□□は悪くないのに一緒に謝ってくれた。"
                         },
                         {
                             "code": 222,
@@ -2340,8 +2337,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "それからは、□□と毎日一緒にいた。"
-                            ]
+                                "After that, □□ and I were together every single day."
+                            ],
+                            "_original": "それからは、□□と毎日一緒にいた。"
                         },
                         {
                             "code": 201,

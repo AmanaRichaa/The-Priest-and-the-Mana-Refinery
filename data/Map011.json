@@ -1406,21 +1406,26 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "業務を開始しますか？"
-                            ]
+                                "Begin work?"
+                            ],
+                            "_original": "業務を開始しますか？"
                         },
                         {
                             "code": 102,
                             "indent": 0,
                             "parameters": [
                                 [
-                                    "はい",
-                                    "いいえ"
+                                    "Yes",
+                                    "No"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "はい",
+                                "いいえ"
                             ]
                         },
                         {
@@ -1781,15 +1786,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "お疲れ様です。"
-                            ]
+                                "Thank you for your hard work."
+                            ],
+                            "_original": "お疲れ様です。"
                         },
                         {
                             "code": 108,
@@ -1887,15 +1894,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "２部屋でしたが、問題なさそうですね。さすがです。"
-                            ]
+                                "That was two rooms, but it looks like everything went fine.\nImpressive as always."
+                            ],
+                            "_original": "２部屋でしたが、問題なさそうですね。さすがです。"
                         },
                         {
                             "code": 108,
@@ -2180,15 +2189,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\N[1]さんのお仕事のご褒美は何ですか？"
-                            ]
+                                "What do you reward yourself with for your work, \\N[1]-san?"
+                            ],
+                            "_original": "\\N[1]さんのお仕事のご褒美は何ですか？"
                         },
                         {
                             "code": 101,
@@ -2205,15 +2216,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "特段、これというものはないけど、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "美味しいものを食べる…とかかな。"
-                            ]
+                                "Nothing in particular, really, but... eating something\ntasty, I guess."
+                            ],
+                            "_original": "特段、これというものはないけど、\n美味しいものを食べる…とかかな。"
                         },
                         {
                             "code": 101,
@@ -2223,22 +2228,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "美味しい食べ物いいですね！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "ここの施設は、食堂のメニューも豊富ですから。"
-                            ]
+                                "Tasty food sounds nice! The cafeteria here has a pretty\nextensive menu, after all."
+                            ],
+                            "_original": "美味しい食べ物いいですね！\nここの施設は、食堂のメニューも豊富ですから。"
                         },
                         {
                             "code": 101,
@@ -2248,15 +2248,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "でも、気をつけてくださいね？"
-                            ]
+                                "But please be careful, okay?"
+                            ],
+                            "_original": "でも、気をつけてくださいね？"
                         },
                         {
                             "code": 101,
@@ -2266,15 +2268,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ご褒美も取りすぎては、あま〜い毒になりますから♡"
-                            ]
+                                "Take too many rewards, and they become a swe～et poison♡"
+                            ],
+                            "_original": "ご褒美も取りすぎては、あま〜い毒になりますから♡"
                         },
                         {
                             "code": 101,
@@ -2284,33 +2288,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ご褒美に夢中になってはダメですよ♡"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                ""
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "あ、ああ…"
-                            ]
+                                "You mustn't get hooked on rewards♡"
+                            ],
+                            "_original": "ご褒美に夢中になってはダメですよ♡"
                         },
                         {
                             "code": 101,
@@ -2327,83 +2315,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "（こういう言動を見ると、やっぱり淫魔なんだなって実感する…）"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "セラ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "ご褒美、というわけではないですけど、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "左手のパソコンから各種装備を用意できるようになりました。"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "セラ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "対価は、精製作業で集めた分のMEになります。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "なので、精製作業を頑張ると、より装備も充実できますよ。"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "セラ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "また、装備のラインナップも増えていきますので、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "たまに覗いてみてください。"
-                            ]
+                                "Y-Yeah..."
+                            ],
+                            "_original": "あ、ああ…"
                         },
                         {
                             "code": 101,
@@ -2420,8 +2334,69 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "分かった。ありがとう。"
-                            ]
+                                "(Seeing her act like this really drives home that she's a\nsuccubus...)"
+                            ],
+                            "_original": "（こういう言動を見ると、やっぱり淫魔なんだなって実感する…）"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Sera"
+                            ],
+                            "_original": "セラ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "It's not exactly a reward, but you can now get various\nequipment from the computer on the left."
+                            ],
+                            "_original": "ご褒美、というわけではないですけど、\n左手のパソコンから各種装備を用意できるようになりました。"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Sera"
+                            ],
+                            "_original": "セラ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "You'll pay with the ME you've collected through Refining\nWork. So the harder you work at refining, the better your\nequipment can get."
+                            ],
+                            "_original": "対価は、精製作業で集めた分のMEになります。\nなので、精製作業を頑張ると、より装備も充実できますよ。"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Sera"
+                            ],
+                            "_original": "セラ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "The equipment lineup will keep growing too, so check in on\nit every now and then."
+                            ],
+                            "_original": "また、装備のラインナップも増えていきますので、\nたまに覗いてみてください。"
                         },
                         {
                             "code": 101,
@@ -2438,8 +2413,28 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "（装備か…後で見てみよう。）"
+                                "Got it. Thanks."
+                            ],
+                            "_original": "分かった。ありがとう。"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                ""
                             ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "(Equipment, huh... I'll take a look later.)"
+                            ],
+                            "_original": "（装備か…後で見てみよう。）"
                         },
                         {
                             "code": 221,

@@ -1473,22 +1473,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "すぐに\\N[1]に会いに行った。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "会いたくて会いたくてしょうがなかった。"
-                            ]
+                                "I went to see \\N[1] right away. I wanted to see him so badly I\ncouldn't stand it."
+                            ],
+                            "_original": "すぐに\\N[1]に会いに行った。\n会いたくて会いたくてしょうがなかった。"
                         },
                         {
                             "code": 101,
@@ -1498,15 +1493,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "しかし、教会本部付近で、とある人物に邪魔された。"
-                            ]
+                                "But near the Church headquarters, a certain person got in my\nway."
+                            ],
+                            "_original": "しかし、教会本部付近で、とある人物に邪魔された。"
                         },
                         {
                             "code": 222,
@@ -1521,15 +1518,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "とある人物は言う。"
-                            ]
+                                "That person told me something."
+                            ],
+                            "_original": "とある人物は言う。"
                         },
                         {
                             "code": 101,
@@ -1539,15 +1538,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\N[1]はゼパエルの洗礼を受けたと。"
-                            ]
+                                "That \\N[1] had received Zepael's Baptism."
+                            ],
+                            "_original": "\\N[1]はゼパエルの洗礼を受けたと。"
                         },
                         {
                             "code": 101,
@@ -1557,15 +1558,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "洗礼によって、私のことを完全に忘れてしまっていると。"
-                            ]
+                                "That because of the Baptism, he had completely forgotten\nabout me."
+                            ],
+                            "_original": "洗礼によって、私のことを完全に忘れてしまっていると。"
                         },
                         {
                             "code": 101,
@@ -1575,22 +1578,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "私は言葉を失った。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "とある人物は続けた。"
-                            ]
+                                "I was at a loss for words. The person went on."
+                            ],
+                            "_original": "私は言葉を失った。\nとある人物は続けた。"
                         },
                         {
                             "code": 101,
@@ -1600,22 +1598,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "しかも、私が思い出させようとすれば、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "二度と洗脳は解けなくなってしまうと。"
-                            ]
+                                "What's more, if I tried to make him remember, the\nbrainwashing could never be undone."
+                            ],
+                            "_original": "しかも、私が思い出させようとすれば、\n二度と洗脳は解けなくなってしまうと。"
                         },
                         {
                             "code": 221,
@@ -1630,15 +1623,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "私は愕然としたが、信じられなかった。"
-                            ]
+                                "I was stunned, but I couldn't believe it."
+                            ],
+                            "_original": "私は愕然としたが、信じられなかった。"
                         },
                         {
                             "code": 101,
@@ -1648,15 +1643,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "だから、本当かどうか確かめに行った。"
-                            ]
+                                "So I went to see for myself whether it was true."
+                            ],
+                            "_original": "だから、本当かどうか確かめに行った。"
                         },
                         {
                             "code": 101,
@@ -1666,15 +1663,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "念のため、全く別人になって\\N[1]に接触した。"
-                            ]
+                                "Just to be safe, I approached \\N[1] as a completely different\nperson."
+                            ],
+                            "_original": "念のため、全く別人になって\\N[1]に接触した。"
                         },
                         {
                             "code": 201,

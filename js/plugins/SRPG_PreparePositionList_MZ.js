@@ -108,9 +108,9 @@
             if (row.actor) {
                 row.label = row.actor.name();
             } else if (row.positionOrder !== undefined) {
-                row.label = "空き枠" + row.positionOrder;
+                row.label = "Empty Slot " + row.positionOrder;
             } else {
-                row.label = "空き枠";
+                row.label = "Empty Slot";
             }
         }
 
@@ -200,7 +200,7 @@
             // 右上にレベル
             this.changeTextColor(ColorManager.systemColor());
             this.drawText(
-                "レベル " + actor.level,
+                "Lv " + actor.level,
                 width / 2,
                 0,
                 width / 2 - 4,
@@ -325,7 +325,7 @@
                 new Rectangle(0, mapHeight - bottom, width, bottom)
             );
 
-            this.back.addCommand("戻る", "back");
+            this.back.addCommand("Back", "back");
             this.back.createContents();
             this.back.drawAllItems();
             this.back.deselect();

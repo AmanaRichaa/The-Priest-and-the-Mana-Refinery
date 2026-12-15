@@ -90,11 +90,11 @@
 
     const PARAM_NAMES = [
         "HP",
-        "MP",
-        "攻",
-        "防",
-        "魔",
-        "魔防"
+        "WP",
+        "ATK",
+        "DEF",
+        "MAT",
+        "MDF"
     ];
 
     // 表示する能力値ID
@@ -469,7 +469,7 @@
         // 装備名
         const equipName = currentEquip
             ? currentEquip.name
-            : "なし";
+            : "None";
 
         // 区切り線
         window.changePaintOpacity(true);
@@ -602,7 +602,7 @@
             ColorManager.systemColor()
         );
 
-        const equipLabel = "装備：";
+        const equipLabel = "Equip: ";
 
         const labelWidth = Math.ceil(
             bitmap.measureTextWidth(equipLabel)
@@ -642,7 +642,7 @@
             window.resetTextColor();
 
             bitmap.drawText(
-                "装備不可",
+                "Cannot Equip",
                 x,
                 startY + rowHeight * 2,
                 width,

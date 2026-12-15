@@ -1418,8 +1418,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "これ以降、この場所には戻ってこられません。"
-                            ]
+                                "Once you proceed, you won't be able to return to this place."
+                            ],
+                            "_original": "これ以降、この場所には戻ってこられません。"
                         },
                         {
                             "code": 101,
@@ -1436,21 +1437,26 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "業務を開始しますか？"
-                            ]
+                                "Begin your duties?"
+                            ],
+                            "_original": "業務を開始しますか？"
                         },
                         {
                             "code": 102,
                             "indent": 0,
                             "parameters": [
                                 [
-                                    "はい",
-                                    "いいえ"
+                                    "Yes",
+                                    "No"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "はい",
+                                "いいえ"
                             ]
                         },
                         {
@@ -1754,22 +1760,28 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "どこへ向かいますか？"
-                            ]
+                                "Where would you like to go?"
+                            ],
+                            "_original": "どこへ向かいますか？"
                         },
                         {
                             "code": 102,
                             "indent": 1,
                             "parameters": [
                                 [
-                                    "自室",
-                                    "休憩室",
-                                    "セラの部屋"
+                                    "My Room",
+                                    "Break Room",
+                                    "Sera's Room"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "自室",
+                                "休憩室",
+                                "セラの部屋"
                             ]
                         },
                         {
@@ -1884,21 +1896,26 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "どこへ向かいますか？"
-                            ]
+                                "Where would you like to go?"
+                            ],
+                            "_original": "どこへ向かいますか？"
                         },
                         {
                             "code": 102,
                             "indent": 1,
                             "parameters": [
                                 [
-                                    "自室",
-                                    "休憩室"
+                                    "My Room",
+                                    "Break Room"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "自室",
+                                "休憩室"
                             ]
                         },
                         {
@@ -2032,21 +2049,26 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "どこへ向かいますか？"
-                            ]
+                                "Where would you like to go?"
+                            ],
+                            "_original": "どこへ向かいますか？"
                         },
                         {
                             "code": 102,
                             "indent": 0,
                             "parameters": [
                                 [
-                                    "自室",
-                                    "休憩室"
+                                    "My Room",
+                                    "Break Room"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "自室",
+                                "休憩室"
                             ]
                         },
                         {
@@ -2443,15 +2465,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "お疲れ様です。\\N[1]さん。"
-                            ]
+                                "Thank you for your hard work, \\N[1]-san."
+                            ],
+                            "_original": "お疲れ様です。\\N[1]さん。"
                         },
                         {
                             "code": 231,
@@ -2477,8 +2501,9 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
@@ -2590,15 +2615,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゼパエル"
-                            ]
+                                "Zepael"
+                            ],
+                            "_original": "ゼパエル"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "こんにちは、泥棒猫ちゃん♪"
-                            ]
+                                "Hello there, little thief cat-chan♪"
+                            ],
+                            "_original": "こんにちは、泥棒猫ちゃん♪"
                         },
                         {
                             "code": 101,
@@ -2608,8 +2635,9 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
@@ -2626,15 +2654,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…そうですか。随分早かったですね。"
-                            ]
+                                "...I see. That was awfully quick."
+                            ],
+                            "_original": "…そうですか。随分早かったですね。"
                         },
                         {
                             "code": 101,
@@ -2644,15 +2674,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゼパエル"
-                            ]
+                                "Zepael"
+                            ],
+                            "_original": "ゼパエル"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "彼に手を出すからだよ。私の大切な彼に。"
-                            ]
+                                "That's what you get for laying hands on him. On my precious\nhim."
+                            ],
+                            "_original": "彼に手を出すからだよ。私の大切な彼に。"
                         },
                         {
                             "code": 231,
@@ -2678,15 +2710,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…っ！"
-                            ]
+                                "...!"
+                            ],
+                            "_original": "…っ！"
                         },
                         {
                             "code": 231,
@@ -2712,15 +2746,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…それで、私を消しにきた。そういうことですね？\\N[1]さん。"
-                            ]
+                                "...So you've come to erase me. That's what this is, isn't\nit? \\N[1]-san."
+                            ],
+                            "_original": "…それで、私を消しにきた。そういうことですね？\\N[1]さん。"
                         },
                         {
                             "code": 101,
@@ -2730,15 +2766,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゼパエル"
-                            ]
+                                "Zepael"
+                            ],
+                            "_original": "ゼパエル"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "そうだよ、ちゃんと思い出してもらって…"
-                            ]
+                                "That's right. Now that he's properly remembered..."
+                            ],
+                            "_original": "そうだよ、ちゃんと思い出してもらって…"
                         },
                         {
                             "code": 231,
@@ -2764,15 +2802,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\{あなたには聞いていません…！"
-                            ]
+                                "\\{I wasn't asking you...!"
+                            ],
+                            "_original": "\\{あなたには聞いていません…！"
                         },
                         {
                             "code": 101,
@@ -2782,15 +2822,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゼパエル"
-                            ]
+                                "Zepael"
+                            ],
+                            "_original": "ゼパエル"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "こわ〜い…クスクス"
-                            ]
+                                "How scary～... Hehe."
+                            ],
+                            "_original": "こわ〜い…クスクス"
                         },
                         {
                             "code": 231,
@@ -2816,22 +2858,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "もう一度聞きますね？"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\N[1]さん、あなたは私を倒しに来た。間違いないですね？"
-                            ]
+                                "Let me ask you once more, all right? \\N[1]-san, you've come to\ndefeat me. There's no mistake about that, is there?"
+                            ],
+                            "_original": "もう一度聞きますね？\n\\N[1]さん、あなたは私を倒しに来た。間違いないですね？"
                         },
                         {
                             "code": 111,
@@ -2875,8 +2912,9 @@
                             "code": 401,
                             "indent": 3,
                             "parameters": [
-                                "…………して？"
-                            ]
+                                "............why?"
+                            ],
+                            "_original": "…………して？"
                         },
                         {
                             "code": 101,
@@ -2886,8 +2924,9 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
@@ -2911,8 +2950,9 @@
                             "code": 401,
                             "indent": 3,
                             "parameters": [
-                                "…どうして？"
-                            ]
+                                "...Why?"
+                            ],
+                            "_original": "…どうして？"
                         },
                         {
                             "code": 101,
@@ -2922,15 +2962,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゼパエル"
-                            ]
+                                "Zepael"
+                            ],
+                            "_original": "ゼパエル"
                         },
                         {
                             "code": 401,
                             "indent": 3,
                             "parameters": [
-                                "…え？"
-                            ]
+                                "...Huh?"
+                            ],
+                            "_original": "…え？"
                         },
                         {
                             "code": 101,
@@ -2940,8 +2982,9 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
@@ -2965,8 +3008,9 @@
                             "code": 401,
                             "indent": 3,
                             "parameters": [
-                                "…どう…して…？…セラ…？"
-                            ]
+                                "...Why...? ...Sera...?"
+                            ],
+                            "_original": "…どう…して…？…セラ…？"
                         },
                         {
                             "code": 101,
@@ -2976,8 +3020,9 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
@@ -2994,15 +3039,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 3,
                             "parameters": [
-                                "…教えてあげましょうか？"
-                            ]
+                                "...Shall I tell you?"
+                            ],
+                            "_original": "…教えてあげましょうか？"
                         },
                         {
                             "code": 221,
@@ -3045,15 +3092,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 3,
                             "parameters": [
-                                "…\\N[1]さんのことが欲しくて、欲しくて…"
-                            ]
+                                "...Because I want you, \\N[1]-san. I want you so, so badly..."
+                            ],
+                            "_original": "…\\N[1]さんのことが欲しくて、欲しくて…"
                         },
                         {
                             "code": 231,
@@ -3079,15 +3128,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 3,
                             "parameters": [
-                                "\\C[27]全部、私のものにしたいからです…♡"
-                            ]
+                                "\\C[27]Because I want to make all of you mine...♡"
+                            ],
+                            "_original": "\\C[27]全部、私のものにしたいからです…♡"
                         },
                         {
                             "code": 212,
@@ -3122,8 +3173,9 @@
                             "code": 401,
                             "indent": 3,
                             "parameters": [
-                                "…え？♡"
-                            ]
+                                "...Huh?♡"
+                            ],
+                            "_original": "…え？♡"
                         },
                         {
                             "code": 212,
@@ -3191,8 +3243,9 @@
                             "code": 401,
                             "indent": 3,
                             "parameters": [
-                                "…セラ！？"
-                            ]
+                                "...Sera!?"
+                            ],
+                            "_original": "…セラ！？"
                         },
                         {
                             "code": 231,
@@ -3218,15 +3271,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゼパエル"
-                            ]
+                                "Zepael"
+                            ],
+                            "_original": "ゼパエル"
                         },
                         {
                             "code": 401,
                             "indent": 3,
                             "parameters": [
-                                "…逃げられちゃった。でも、安心して？"
-                            ]
+                                "...She got away. But don't worry, okay?"
+                            ],
+                            "_original": "…逃げられちゃった。でも、安心して？"
                         },
                         {
                             "code": 101,
@@ -3236,22 +3291,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゼパエル"
-                            ]
+                                "Zepael"
+                            ],
+                            "_original": "ゼパエル"
                         },
                         {
                             "code": 401,
                             "indent": 3,
                             "parameters": [
-                                "この精製所は私の結界で封鎖したから、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 3,
-                            "parameters": [
-                                "ここから逃げられないよ。"
-                            ]
+                                "I've sealed off this Refinery with my barrier, so there's no\nescaping from here."
+                            ],
+                            "_original": "この精製所は私の結界で封鎖したから、\nここから逃げられないよ。"
                         },
                         {
                             "code": 101,
@@ -3268,8 +3318,9 @@
                             "code": 401,
                             "indent": 3,
                             "parameters": [
-                                "…うん。そうだね。"
-                            ]
+                                "...Yeah. You're right."
+                            ],
+                            "_original": "…うん。そうだね。"
                         },
                         {
                             "code": 101,
@@ -3279,8 +3330,9 @@
                                 0,
                                 0,
                                 2,
-                                "ゼパエル"
-                            ]
+                                "Zepael"
+                            ],
+                            "_original": "ゼパエル"
                         },
                         {
                             "code": 401,
@@ -3297,22 +3349,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゼパエル"
-                            ]
+                                "Zepael"
+                            ],
+                            "_original": "ゼパエル"
                         },
                         {
                             "code": 401,
                             "indent": 3,
                             "parameters": [
-                                "とりあえず、今日は休んで？"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 3,
-                            "parameters": [
-                                "その間、君のことは守るから安心していいよ。"
-                            ]
+                                "For now, get some rest, okay? I'll protect you in the\nmeantime, so you can relax."
+                            ],
+                            "_original": "とりあえず、今日は休んで？\nその間、君のことは守るから安心していいよ。"
                         },
                         {
                             "code": 101,
@@ -3329,8 +3376,9 @@
                             "code": 401,
                             "indent": 3,
                             "parameters": [
-                                "…ありがとう。そうさせてもらう。"
-                            ]
+                                "...Thanks. I'll take you up on that."
+                            ],
+                            "_original": "…ありがとう。そうさせてもらう。"
                         },
                         {
                             "code": 101,
@@ -3347,8 +3395,9 @@
                             "code": 401,
                             "indent": 3,
                             "parameters": [
-                                "（…セラ…）"
-                            ]
+                                "(...Sera...)"
+                            ],
+                            "_original": "（…セラ…）"
                         },
                         {
                             "code": 221,
@@ -3456,8 +3505,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…うん…そうだよ、セラ…"
-                            ]
+                                "...Yeah... That's right, Sera..."
+                            ],
+                            "_original": "…うん…そうだよ、セラ…"
                         },
                         {
                             "code": 101,
@@ -3467,8 +3517,9 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
@@ -3485,15 +3536,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…そうですか。"
-                            ]
+                                "...I see."
+                            ],
+                            "_original": "…そうですか。"
                         },
                         {
                             "code": 101,
@@ -3503,15 +3556,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…分かりました。では、私も全力で抵抗させてもらいます。"
-                            ]
+                                "...Understood. Then I'll resist with everything I have."
+                            ],
+                            "_original": "…分かりました。では、私も全力で抵抗させてもらいます。"
                         },
                         {
                             "code": 212,
@@ -3579,8 +3634,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…セラ！？"
-                            ]
+                                "...Sera!?"
+                            ],
+                            "_original": "…セラ！？"
                         },
                         {
                             "code": 231,
@@ -3606,15 +3662,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゼパエル"
-                            ]
+                                "Zepael"
+                            ],
+                            "_original": "ゼパエル"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…逃げられちゃった。でも、安心して？"
-                            ]
+                                "...She got away. But don't worry, okay?"
+                            ],
+                            "_original": "…逃げられちゃった。でも、安心して？"
                         },
                         {
                             "code": 101,
@@ -3624,65 +3682,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゼパエル"
-                            ]
+                                "Zepael"
+                            ],
+                            "_original": "ゼパエル"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "この精製所は私の結界で封鎖したから、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "ここから逃げられないよ。"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                ""
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "…うん。そうだね。"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "ゼパエル"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "とりあえず、今日は休んで？"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "その間、君のことは守るから安心していいよ。"
-                            ]
+                                "I've sealed off this Refinery with my barrier, so there's no\nescaping from here."
+                            ],
+                            "_original": "この精製所は私の結界で封鎖したから、\nここから逃げられないよ。"
                         },
                         {
                             "code": 101,
@@ -3699,8 +3709,48 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…ありがとう。そうさせてもらう。"
+                                "...Yeah. You're right."
+                            ],
+                            "_original": "…うん。そうだね。"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Zepael"
+                            ],
+                            "_original": "ゼパエル"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "For now, get some rest, okay? I'll protect you in the\nmeantime, so you can relax."
+                            ],
+                            "_original": "とりあえず、今日は休んで？\nその間、君のことは守るから安心していいよ。"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                ""
                             ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "...Thanks. I'll take you up on that."
+                            ],
+                            "_original": "…ありがとう。そうさせてもらう。"
                         },
                         {
                             "code": 221,
@@ -4062,15 +4112,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゼパエル"
-                            ]
+                                "Zepael"
+                            ],
+                            "_original": "ゼパエル"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "懲らしめに行こうね♡"
-                            ]
+                                "Let's go teach them a lesson♡"
+                            ],
+                            "_original": "懲らしめに行こうね♡"
                         },
                         {
                             "code": 101,
@@ -4087,8 +4139,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…うん…"
-                            ]
+                                "...Yeah..."
+                            ],
+                            "_original": "…うん…"
                         },
                         {
                             "code": 235,
@@ -4187,8 +4240,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "（魔石のこと、エルに言った方が良いかな…）"
-                            ]
+                                "(Should I tell El about the magic stone...?)"
+                            ],
+                            "_original": "（魔石のこと、エルに言った方が良いかな…）"
                         },
                         {
                             "code": 101,
@@ -4198,22 +4252,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゼパエル"
-                            ]
+                                "Zepael"
+                            ],
+                            "_original": "ゼパエル"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "どうしたの？怖くて眠れない？"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "それとも…"
-                            ]
+                                "What's wrong? Too scared to sleep? Or maybe..."
+                            ],
+                            "_original": "どうしたの？怖くて眠れない？\nそれとも…"
                         },
                         {
                             "code": 101,
@@ -4223,58 +4272,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゼパエル"
-                            ]
+                                "Zepael"
+                            ],
+                            "_original": "ゼパエル"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "何か見つけた？"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 1,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                ""
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "い、いや、何でもないよ。"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 1,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "ゼパエル"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "そっか。疲れているだろうし、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "ゆっくり休んでね♡"
-                            ]
+                                "Did you find something?"
+                            ],
+                            "_original": "何か見つけた？"
                         },
                         {
                             "code": 101,
@@ -4291,8 +4299,29 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "ありがとう、エル"
-                            ]
+                                "N-No, it's nothing."
+                            ],
+                            "_original": "い、いや、何でもないよ。"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 1,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Zepael"
+                            ],
+                            "_original": "ゼパエル"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 1,
+                            "parameters": [
+                                "I see. You must be tired, so get some good rest♡"
+                            ],
+                            "_original": "そっか。疲れているだろうし、\nゆっくり休んでね♡"
                         },
                         {
                             "code": 101,
@@ -4309,8 +4338,28 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "（…なぜか言えなかった…セラに会えたら、直接聞こう。）"
+                                "Thanks, El."
+                            ],
+                            "_original": "ありがとう、エル"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 1,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                ""
                             ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 1,
+                            "parameters": [
+                                "(...For some reason, I couldn't tell her... If I see Sera,\nI'll ask her directly.)"
+                            ],
+                            "_original": "（…なぜか言えなかった…セラに会えたら、直接聞こう。）"
                         },
                         {
                             "code": 235,
@@ -4353,22 +4402,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゼパエル"
-                            ]
+                                "Zepael"
+                            ],
+                            "_original": "ゼパエル"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "休んでいる間も、私が君を守るから。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "安心して、眠ってね。"
-                            ]
+                                "Even while you rest, I'll protect you. So sleep without\nworrying."
+                            ],
+                            "_original": "休んでいる間も、私が君を守るから。\n安心して、眠ってね。"
                         },
                         {
                             "code": 101,
@@ -4385,8 +4429,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "ありがとう、エル"
-                            ]
+                                "Thanks, El."
+                            ],
+                            "_original": "ありがとう、エル"
                         },
                         {
                             "code": 235,
@@ -4489,15 +4534,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゼパエル"
-                            ]
+                                "Zepael"
+                            ],
+                            "_original": "ゼパエル"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ゆっくり休めた？"
-                            ]
+                                "Did you get some good rest?"
+                            ],
+                            "_original": "ゆっくり休めた？"
                         },
                         {
                             "code": 101,
@@ -4514,8 +4561,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…うん…"
-                            ]
+                                "...Yeah..."
+                            ],
+                            "_original": "…うん…"
                         },
                         {
                             "code": 101,
@@ -4532,8 +4580,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "（本当は、あまり眠れなかった…）"
-                            ]
+                                "(Truthfully, I barely slept...)"
+                            ],
+                            "_original": "（本当は、あまり眠れなかった…）"
                         },
                         {
                             "code": 221,
@@ -4655,15 +4704,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゼパエル"
-                            ]
+                                "Zepael"
+                            ],
+                            "_original": "ゼパエル"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "何も心配いらないよ♡"
-                            ]
+                                "There's nothing to worry about♡"
+                            ],
+                            "_original": "何も心配いらないよ♡"
                         },
                         {
                             "code": 250,
@@ -4756,15 +4807,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゼパエル"
-                            ]
+                                "Zepael"
+                            ],
+                            "_original": "ゼパエル"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "君には私が付いてる♡"
-                            ]
+                                "You've got me by your side♡"
+                            ],
+                            "_original": "君には私が付いてる♡"
                         },
                         {
                             "code": 250,
@@ -4857,15 +4910,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゼパエル"
-                            ]
+                                "Zepael"
+                            ],
+                            "_original": "ゼパエル"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "だから、何も心配いらないよ♡"
-                            ]
+                                "So there's nothing to worry about♡"
+                            ],
+                            "_original": "だから、何も心配いらないよ♡"
                         },
                         {
                             "code": 250,
@@ -4958,15 +5013,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゼパエル"
-                            ]
+                                "Zepael"
+                            ],
+                            "_original": "ゼパエル"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ね？そうでしょう？♡"
-                            ]
+                                "Right? Isn't that so?♡"
+                            ],
+                            "_original": "ね？そうでしょう？♡"
                         },
                         {
                             "code": 101,
@@ -4983,8 +5040,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…うん…"
-                            ]
+                                "...Yeah..."
+                            ],
+                            "_original": "…うん…"
                         },
                         {
                             "code": 221,
@@ -5020,22 +5078,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゼパエル"
-                            ]
+                                "Zepael"
+                            ],
+                            "_original": "ゼパエル"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "あの淫魔は、精製場所にいることが分かったの♡"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "君の手で終わらせてね？♡"
-                            ]
+                                "We found out that succubus is in the refining area♡ You'll\nfinish her off with your own hands, won't you?♡"
+                            ],
+                            "_original": "あの淫魔は、精製場所にいることが分かったの♡\n君の手で終わらせてね？♡"
                         },
                         {
                             "code": 101,
@@ -5052,8 +5105,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…うん…"
-                            ]
+                                "...Yeah..."
+                            ],
+                            "_original": "…うん…"
                         },
                         {
                             "code": 235,

@@ -237,7 +237,7 @@
 
                 const label = count > 0
                     ? actor.name()
-                    : actor.name() + "　（回復対象なし）";
+                    : actor.name() + " (No curable states)";
 
                 this.addCommand(
                     label,
@@ -247,7 +247,7 @@
                 );
             }
 
-            this.addCommand("閉じる", "close");
+            this.addCommand("Close", "close");
         }
 
         itemHeight() {
@@ -281,7 +281,7 @@
                 );
             }
 
-            this.addCommand("一覧へ戻る", "back");
+            this.addCommand("Back to List", "back");
         }
 
         itemHeight() {
@@ -447,7 +447,7 @@
 
         remainingText() {
             if (this._recoveryLimit === 0) {
-                return "残り回復回数：無制限";
+                return "Recoveries Left: Unlimited";
             }
 
             const remaining = Math.max(
@@ -455,7 +455,7 @@
                 this._recoveryLimit - this._recoveryCount
             );
 
-            return "残り回復回数：" +
+            return "Recoveries Left: " +
                 remaining + " / " + this._recoveryLimit;
         }
 
@@ -480,8 +480,8 @@
             this._actorWindow.activate();
 
             const message = partyHasRecoverableStates()
-                ? "回復する従業員を選択してください。"
-                : "回復できるステートはありません。";
+                ? "Select a staff member to recover."
+                : "There are no curable states.";
 
             this._recoveryHelpWindow.setText(
                 message + "\n" + this.remainingText()
@@ -515,7 +515,7 @@
             const actor = this._stateWindow.actor();
 
             this._recoveryHelpWindow.setText(
-                actor.name() + " の状態異常\n" +
+                actor.name() + "'s Status Ailments\n" +
                 this.remainingText()
             );
         }
@@ -601,11 +601,11 @@
                 $gameMessage._partyRecoveryConsumeInput = true;
 
                 // 名前欄
-                $gameMessage.setSpeakerName("セラ");
+                $gameMessage.setSpeakerName("Sera");
 
                 // メッセージ本文
                 $gameMessage.add(
-                    "回復できる従業員はいません。"
+                    "There are no staff members to recover."
                 );
 
                 // メッセージ表示前の移動先を解除する。

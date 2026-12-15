@@ -1406,21 +1406,26 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "業務を開始しますか？"
-                            ]
+                                "Begin work?"
+                            ],
+                            "_original": "業務を開始しますか？"
                         },
                         {
                             "code": 102,
                             "indent": 0,
                             "parameters": [
                                 [
-                                    "はい",
-                                    "いいえ"
+                                    "Yes",
+                                    "No"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "はい",
+                                "いいえ"
                             ]
                         },
                         {
@@ -1781,15 +1786,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "お疲れ様です。"
-                            ]
+                                "Good work today."
+                            ],
+                            "_original": "お疲れ様です。"
                         },
                         {
                             "code": 111,
@@ -1850,15 +1857,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "ヒナさん、可愛い方で良かったですね♡"
-                            ]
+                                "Isn't it nice that Hina-san turned out to be so cute?♡"
+                            ],
+                            "_original": "ヒナさん、可愛い方で良かったですね♡"
                         },
                         {
                             "code": 101,
@@ -1875,8 +1884,9 @@
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "（謎の圧を感じる…）"
-                            ]
+                                "(I'm sensing some mysterious pressure...)"
+                            ],
+                            "_original": "（謎の圧を感じる…）"
                         },
                         {
                             "code": 108,
@@ -1995,15 +2005,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "お疲れ様です。"
-                            ]
+                                "Thank you for your hard work."
+                            ],
+                            "_original": "お疲れ様です。"
                         },
                         {
                             "code": 117,
@@ -2392,22 +2404,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "お疲れ様です。\\N[1]さん。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "すみません…侵入者に気がつかず…"
-                            ]
+                                "Good work, \\N[1]-san. I'm sorry... I didn't notice the\nintruder..."
+                            ],
+                            "_original": "お疲れ様です。\\N[1]さん。\nすみません…侵入者に気がつかず…"
                         },
                         {
                             "code": 101,
@@ -2417,108 +2424,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "どこから入って来たのかも分からなくて…"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                ""
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "セラのせいじゃないよ。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "それに、ちゃんと撃退できたから大丈夫。"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "セラ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "はい…ですが…"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "セラ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "非常に申し訳にくいのですが…"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "調査は進めていますが、まだ原因が分かっていません。"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "セラ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "なので、原因が分かるまで、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "また侵入されてしまうかもしれません…すみません…"
-                            ]
+                                "I can't even tell where they got in from..."
+                            ],
+                            "_original": "どこから入って来たのかも分からなくて…"
                         },
                         {
                             "code": 101,
@@ -2535,8 +2451,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…そっか。教会に報告は？"
-                            ]
+                                "It's not your fault, Sera. Besides, we drove them off just\nfine, so it's okay."
+                            ],
+                            "_original": "セラのせいじゃないよ。\nそれに、ちゃんと撃退できたから大丈夫。"
                         },
                         {
                             "code": 101,
@@ -2546,15 +2463,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "既に済ませてあります。教会でも調査すると。"
-                            ]
+                                "Yes... but..."
+                            ],
+                            "_original": "はい…ですが…"
                         },
                         {
                             "code": 101,
@@ -2564,15 +2483,17 @@
                                 0,
                                 0,
                                 2,
-                                ""
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "分かった。セラも気にしなくていいからね。"
-                            ]
+                                "This is very hard to say... We're investigating, but we\nstill haven't found the cause."
+                            ],
+                            "_original": "非常に申し訳にくいのですが…\n調査は進めていますが、まだ原因が分かっていません。"
                         },
                         {
                             "code": 101,
@@ -2582,33 +2503,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…はい…ありがとうございます…"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                ""
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "(来ないのが嬉しいけど、あの感じは、また来そうだな…  )"
-                            ]
+                                "So until we figure it out, there's a chance they could break\nin again... I'm sorry..."
+                            ],
+                            "_original": "なので、原因が分かるまで、\nまた侵入されてしまうかもしれません…すみません…"
                         },
                         {
                             "code": 101,
@@ -2625,15 +2530,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(魔力精製所のセキュリティは、相当厳重だと聞いていたけど…"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "まあ、ここはセラと教会に任せるか)"
-                            ]
+                                "...I see. Have you reported it to the Church?"
+                            ],
+                            "_original": "…そっか。教会に報告は？"
                         },
                         {
                             "code": 101,
@@ -2643,40 +2542,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "あと、従業員のみなさんが、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "侵入者による影響がないかチェックしました。"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "セラ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "魅了された方も含め、特別な異常はなかったです。"
-                            ]
+                                "I already have. They said the Church will investigate as\nwell."
+                            ],
+                            "_original": "既に済ませてあります。教会でも調査すると。"
                         },
                         {
                             "code": 101,
@@ -2693,8 +2569,126 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "それは良かった。"
+                                "Got it. Don't let it bother you either, Sera."
+                            ],
+                            "_original": "分かった。セラも気にしなくていいからね。"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Sera"
+                            ],
+                            "_original": "セラ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "...Okay... Thank you..."
+                            ],
+                            "_original": "…はい…ありがとうございます…"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                ""
                             ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "(I'd be glad if they didn't come back, but from the feel of\nit, they probably will... )"
+                            ],
+                            "_original": "(来ないのが嬉しいけど、あの感じは、また来そうだな…  )"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                ""
+                            ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "(I'd heard the Mana Refinery's security was pretty tight...\nWell, I'll leave this to Sera and the Church.)"
+                            ],
+                            "_original": "(魔力精製所のセキュリティは、相当厳重だと聞いていたけど…\nまあ、ここはセラと教会に任せるか)"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Sera"
+                            ],
+                            "_original": "セラ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "Also, I checked all the employees for any effects from the\nintruder."
+                            ],
+                            "_original": "あと、従業員のみなさんが、\n侵入者による影響がないかチェックしました。"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Sera"
+                            ],
+                            "_original": "セラ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "Including those who were charmed, there was nothing\nparticularly abnormal."
+                            ],
+                            "_original": "魅了された方も含め、特別な異常はなかったです。"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                ""
+                            ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "That's good to hear."
+                            ],
+                            "_original": "それは良かった。"
                         },
                         {
                             "code": 231,
@@ -2720,22 +2714,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "なので、あとは\\N[1]さんのチェックのみです。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "お忙しいと思うので、時間がある時に声かけてください。"
-                            ]
+                                "So all that's left is your checkup, \\N[1]-san. I know you're\nbusy, so let me know when you have time."
+                            ],
+                            "_original": "なので、あとは\\N[1]さんのチェックのみです。\nお忙しいと思うので、時間がある時に声かけてください。"
                         },
                         {
                             "code": 101,
@@ -2752,8 +2741,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "分かった。ありがとう。"
-                            ]
+                                "Got it. Thanks."
+                            ],
+                            "_original": "分かった。ありがとう。"
                         },
                         {
                             "code": 101,
@@ -2770,8 +2760,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "（時間があるときにセラに話しかけてみよう。）"
-                            ]
+                                "(I'll talk to Sera when I have some time.)"
+                            ],
+                            "_original": "（時間があるときにセラに話しかけてみよう。）"
                         },
                         {
                             "code": 221,

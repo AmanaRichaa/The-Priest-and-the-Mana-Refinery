@@ -1160,21 +1160,26 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "どこへ向かいますか？"
-                            ]
+                                "Where would you like to go?"
+                            ],
+                            "_original": "どこへ向かいますか？"
                         },
                         {
                             "code": 102,
                             "indent": 0,
                             "parameters": [
                                 [
-                                    "所長室",
-                                    "自室"
+                                    "Director's Office",
+                                    "My Room"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "所長室",
+                                "自室"
                             ]
                         },
                         {
@@ -1814,8 +1819,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "どこへ向かいますか？"
-                            ]
+                                "Where would you like to go?"
+                            ],
+                            "_original": "どこへ向かいますか？"
                         },
                         {
                             "code": 111,
@@ -1830,14 +1836,19 @@
                             "indent": 1,
                             "parameters": [
                                 [
-                                    "所長室",
-                                    "自室",
-                                    "セラの部屋"
+                                    "Director's Office",
+                                    "My Room",
+                                    "Sera's Room"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "所長室",
+                                "自室",
+                                "セラの部屋"
                             ]
                         },
                         {
@@ -2452,13 +2463,17 @@
                             "indent": 1,
                             "parameters": [
                                 [
-                                    "所長室",
-                                    "自室"
+                                    "Director's Office",
+                                    "My Room"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "所長室",
+                                "自室"
                             ]
                         },
                         {
@@ -3108,21 +3123,26 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "どこへ向かいますか？"
-                            ]
+                                "Where would you like to go?"
+                            ],
+                            "_original": "どこへ向かいますか？"
                         },
                         {
                             "code": 102,
                             "indent": 0,
                             "parameters": [
                                 [
-                                    "所長室",
-                                    "自室"
+                                    "Director's Office",
+                                    "My Room"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "所長室",
+                                "自室"
                             ]
                         },
                         {
@@ -3709,14 +3729,19 @@
                             "indent": 1,
                             "parameters": [
                                 [
-                                    "所長室",
-                                    "自室",
-                                    "セラの部屋"
+                                    "Director's Office",
+                                    "My Room",
+                                    "Sera's Room"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "所長室",
+                                "自室",
+                                "セラの部屋"
                             ]
                         },
                         {
@@ -4480,15 +4505,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\N[1]さん。お疲れ様です。"
-                            ]
+                                "\\N[1]-san. Thanks for all your hard work."
+                            ],
+                            "_original": "\\N[1]さん。お疲れ様です。"
                         },
                         {
                             "code": 235,
@@ -4648,15 +4675,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "お疲れ様です♡センパイ♡"
-                            ]
+                                "Good work today♡ Senpai♡"
+                            ],
+                            "_original": "お疲れ様です♡センパイ♡"
                         },
                         {
                             "code": 101,
@@ -4666,15 +4695,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "私に会いに来てくれたんですか？♡"
-                            ]
+                                "Did you come all this way to see me?♡"
+                            ],
+                            "_original": "私に会いに来てくれたんですか？♡"
                         },
                         {
                             "code": 101,
@@ -4691,8 +4722,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "い、いや…そういうわけじゃ…"
-                            ]
+                                "N-no... it's not like that..."
+                            ],
+                            "_original": "い、いや…そういうわけじゃ…"
                         },
                         {
                             "code": 231,
@@ -4718,15 +4750,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "残念です…♡"
-                            ]
+                                "That's too bad...♡"
+                            ],
+                            "_original": "残念です…♡"
                         },
                         {
                             "code": 221,
@@ -4769,15 +4803,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "（私、諦めてないですからね？♡）"
-                            ]
+                                "(I haven't given up, you know?♡)"
+                            ],
+                            "_original": "（私、諦めてないですからね？♡）"
                         },
                         {
                             "code": 101,
@@ -4794,8 +4830,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ひ、ヒナちゃん！？"
-                            ]
+                                "H-Hina-chan!?"
+                            ],
+                            "_original": "ひ、ヒナちゃん！？"
                         },
                         {
                             "code": 231,
@@ -4821,15 +4858,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "クスクス♡可愛いです、センパイ♡"
-                            ]
+                                "Hehe♡ You're so cute, Senpai♡"
+                            ],
+                            "_original": "クスクス♡可愛いです、センパイ♡"
                         },
                         {
                             "code": 101,
@@ -4846,8 +4885,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "（うぅ…遊ばれてる…）"
-                            ]
+                                "(Ugh... she's toying with me...)"
+                            ],
+                            "_original": "（うぅ…遊ばれてる…）"
                         },
                         {
                             "code": 235,
@@ -4931,15 +4971,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "お疲れ様です♡センパイ♡"
-                            ]
+                                "Good work today♡ Senpai♡"
+                            ],
+                            "_original": "お疲れ様です♡センパイ♡"
                         },
                         {
                             "code": 101,
@@ -4949,15 +4991,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "私に会いに来てくれたんですか？♡"
-                            ]
+                                "Did you come all this way to see me?♡"
+                            ],
+                            "_original": "私に会いに来てくれたんですか？♡"
                         },
                         {
                             "code": 101,
@@ -4974,8 +5018,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "い、いや…そういうわけじゃ…"
-                            ]
+                                "N-no... it's not like that..."
+                            ],
+                            "_original": "い、いや…そういうわけじゃ…"
                         },
                         {
                             "code": 231,
@@ -5001,15 +5046,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "残念です…♡"
-                            ]
+                                "That's too bad...♡"
+                            ],
+                            "_original": "残念です…♡"
                         },
                         {
                             "code": 221,
@@ -5052,15 +5099,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "（私、諦めてないですからね？♡）"
-                            ]
+                                "(I haven't given up, you know?♡)"
+                            ],
+                            "_original": "（私、諦めてないですからね？♡）"
                         },
                         {
                             "code": 101,
@@ -5077,8 +5126,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ひ、ヒナちゃん！？"
-                            ]
+                                "H-Hina-chan!?"
+                            ],
+                            "_original": "ひ、ヒナちゃん！？"
                         },
                         {
                             "code": 231,
@@ -5104,15 +5154,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "クスクス♡可愛いです、センパイ♡"
-                            ]
+                                "Hehe♡ You're so cute, Senpai♡"
+                            ],
+                            "_original": "クスクス♡可愛いです、センパイ♡"
                         },
                         {
                             "code": 101,
@@ -5129,8 +5181,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "（うぅ…遊ばれてる…）"
-                            ]
+                                "(Ugh... she's toying with me...)"
+                            ],
+                            "_original": "（うぅ…遊ばれてる…）"
                         },
                         {
                             "code": 235,
@@ -5376,15 +5429,17 @@
                                 0,
                                 0,
                                 2,
-                                "メアリ"
-                            ]
+                                "Mary"
+                            ],
+                            "_original": "メアリ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "こんにちは、ご主人様♡"
-                            ]
+                                "Good day, Master♡"
+                            ],
+                            "_original": "こんにちは、ご主人様♡"
                         },
                         {
                             "code": 101,
@@ -5401,8 +5456,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "こ、こんにちは…"
-                            ]
+                                "G-Good day..."
+                            ],
+                            "_original": "こ、こんにちは…"
                         },
                         {
                             "code": 101,
@@ -5412,22 +5468,17 @@
                                 0,
                                 0,
                                 2,
-                                "メアリ"
-                            ]
+                                "Mary"
+                            ],
+                            "_original": "メアリ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ご安心ください。今はただのメイドのメアリですから、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "ここで襲ったりはしませんよ♡"
-                            ]
+                                "Please rest assured. Right now I'm simply Mary the maid, so\nI won't attack you here♡"
+                            ],
+                            "_original": "ご安心ください。今はただのメイドのメアリですから、\nここで襲ったりはしませんよ♡"
                         },
                         {
                             "code": 231,
@@ -5453,22 +5504,17 @@
                                 0,
                                 0,
                                 2,
-                                "メアリ"
-                            ]
+                                "Mary"
+                            ],
+                            "_original": "メアリ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "もちろん、ご主人様がご所望でしたら、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "いつでもお相手しますが♡"
-                            ]
+                                "Of course, should you desire it, Master, I'd be happy to\nkeep you company anytime♡"
+                            ],
+                            "_original": "もちろん、ご主人様がご所望でしたら、\nいつでもお相手しますが♡"
                         },
                         {
                             "code": 101,
@@ -5485,8 +5531,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "だ、丈夫です…！"
-                            ]
+                                "I-I'm fine...!"
+                            ],
+                            "_original": "だ、丈夫です…！"
                         },
                         {
                             "code": 101,
@@ -5496,15 +5543,17 @@
                                 0,
                                 0,
                                 2,
-                                "メアリ"
-                            ]
+                                "Mary"
+                            ],
+                            "_original": "メアリ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "あらあら♡"
-                            ]
+                                "My, my♡"
+                            ],
+                            "_original": "あらあら♡"
                         },
                         {
                             "code": 231,
@@ -5530,15 +5579,17 @@
                                 0,
                                 0,
                                 2,
-                                "メアリ"
-                            ]
+                                "Mary"
+                            ],
+                            "_original": "メアリ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "そういえば、セラから頼まれていたものをお持ちしました。"
-                            ]
+                                "Oh, that reminds me. I've brought what Sera asked me to\nprepare."
+                            ],
+                            "_original": "そういえば、セラから頼まれていたものをお持ちしました。"
                         },
                         {
                             "code": 101,
@@ -5555,8 +5606,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "セラから？"
-                            ]
+                                "From Sera?"
+                            ],
+                            "_original": "セラから？"
                         },
                         {
                             "code": 101,
@@ -5566,22 +5618,17 @@
                                 0,
                                 0,
                                 2,
-                                "メアリ"
-                            ]
+                                "Mary"
+                            ],
+                            "_original": "メアリ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "はい。今後は、扱っていただく淫魔も強力になっていきますので、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "それなりの装備も必要になってきます。"
-                            ]
+                                "Yes. From here on, the succubi you'll be handling will grow\nmore powerful, so you'll need proper equipment to match."
+                            ],
+                            "_original": "はい。今後は、扱っていただく淫魔も強力になっていきますので、\nそれなりの装備も必要になってきます。"
                         },
                         {
                             "code": 101,
@@ -5591,22 +5638,17 @@
                                 0,
                                 0,
                                 2,
-                                "メアリ"
-                            ]
+                                "Mary"
+                            ],
+                            "_original": "メアリ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "私がご用意できるのは、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "移動式隔壁という状態異常を完全に防ぐ装備です。"
-                            ]
+                                "What I can provide is equipment called the Mobile Barrier,\nwhich completely prevents status ailments."
+                            ],
+                            "_original": "私がご用意できるのは、\n移動式隔壁という状態異常を完全に防ぐ装備です。"
                         },
                         {
                             "code": 101,
@@ -5616,15 +5658,17 @@
                                 0,
                                 0,
                                 2,
-                                "メアリ"
-                            ]
+                                "Mary"
+                            ],
+                            "_original": "メアリ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "とはいっても、いくつか制限があります。"
-                            ]
+                                "That said, there are a few restrictions."
+                            ],
+                            "_original": "とはいっても、いくつか制限があります。"
                         },
                         {
                             "code": 101,
@@ -5634,22 +5678,17 @@
                                 0,
                                 0,
                                 2,
-                                "メアリ"
-                            ]
+                                "Mary"
+                            ],
+                            "_original": "メアリ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "1、状態異常を完全に防ぐ事ができるのは"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "基本の状態異常から1装備に付きのみ１属性のみ。"
-                            ]
+                                "One: each piece of equipment can completely block only one\ntype of the basic status ailments."
+                            ],
+                            "_original": "1、状態異常を完全に防ぐ事ができるのは\n基本の状態異常から1装備に付きのみ１属性のみ。"
                         },
                         {
                             "code": 101,
@@ -5659,29 +5698,17 @@
                                 0,
                                 0,
                                 2,
-                                "メアリ"
-                            ]
+                                "Mary"
+                            ],
+                            "_original": "メアリ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "例えば、「移動式隔壁-キス-」は"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "キスの状態異常にはなりませんが、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "その他の状態異常は防ぐことができません。"
-                            ]
+                                "For example, \"Mobile Barrier -Kiss-\" will keep you from\nbeing affected by kiss-based status ailments, but it cannot\nprevent any others."
+                            ],
+                            "_original": "例えば、「移動式隔壁-キス-」は\nキスの状態異常にはなりませんが、\nその他の状態異常は防ぐことができません。"
                         },
                         {
                             "code": 101,
@@ -5691,15 +5718,17 @@
                                 0,
                                 0,
                                 2,
-                                "メアリ"
-                            ]
+                                "Mary"
+                            ],
+                            "_original": "メアリ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "2、所持できる総数は、現在雇っている従業員の数まで。"
-                            ]
+                                "Two: the total number you can hold is limited to the number\nof employees you currently have hired."
+                            ],
+                            "_original": "2、所持できる総数は、現在雇っている従業員の数まで。"
                         },
                         {
                             "code": 101,
@@ -5709,22 +5738,17 @@
                                 0,
                                 0,
                                 2,
-                                "メアリ"
-                            ]
+                                "Mary"
+                            ],
+                            "_original": "メアリ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "例えば、ご主人様を含めて、6人の従業員の場合、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "所持できる「移動式隔壁」は6個までになります。"
-                            ]
+                                "For example, with six employees including yourself, Master,\nyou can hold up to six \"Mobile Barriers.\""
+                            ],
+                            "_original": "例えば、ご主人様を含めて、6人の従業員の場合、\n所持できる「移動式隔壁」は6個までになります。"
                         },
                         {
                             "code": 101,
@@ -5734,22 +5758,17 @@
                                 0,
                                 0,
                                 2,
-                                "メアリ"
-                            ]
+                                "Mary"
+                            ],
+                            "_original": "メアリ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "また、「移動式隔壁」は全部で5種類ですが、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "所持できる個数は種類を問いません。"
-                            ]
+                                "Also, there are five types of \"Mobile Barrier\" in total, but\nthe number you can hold applies regardless of type."
+                            ],
+                            "_original": "また、「移動式隔壁」は全部で5種類ですが、\n所持できる個数は種類を問いません。"
                         },
                         {
                             "code": 101,
@@ -5759,22 +5778,17 @@
                                 0,
                                 0,
                                 2,
-                                "メアリ"
-                            ]
+                                "Mary"
+                            ],
+                            "_original": "メアリ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "もし、別の種類にされたい場合は、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "今お持ちのものと交換になります。"
-                            ]
+                                "If you'd like a different type, it will be exchanged for one\nyou currently own."
+                            ],
+                            "_original": "もし、別の種類にされたい場合は、\n今お持ちのものと交換になります。"
                         },
                         {
                             "code": 101,
@@ -5784,15 +5798,17 @@
                                 0,
                                 0,
                                 2,
-                                "メアリ"
-                            ]
+                                "Mary"
+                            ],
+                            "_original": "メアリ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "3、「移動式隔壁」は現在お持ちのMEと交換になります。"
-                            ]
+                                "Three: \"Mobile Barriers\" are obtained in exchange for the ME\nyou currently possess."
+                            ],
+                            "_original": "3、「移動式隔壁」は現在お持ちのMEと交換になります。"
                         },
                         {
                             "code": 101,
@@ -5802,22 +5818,17 @@
                                 0,
                                 0,
                                 2,
-                                "メアリ"
-                            ]
+                                "Mary"
+                            ],
+                            "_original": "メアリ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "だたし、追加するときはMEが必要ですが、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "交換の際はMEは不要ですので、ご安心ください。"
-                            ]
+                                "However, while adding a new one requires ME, exchanging one\ndoes not, so please rest assured."
+                            ],
+                            "_original": "だたし、追加するときはMEが必要ですが、\n交換の際はMEは不要ですので、ご安心ください。"
                         },
                         {
                             "code": 101,
@@ -5834,8 +5845,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "な、なるほど…？"
-                            ]
+                                "I-I see...?"
+                            ],
+                            "_original": "な、なるほど…？"
                         },
                         {
                             "code": 101,
@@ -5845,15 +5857,17 @@
                                 0,
                                 0,
                                 2,
-                                "メアリ"
-                            ]
+                                "Mary"
+                            ],
+                            "_original": "メアリ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "まあ、実際にやってみていただくのがよろしいかと思います。"
-                            ]
+                                "Well, I think it would be best for you to simply try it out\nyourself."
+                            ],
+                            "_original": "まあ、実際にやってみていただくのがよろしいかと思います。"
                         },
                         {
                             "code": 117,
@@ -6003,15 +6017,17 @@
                                 0,
                                 0,
                                 2,
-                                "メアリ"
-                            ]
+                                "Mary"
+                            ],
+                            "_original": "メアリ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "こんにちは、ご主人様♡"
-                            ]
+                                "Good afternoon, Master♡"
+                            ],
+                            "_original": "こんにちは、ご主人様♡"
                         },
                         {
                             "code": 101,
@@ -6028,8 +6044,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…こんにちは…"
-                            ]
+                                "...Good afternoon..."
+                            ],
+                            "_original": "…こんにちは…"
                         },
                         {
                             "code": 101,
@@ -6039,15 +6056,17 @@
                                 0,
                                 0,
                                 2,
-                                "メアリ"
-                            ]
+                                "Mary"
+                            ],
+                            "_original": "メアリ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "お辛いでしょうが、私が言えることは何もありません。"
-                            ]
+                                "I know this must be painful for you, but there is nothing I\ncan say."
+                            ],
+                            "_original": "お辛いでしょうが、私が言えることは何もありません。"
                         },
                         {
                             "code": 231,
@@ -6073,15 +6092,17 @@
                                 0,
                                 0,
                                 2,
-                                "メアリ"
-                            ]
+                                "Mary"
+                            ],
+                            "_original": "メアリ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "どうか、後悔のない選択をしてください。"
-                            ]
+                                "Please, make a choice you won't regret."
+                            ],
+                            "_original": "どうか、後悔のない選択をしてください。"
                         },
                         {
                             "code": 101,
@@ -6098,8 +6119,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…そうだね…"
-                            ]
+                                "...Yeah..."
+                            ],
+                            "_original": "…そうだね…"
                         },
                         {
                             "code": 117,

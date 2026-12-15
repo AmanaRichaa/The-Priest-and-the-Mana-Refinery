@@ -3,7 +3,7 @@
     {
         "id": 1,
         "animationId": 0,
-        "description": "脱走した淫魔を制圧するための試作型。\n",
+        "description": "A prototype model for subduing escaped succubi.",
         "etypeId": 1,
         "traits": [
             {
@@ -13,7 +13,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "試作型グローブ",
+        "name": "Prototype Gloves",
         "note": "",
         "params": [
             0,
@@ -26,12 +26,16 @@
             0
         ],
         "price": 10,
-        "wtypeId": 1
+        "wtypeId": 1,
+        "_original": {
+            "name": "試作型グローブ",
+            "description": "脱走した淫魔を制圧するための試作型。\n"
+        }
     },
     {
         "id": 2,
         "animationId": 0,
-        "description": "魔法攻撃を可能とする装置",
+        "description": "A device that enables magic attacks.",
         "etypeId": 1,
         "traits": [
             {
@@ -46,7 +50,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "魔力コアⅠ",
+        "name": "Mana Core I",
         "note": "",
         "params": [
             0,
@@ -59,12 +63,16 @@
             0
         ],
         "price": 10,
-        "wtypeId": 1
+        "wtypeId": 1,
+        "_original": {
+            "name": "魔力コアⅠ",
+            "description": "魔法攻撃を可能とする装置"
+        }
     },
     {
         "id": 3,
         "animationId": 0,
-        "description": "脱走した淫魔を制圧するための初期型。",
+        "description": "An early model for subduing escaped succubi.",
         "etypeId": 1,
         "traits": [
             {
@@ -79,7 +87,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "初期型グローブ",
+        "name": "Early-Model Gloves",
         "note": "",
         "params": [
             0,
@@ -92,12 +100,16 @@
             0
         ],
         "price": 25,
-        "wtypeId": 1
+        "wtypeId": 1,
+        "_original": {
+            "name": "初期型グローブ",
+            "description": "脱走した淫魔を制圧するための初期型。"
+        }
     },
     {
         "id": 4,
         "animationId": 0,
-        "description": "魔法攻撃を可能とする装置",
+        "description": "A device that enables magic attacks.",
         "etypeId": 1,
         "traits": [
             {
@@ -112,7 +124,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "魔力コアⅡ",
+        "name": "Mana Core II",
         "note": "",
         "params": [
             0,
@@ -125,12 +137,16 @@
             0
         ],
         "price": 25,
-        "wtypeId": 1
+        "wtypeId": 1,
+        "_original": {
+            "name": "魔力コアⅡ",
+            "description": "魔法攻撃を可能とする装置"
+        }
     },
     {
         "id": 5,
         "animationId": 0,
-        "description": "脱走した淫魔を制圧するための改良型",
+        "description": "An improved model for subduing escaped succubi.",
         "etypeId": 1,
         "traits": [
             {
@@ -145,7 +161,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "改良型グローブ",
+        "name": "Improved Gloves",
         "note": "",
         "params": [
             0,
@@ -158,12 +174,16 @@
             0
         ],
         "price": 50,
-        "wtypeId": 1
+        "wtypeId": 1,
+        "_original": {
+            "name": "改良型グローブ",
+            "description": "脱走した淫魔を制圧するための改良型"
+        }
     },
     {
         "id": 6,
         "animationId": 0,
-        "description": "魔法攻撃を可能とする装置",
+        "description": "A device that enables magic attacks.",
         "etypeId": 1,
         "traits": [
             {
@@ -178,7 +198,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "魔力コアⅢ",
+        "name": "Mana Core III",
         "note": "",
         "params": [
             0,
@@ -191,12 +211,16 @@
             0
         ],
         "price": 50,
-        "wtypeId": 1
+        "wtypeId": 1,
+        "_original": {
+            "name": "魔力コアⅢ",
+            "description": "魔法攻撃を可能とする装置"
+        }
     },
     {
         "id": 7,
         "animationId": 0,
-        "description": "脱走した淫魔を制圧するための強化型",
+        "description": "An enhanced model for subduing escaped succubi.",
         "etypeId": 1,
         "traits": [
             {
@@ -211,7 +235,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "強化型グローブ",
+        "name": "Reinforced Gloves",
         "note": "",
         "params": [
             0,
@@ -224,12 +248,16 @@
             0
         ],
         "price": 100,
-        "wtypeId": 1
+        "wtypeId": 1,
+        "_original": {
+            "name": "強化型グローブ",
+            "description": "脱走した淫魔を制圧するための強化型"
+        }
     },
     {
         "id": 8,
         "animationId": 0,
-        "description": "魔法攻撃を可能とする装置",
+        "description": "A device that enables magic attacks.",
         "etypeId": 1,
         "traits": [
             {
@@ -244,7 +272,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "魔力コアⅣ",
+        "name": "Mana Core IV",
         "note": "",
         "params": [
             0,
@@ -257,12 +285,16 @@
             0
         ],
         "price": 100,
-        "wtypeId": 1
+        "wtypeId": 1,
+        "_original": {
+            "name": "魔力コアⅣ",
+            "description": "魔法攻撃を可能とする装置"
+        }
     },
     {
         "id": 9,
         "animationId": 0,
-        "description": "脱走した淫魔を制圧するための最新型",
+        "description": "The latest model for subduing escaped succubi.",
         "etypeId": 1,
         "traits": [
             {
@@ -277,7 +309,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "最新型グローブ",
+        "name": "Latest-Model Gloves",
         "note": "",
         "params": [
             0,
@@ -290,12 +322,16 @@
             0
         ],
         "price": 180,
-        "wtypeId": 1
+        "wtypeId": 1,
+        "_original": {
+            "name": "最新型グローブ",
+            "description": "脱走した淫魔を制圧するための最新型"
+        }
     },
     {
         "id": 10,
         "animationId": 0,
-        "description": "魔法攻撃を可能とする装置",
+        "description": "A device that enables magic attacks.",
         "etypeId": 1,
         "traits": [
             {
@@ -310,7 +346,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "魔力コアⅤ",
+        "name": "Mana Core V",
         "note": "",
         "params": [
             0,
@@ -323,7 +359,11 @@
             0
         ],
         "price": 180,
-        "wtypeId": 1
+        "wtypeId": 1,
+        "_original": {
+            "name": "魔力コアⅤ",
+            "description": "魔法攻撃を可能とする装置"
+        }
     },
     {
         "id": 11,
@@ -668,7 +708,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "最強武器",
+        "name": "Ultimate Weapon",
         "note": "",
         "params": [
             9999,
@@ -681,7 +721,10 @@
             0
         ],
         "price": 0,
-        "wtypeId": 1
+        "wtypeId": 1,
+        "_original": {
+            "name": "最強武器"
+        }
     },
     {
         "id": 22,
@@ -983,7 +1026,7 @@
     {
         "id": 31,
         "animationId": 0,
-        "description": "ウィチアンの精製残滓\n今日から猫パンチ！",
+        "description": "Wichian's Refining Residue. Cat punches, starting today!",
         "etypeId": 1,
         "traits": [
             {
@@ -998,7 +1041,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "猫パンチ",
+        "name": "Cat Punch",
         "note": "",
         "params": [
             15,
@@ -1011,12 +1054,16 @@
             0
         ],
         "price": 0,
-        "wtypeId": 1
+        "wtypeId": 1,
+        "_original": {
+            "name": "猫パンチ",
+            "description": "ウィチアンの精製残滓\n今日から猫パンチ！"
+        }
     },
     {
         "id": 32,
         "animationId": 0,
-        "description": "イマリの精製残滓\nハートを打ち出す（でるだけ）",
+        "description": "Imari's Refining Residue. Shoots out hearts. (They just come out.)",
         "etypeId": 1,
         "traits": [
             {
@@ -1026,7 +1073,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "ハートが出る銃",
+        "name": "Heart-Shooting Gun",
         "note": "<srpgWeaponSkill:7>",
         "params": [
             0,
@@ -1039,12 +1086,16 @@
             0
         ],
         "price": 0,
-        "wtypeId": 1
+        "wtypeId": 1,
+        "_original": {
+            "name": "ハートが出る銃",
+            "description": "イマリの精製残滓\nハートを打ち出す（でるだけ）"
+        }
     },
     {
         "id": 33,
         "animationId": 0,
-        "description": "フラウの精製残滓\n蔦により遠距離にも攻撃を行える",
+        "description": "Frau's Refining Residue. Its vines can attack even at long range.",
         "etypeId": 1,
         "traits": [
             {
@@ -1059,7 +1110,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "うごめく蔦",
+        "name": "Writhing Vines",
         "note": "<srpgWeaponSkill:15>",
         "params": [
             25,
@@ -1072,12 +1123,16 @@
             0
         ],
         "price": 0,
-        "wtypeId": 1
+        "wtypeId": 1,
+        "_original": {
+            "name": "うごめく蔦",
+            "description": "フラウの精製残滓\n蔦により遠距離にも攻撃を行える"
+        }
     },
     {
         "id": 34,
         "animationId": 0,
-        "description": "ローズの精製残滓\nガッツは下がらないが、ダメージは入る。",
+        "description": "Rose's Refining Residue. It won't lower Guts, but it still deals damage.",
         "etypeId": 1,
         "traits": [
             {
@@ -1087,7 +1142,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "花粉砲",
+        "name": "Pollen Cannon",
         "note": "<srpgWeaponSkill:15>",
         "params": [
             45,
@@ -1100,12 +1155,16 @@
             0
         ],
         "price": 0,
-        "wtypeId": 1
+        "wtypeId": 1,
+        "_original": {
+            "name": "花粉砲",
+            "description": "ローズの精製残滓\nガッツは下がらないが、ダメージは入る。"
+        }
     },
     {
         "id": 35,
         "animationId": 0,
-        "description": "ルナの精製残滓\nその鎌は相手の心をも抉る",
+        "description": "Luna's Refining Residue. Its scythe gouges even the target's heart.",
         "etypeId": 1,
         "traits": [
             {
@@ -1120,7 +1179,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "月光の鎌",
+        "name": "Moonlight Scythe",
         "note": "<srpgWeaponSkill:10>",
         "params": [
             0,
@@ -1133,12 +1192,16 @@
             0
         ],
         "price": 0,
-        "wtypeId": 1
+        "wtypeId": 1,
+        "_original": {
+            "name": "月光の鎌",
+            "description": "ルナの精製残滓\nその鎌は相手の心をも抉る"
+        }
     },
     {
         "id": 36,
         "animationId": 0,
-        "description": "クーラの精製残滓\n海が跪く槍。",
+        "description": "Kula's Refining Residue. A spear before which the sea kneels.",
         "etypeId": 1,
         "traits": [
             {
@@ -1148,7 +1211,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "海姫の槍",
+        "name": "Sea Princess's Spear",
         "note": "<srpgWeaponSkill:14>\n",
         "params": [
             100,
@@ -1161,7 +1224,11 @@
             0
         ],
         "price": 0,
-        "wtypeId": 1
+        "wtypeId": 1,
+        "_original": {
+            "name": "海姫の槍",
+            "description": "クーラの精製残滓\n海が跪く槍。"
+        }
     },
     {
         "id": 37,
@@ -8228,7 +8295,7 @@
     {
         "id": 251,
         "animationId": 6,
-        "description": "【剣】軽くて扱いやすい刀身の短い剣。",
+        "description": "[Sword] A short-bladed sword that is light and easy to handle.",
         "etypeId": 1,
         "traits": [
             {
@@ -8243,7 +8310,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "ショートソード",
+        "name": "Short Sword",
         "note": "<srpgRange:1>",
         "params": [
             0,
@@ -8256,12 +8323,16 @@
             0
         ],
         "price": 300,
-        "wtypeId": 2
+        "wtypeId": 2,
+        "_original": {
+            "name": "ショートソード",
+            "description": "【剣】軽くて扱いやすい刀身の短い剣。"
+        }
     },
     {
         "id": 252,
         "animationId": 6,
-        "description": "【剣】鋭い切れ味を誇る戦闘用の長剣。",
+        "description": "[Sword] A combat longsword boasting a keen edge.",
         "etypeId": 1,
         "traits": [
             {
@@ -8276,7 +8347,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "ロングソード",
+        "name": "Long Sword",
         "note": "",
         "params": [
             0,
@@ -8289,12 +8360,16 @@
             0
         ],
         "price": 670,
-        "wtypeId": 2
+        "wtypeId": 2,
+        "_original": {
+            "name": "ロングソード",
+            "description": "【剣】鋭い切れ味を誇る戦闘用の長剣。"
+        }
     },
     {
         "id": 253,
         "animationId": 6,
-        "description": "【剣】反りのある刀身をもつ幅広の剣。",
+        "description": "[Sword] A broad sword with a curved blade.",
         "etypeId": 1,
         "traits": [
             {
@@ -8309,7 +8384,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "ファルシオン",
+        "name": "Falchion",
         "note": "",
         "params": [
             0,
@@ -8322,12 +8397,16 @@
             0
         ],
         "price": 1480,
-        "wtypeId": 2
+        "wtypeId": 2,
+        "_original": {
+            "name": "ファルシオン",
+            "description": "【剣】反りのある刀身をもつ幅広の剣。"
+        }
     },
     {
         "id": 254,
         "animationId": 6,
-        "description": "【剣】ミスリルで作られた長剣。",
+        "description": "[Sword] A longsword made of mithril.",
         "etypeId": 1,
         "traits": [
             {
@@ -8342,7 +8421,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "ミスリルソード",
+        "name": "Mithril Sword",
         "note": "",
         "params": [
             0,
@@ -8355,12 +8434,16 @@
             0
         ],
         "price": 3890,
-        "wtypeId": 2
+        "wtypeId": 2,
+        "_original": {
+            "name": "ミスリルソード",
+            "description": "【剣】ミスリルで作られた長剣。"
+        }
     },
     {
         "id": 255,
         "animationId": 6,
-        "description": "【剣】ドラゴンのキバで作られた剣。",
+        "description": "[Sword] A sword made from a dragon's fang.",
         "etypeId": 1,
         "traits": [
             {
@@ -8375,7 +8458,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "ドラゴンブレード",
+        "name": "Dragon Blade",
         "note": "",
         "params": [
             0,
@@ -8388,7 +8471,11 @@
             0
         ],
         "price": 6970,
-        "wtypeId": 2
+        "wtypeId": 2,
+        "_original": {
+            "name": "ドラゴンブレード",
+            "description": "【剣】ドラゴンのキバで作られた剣。"
+        }
     },
     {
         "id": 256,
@@ -8426,7 +8513,7 @@
     {
         "id": 257,
         "animationId": 1,
-        "description": "【杖】安価で一般に普及している杖。",
+        "description": "[Staff] A cheap, commonly available staff.",
         "etypeId": 1,
         "traits": [
             {
@@ -8441,7 +8528,7 @@
             }
         ],
         "iconIndex": 101,
-        "name": "ウッドスタッフ",
+        "name": "Wood Staff",
         "note": "",
         "params": [
             0,
@@ -8454,12 +8541,16 @@
             0
         ],
         "price": 280,
-        "wtypeId": 6
+        "wtypeId": 6,
+        "_original": {
+            "name": "ウッドスタッフ",
+            "description": "【杖】安価で一般に普及している杖。"
+        }
     },
     {
         "id": 258,
         "animationId": 1,
-        "description": "【杖】術者の魔力をやや増幅させる杖。",
+        "description": "[Staff] A staff that slightly amplifies the caster's magic.",
         "etypeId": 1,
         "traits": [
             {
@@ -8474,7 +8565,7 @@
             }
         ],
         "iconIndex": 101,
-        "name": "マジックワンド",
+        "name": "Magic Wand",
         "note": "",
         "params": [
             0,
@@ -8487,12 +8578,16 @@
             0
         ],
         "price": 780,
-        "wtypeId": 6
+        "wtypeId": 6,
+        "_original": {
+            "name": "マジックワンド",
+            "description": "【杖】術者の魔力をやや増幅させる杖。"
+        }
     },
     {
         "id": 259,
         "animationId": 1,
-        "description": "【杖】術者の魔力を増幅させる銀製の杖。",
+        "description": "[Staff] A silver staff that amplifies the caster's magic.",
         "etypeId": 1,
         "traits": [
             {
@@ -8507,7 +8602,7 @@
             }
         ],
         "iconIndex": 101,
-        "name": "フォースワンド",
+        "name": "Force Wand",
         "note": "",
         "params": [
             0,
@@ -8520,12 +8615,16 @@
             0
         ],
         "price": 1680,
-        "wtypeId": 6
+        "wtypeId": 6,
+        "_original": {
+            "name": "フォースワンド",
+            "description": "【杖】術者の魔力を増幅させる銀製の杖。"
+        }
     },
     {
         "id": 260,
         "animationId": 1,
-        "description": "【杖】術者の魔力を増幅させるミスリルの杖。",
+        "description": "[Staff] A mithril staff that amplifies the caster's magic.",
         "etypeId": 1,
         "traits": [
             {
@@ -8540,7 +8639,7 @@
             }
         ],
         "iconIndex": 101,
-        "name": "ミスリルロッド",
+        "name": "Mithril Rod",
         "note": "",
         "params": [
             0,
@@ -8553,12 +8652,16 @@
             0
         ],
         "price": 4120,
-        "wtypeId": 6
+        "wtypeId": 6,
+        "_original": {
+            "name": "ミスリルロッド",
+            "description": "【杖】術者の魔力を増幅させるミスリルの杖。"
+        }
     },
     {
         "id": 261,
         "animationId": 1,
-        "description": "【杖】術者の魔力を増幅させるドラゴンの杖。",
+        "description": "[Staff] A dragon staff that amplifies the caster's magic.",
         "etypeId": 1,
         "traits": [
             {
@@ -8573,7 +8676,7 @@
             }
         ],
         "iconIndex": 101,
-        "name": "ドラゴンスタッフ",
+        "name": "Dragon Staff",
         "note": "",
         "params": [
             0,
@@ -8586,7 +8689,11 @@
             0
         ],
         "price": 7680,
-        "wtypeId": 6
+        "wtypeId": 6,
+        "_original": {
+            "name": "ドラゴンスタッフ",
+            "description": "【杖】術者の魔力を増幅させるドラゴンの杖。"
+        }
     },
     {
         "id": 262,
@@ -8624,7 +8731,7 @@
     {
         "id": 263,
         "animationId": 1,
-        "description": "【フレイル】柄の先に鎖で石球をつないだ連接棍棒。",
+        "description": "[Flail] A jointed club with a stone ball chained to the end of the handle.",
         "etypeId": 1,
         "traits": [
             {
@@ -8639,7 +8746,7 @@
             }
         ],
         "iconIndex": 98,
-        "name": "ストーンフレイル",
+        "name": "Stone Flail",
         "note": "",
         "params": [
             0,
@@ -8652,12 +8759,16 @@
             0
         ],
         "price": 360,
-        "wtypeId": 3
+        "wtypeId": 3,
+        "_original": {
+            "name": "ストーンフレイル",
+            "description": "【フレイル】柄の先に鎖で石球をつないだ連接棍棒。"
+        }
     },
     {
         "id": 264,
         "animationId": 1,
-        "description": "【フレイル】柄の先に鎖で銅球をつないだ連接棍棒。",
+        "description": "[Flail] A jointed club with a copper ball chained to the end of the handle.",
         "etypeId": 1,
         "traits": [
             {
@@ -8672,7 +8783,7 @@
             }
         ],
         "iconIndex": 98,
-        "name": "ブロンズフレイル",
+        "name": "Bronze Flail",
         "note": "",
         "params": [
             0,
@@ -8685,12 +8796,16 @@
             0
         ],
         "price": 680,
-        "wtypeId": 3
+        "wtypeId": 3,
+        "_original": {
+            "name": "ブロンズフレイル",
+            "description": "【フレイル】柄の先に鎖で銅球をつないだ連接棍棒。"
+        }
     },
     {
         "id": 265,
         "animationId": 1,
-        "description": "【フレイル】鋼鉄で強化した連接棍棒。",
+        "description": "[Flail] A jointed club reinforced with steel.",
         "etypeId": 1,
         "traits": [
             {
@@ -8705,7 +8820,7 @@
             }
         ],
         "iconIndex": 98,
-        "name": "モーニングスター",
+        "name": "Morning Star",
         "note": "",
         "params": [
             0,
@@ -8718,12 +8833,16 @@
             0
         ],
         "price": 1460,
-        "wtypeId": 3
+        "wtypeId": 3,
+        "_original": {
+            "name": "モーニングスター",
+            "description": "【フレイル】鋼鉄で強化した連接棍棒。"
+        }
     },
     {
         "id": 266,
         "animationId": 1,
-        "description": "【フレイル】ミスリルで強化した連接棍棒。",
+        "description": "[Flail] A jointed club reinforced with mithril.",
         "etypeId": 1,
         "traits": [
             {
@@ -8738,7 +8857,7 @@
             }
         ],
         "iconIndex": 98,
-        "name": "ミスリルフレイル",
+        "name": "Mithril Flail",
         "note": "",
         "params": [
             0,
@@ -8751,12 +8870,16 @@
             0
         ],
         "price": 2980,
-        "wtypeId": 3
+        "wtypeId": 3,
+        "_original": {
+            "name": "ミスリルフレイル",
+            "description": "【フレイル】ミスリルで強化した連接棍棒。"
+        }
     },
     {
         "id": 267,
         "animationId": 1,
-        "description": "【フレイル】ドラゴンのキバで強化した連接棍棒。",
+        "description": "[Flail] A jointed club reinforced with a dragon's fang.",
         "etypeId": 1,
         "traits": [
             {
@@ -8771,7 +8894,7 @@
             }
         ],
         "iconIndex": 98,
-        "name": "ドラゴンフレイル",
+        "name": "Dragon Flail",
         "note": "",
         "params": [
             0,
@@ -8784,7 +8907,11 @@
             0
         ],
         "price": 6180,
-        "wtypeId": 3
+        "wtypeId": 3,
+        "_original": {
+            "name": "ドラゴンフレイル",
+            "description": "【フレイル】ドラゴンのキバで強化した連接棍棒。"
+        }
     },
     {
         "id": 268,
@@ -8822,7 +8949,7 @@
     {
         "id": 269,
         "animationId": 6,
-        "description": "【斧】伐採に使う小型の斧。",
+        "description": "[Axe] A small axe used for chopping wood.",
         "etypeId": 1,
         "traits": [
             {
@@ -8837,7 +8964,7 @@
             }
         ],
         "iconIndex": 99,
-        "name": "ハンドアクス",
+        "name": "Hand Axe",
         "note": "",
         "params": [
             0,
@@ -8850,12 +8977,16 @@
             0
         ],
         "price": 480,
-        "wtypeId": 4
+        "wtypeId": 4,
+        "_original": {
+            "name": "ハンドアクス",
+            "description": "【斧】伐採に使う小型の斧。"
+        }
     },
     {
         "id": 270,
         "animationId": 6,
-        "description": "【斧】戦闘用に作られた両刃の斧。",
+        "description": "[Axe] A double-bladed axe made for combat.",
         "etypeId": 1,
         "traits": [
             {
@@ -8870,7 +9001,7 @@
             }
         ],
         "iconIndex": 99,
-        "name": "バトルアクス",
+        "name": "Battle Axe",
         "note": "",
         "params": [
             0,
@@ -8883,12 +9014,16 @@
             0
         ],
         "price": 980,
-        "wtypeId": 4
+        "wtypeId": 4,
+        "_original": {
+            "name": "バトルアクス",
+            "description": "【斧】戦闘用に作られた両刃の斧。"
+        }
     },
     {
         "id": 271,
         "animationId": 6,
-        "description": "【斧】三日月型の刃をもつ戦斧。",
+        "description": "[Axe] A battle axe with a crescent-shaped blade.",
         "etypeId": 1,
         "traits": [
             {
@@ -8903,7 +9038,7 @@
             }
         ],
         "iconIndex": 99,
-        "name": "バルディッシュ",
+        "name": "Bardiche",
         "note": "",
         "params": [
             0,
@@ -8916,12 +9051,16 @@
             0
         ],
         "price": 2180,
-        "wtypeId": 4
+        "wtypeId": 4,
+        "_original": {
+            "name": "バルディッシュ",
+            "description": "【斧】三日月型の刃をもつ戦斧。"
+        }
     },
     {
         "id": 272,
         "animationId": 6,
-        "description": "【斧】ミスリルで作られた戦斧。",
+        "description": "[Axe] A battle axe made of mithril.",
         "etypeId": 1,
         "traits": [
             {
@@ -8936,7 +9075,7 @@
             }
         ],
         "iconIndex": 99,
-        "name": "ミスリルアクス",
+        "name": "Mithril Axe",
         "note": "",
         "params": [
             0,
@@ -8949,12 +9088,16 @@
             0
         ],
         "price": 4500,
-        "wtypeId": 4
+        "wtypeId": 4,
+        "_original": {
+            "name": "ミスリルアクス",
+            "description": "【斧】ミスリルで作られた戦斧。"
+        }
     },
     {
         "id": 273,
         "animationId": 6,
-        "description": "【斧】ドラゴンのキバで作られた戦斧。",
+        "description": "[Axe] A battle axe made from a dragon's fang.",
         "etypeId": 1,
         "traits": [
             {
@@ -8969,7 +9112,7 @@
             }
         ],
         "iconIndex": 99,
-        "name": "ドラゴンアクス",
+        "name": "Dragon Axe",
         "note": "",
         "params": [
             0,
@@ -8982,7 +9125,11 @@
             0
         ],
         "price": 9600,
-        "wtypeId": 4
+        "wtypeId": 4,
+        "_original": {
+            "name": "ドラゴンアクス",
+            "description": "【斧】ドラゴンのキバで作られた戦斧。"
+        }
     },
     {
         "id": 274,
@@ -9020,7 +9167,7 @@
     {
         "id": 275,
         "animationId": 11,
-        "description": "【槍】突きに特化させた短めの槍。",
+        "description": "[Spear] A short spear specialized for thrusting.",
         "etypeId": 1,
         "traits": [
             {
@@ -9035,7 +9182,7 @@
             }
         ],
         "iconIndex": 107,
-        "name": "ショートスピア",
+        "name": "Short Spear",
         "note": "",
         "params": [
             0,
@@ -9048,12 +9195,16 @@
             0
         ],
         "price": 320,
-        "wtypeId": 12
+        "wtypeId": 12,
+        "_original": {
+            "name": "ショートスピア",
+            "description": "【槍】突きに特化させた短めの槍。"
+        }
     },
     {
         "id": 276,
         "animationId": 11,
-        "description": "【槍】柄を可能な限り長くした槍。",
+        "description": "[Spear] A spear with a shaft made as long as possible.",
         "etypeId": 1,
         "traits": [
             {
@@ -9068,7 +9219,7 @@
             }
         ],
         "iconIndex": 107,
-        "name": "ロングスピア",
+        "name": "Long Spear",
         "note": "",
         "params": [
             0,
@@ -9081,12 +9232,16 @@
             0
         ],
         "price": 890,
-        "wtypeId": 12
+        "wtypeId": 12,
+        "_original": {
+            "name": "ロングスピア",
+            "description": "【槍】柄を可能な限り長くした槍。"
+        }
     },
     {
         "id": 277,
         "animationId": 11,
-        "description": "【槍】穂先に斧頭の取りつけられた槍。",
+        "description": "[Spear] A spear with an axe head attached to its tip.",
         "etypeId": 1,
         "traits": [
             {
@@ -9101,7 +9256,7 @@
             }
         ],
         "iconIndex": 107,
-        "name": "ハルバード",
+        "name": "Halberd",
         "note": "",
         "params": [
             0,
@@ -9114,12 +9269,16 @@
             0
         ],
         "price": 1760,
-        "wtypeId": 12
+        "wtypeId": 12,
+        "_original": {
+            "name": "ハルバード",
+            "description": "【槍】穂先に斧頭の取りつけられた槍。"
+        }
     },
     {
         "id": 278,
         "animationId": 11,
-        "description": "【槍】ミスリルで作られた槍。",
+        "description": "[Spear] A spear made of mithril.",
         "etypeId": 1,
         "traits": [
             {
@@ -9134,7 +9293,7 @@
             }
         ],
         "iconIndex": 107,
-        "name": "ミスリルスピア",
+        "name": "Mithril Spear",
         "note": "",
         "params": [
             0,
@@ -9147,12 +9306,16 @@
             0
         ],
         "price": 3420,
-        "wtypeId": 12
+        "wtypeId": 12,
+        "_original": {
+            "name": "ミスリルスピア",
+            "description": "【槍】ミスリルで作られた槍。"
+        }
     },
     {
         "id": 279,
         "animationId": 11,
-        "description": "【槍】ドラゴンのキバで作られた槍。",
+        "description": "[Spear] A spear made from a dragon's fang.",
         "etypeId": 1,
         "traits": [
             {
@@ -9167,7 +9330,7 @@
             }
         ],
         "iconIndex": 107,
-        "name": "ドラゴンスピア",
+        "name": "Dragon Spear",
         "note": "",
         "params": [
             0,
@@ -9180,7 +9343,11 @@
             0
         ],
         "price": 5980,
-        "wtypeId": 12
+        "wtypeId": 12,
+        "_original": {
+            "name": "ドラゴンスピア",
+            "description": "【槍】ドラゴンのキバで作られた槍。"
+        }
     },
     {
         "id": 280,
@@ -9218,7 +9385,7 @@
     {
         "id": 281,
         "animationId": 1,
-        "description": "【グローブ】拳頭にトゲがついた格闘用のグローブ。",
+        "description": "[Glove] A fighting glove with spikes on the knuckles.",
         "etypeId": 1,
         "traits": [
             {
@@ -9243,7 +9410,7 @@
             }
         ],
         "iconIndex": 106,
-        "name": "セスタス",
+        "name": "Cestus",
         "note": "",
         "params": [
             0,
@@ -9256,12 +9423,16 @@
             0
         ],
         "price": 360,
-        "wtypeId": 11
+        "wtypeId": 11,
+        "_original": {
+            "name": "セスタス",
+            "description": "【グローブ】拳頭にトゲがついた格闘用のグローブ。"
+        }
     },
     {
         "id": 282,
         "animationId": 16,
-        "description": "【爪】短い４本の爪が取りつけられた格闘武器。",
+        "description": "[Claw] A fighting weapon fitted with four short claws.",
         "etypeId": 1,
         "traits": [
             {
@@ -9286,7 +9457,7 @@
             }
         ],
         "iconIndex": 105,
-        "name": "バグナウ",
+        "name": "Bagh Nakh",
         "note": "",
         "params": [
             0,
@@ -9299,12 +9470,16 @@
             0
         ],
         "price": 980,
-        "wtypeId": 10
+        "wtypeId": 10,
+        "_original": {
+            "name": "バグナウ",
+            "description": "【爪】短い４本の爪が取りつけられた格闘武器。"
+        }
     },
     {
         "id": 283,
         "animationId": 16,
-        "description": "【爪】鋼鉄のかぎ爪が仕込まれた格闘武器。",
+        "description": "[Claw] A fighting weapon with built-in steel claws.",
         "etypeId": 1,
         "traits": [
             {
@@ -9329,7 +9504,7 @@
             }
         ],
         "iconIndex": 105,
-        "name": "アイアンクロウ",
+        "name": "Iron Claw",
         "note": "",
         "params": [
             0,
@@ -9342,12 +9517,16 @@
             0
         ],
         "price": 1560,
-        "wtypeId": 10
+        "wtypeId": 10,
+        "_original": {
+            "name": "アイアンクロウ",
+            "description": "【爪】鋼鉄のかぎ爪が仕込まれた格闘武器。"
+        }
     },
     {
         "id": 284,
         "animationId": 16,
-        "description": "【爪】ミスリルのかぎ爪が仕込まれた格闘武器。",
+        "description": "[Claw] A fighting weapon with built-in mithril claws.",
         "etypeId": 1,
         "traits": [
             {
@@ -9372,7 +9551,7 @@
             }
         ],
         "iconIndex": 105,
-        "name": "ミスリルクロウ",
+        "name": "Mithril Claw",
         "note": "",
         "params": [
             0,
@@ -9385,12 +9564,16 @@
             0
         ],
         "price": 3480,
-        "wtypeId": 10
+        "wtypeId": 10,
+        "_original": {
+            "name": "ミスリルクロウ",
+            "description": "【爪】ミスリルのかぎ爪が仕込まれた格闘武器。"
+        }
     },
     {
         "id": 285,
         "animationId": 16,
-        "description": "【爪】ドラゴンのかぎ爪が仕込まれた格闘武器。",
+        "description": "[Claw] A fighting weapon with built-in dragon claws.",
         "etypeId": 1,
         "traits": [
             {
@@ -9415,7 +9598,7 @@
             }
         ],
         "iconIndex": 105,
-        "name": "ドラゴンクロウ",
+        "name": "Dragon Claw",
         "note": "",
         "params": [
             0,
@@ -9428,7 +9611,11 @@
             0
         ],
         "price": 6890,
-        "wtypeId": 10
+        "wtypeId": 10,
+        "_original": {
+            "name": "ドラゴンクロウ",
+            "description": "【爪】ドラゴンのかぎ爪が仕込まれた格闘武器。"
+        }
     },
     {
         "id": 286,
@@ -9466,7 +9653,7 @@
     {
         "id": 287,
         "animationId": 11,
-        "description": "【弓】狩猟用に作られた短めの弓。",
+        "description": "[Bow] A short bow made for hunting.",
         "etypeId": 1,
         "traits": [
             {
@@ -9481,7 +9668,7 @@
             }
         ],
         "iconIndex": 102,
-        "name": "ショートボウ",
+        "name": "Short Bow",
         "note": "",
         "params": [
             0,
@@ -9494,12 +9681,16 @@
             0
         ],
         "price": 310,
-        "wtypeId": 7
+        "wtypeId": 7,
+        "_original": {
+            "name": "ショートボウ",
+            "description": "【弓】狩猟用に作られた短めの弓。"
+        }
     },
     {
         "id": 288,
         "animationId": 11,
-        "description": "【弓】威力を高めた戦闘用の長弓。",
+        "description": "[Bow] A combat longbow with increased power.",
         "etypeId": 1,
         "traits": [
             {
@@ -9514,7 +9705,7 @@
             }
         ],
         "iconIndex": 102,
-        "name": "ロングボウ",
+        "name": "Long Bow",
         "note": "",
         "params": [
             0,
@@ -9527,12 +9718,16 @@
             0
         ],
         "price": 780,
-        "wtypeId": 7
+        "wtypeId": 7,
+        "_original": {
+            "name": "ロングボウ",
+            "description": "【弓】威力を高めた戦闘用の長弓。"
+        }
     },
     {
         "id": 289,
         "animationId": 11,
-        "description": "【弓】強力なバネで矢を射出する石弓。",
+        "description": "[Bow] A crossbow that fires bolts with a powerful spring.",
         "etypeId": 1,
         "traits": [
             {
@@ -9547,7 +9742,7 @@
             }
         ],
         "iconIndex": 103,
-        "name": "クロスボウ",
+        "name": "Crossbow",
         "note": "",
         "params": [
             0,
@@ -9560,12 +9755,16 @@
             0
         ],
         "price": 1860,
-        "wtypeId": 8
+        "wtypeId": 8,
+        "_original": {
+            "name": "クロスボウ",
+            "description": "【弓】強力なバネで矢を射出する石弓。"
+        }
     },
     {
         "id": 290,
         "animationId": 11,
-        "description": "【弓】強力なバネでミスリルの矢を射出する石弓。",
+        "description": "[Bow] A crossbow that fires mithril bolts with a powerful spring.",
         "etypeId": 1,
         "traits": [
             {
@@ -9580,7 +9779,7 @@
             }
         ],
         "iconIndex": 103,
-        "name": "ミスリルボウ",
+        "name": "Mithril Bow",
         "note": "",
         "params": [
             0,
@@ -9593,12 +9792,16 @@
             0
         ],
         "price": 3260,
-        "wtypeId": 8
+        "wtypeId": 8,
+        "_original": {
+            "name": "ミスリルボウ",
+            "description": "【弓】強力なバネでミスリルの矢を射出する石弓。"
+        }
     },
     {
         "id": 291,
         "animationId": 11,
-        "description": "【弓】ドラゴンのヒゲで作られた戦闘用の長弓。",
+        "description": "[Bow] A combat longbow made from dragon whiskers.",
         "etypeId": 1,
         "traits": [
             {
@@ -9613,7 +9816,7 @@
             }
         ],
         "iconIndex": 102,
-        "name": "ドラゴンボウ",
+        "name": "Dragon Bow",
         "note": "",
         "params": [
             0,
@@ -9626,7 +9829,11 @@
             0
         ],
         "price": 5980,
-        "wtypeId": 7
+        "wtypeId": 7,
+        "_original": {
+            "name": "ドラゴンボウ",
+            "description": "【弓】ドラゴンのヒゲで作られた戦闘用の長弓。"
+        }
     },
     {
         "id": 292,
@@ -9664,7 +9871,7 @@
     {
         "id": 293,
         "animationId": 6,
-        "description": "【短剣】日常生活にも使えるナイフ。",
+        "description": "[Dagger] A knife that also comes in handy in everyday life.",
         "etypeId": 1,
         "traits": [
             {
@@ -9679,7 +9886,7 @@
             }
         ],
         "iconIndex": 96,
-        "name": "ナイフ",
+        "name": "Knife",
         "note": "",
         "params": [
             0,
@@ -9692,12 +9899,16 @@
             0
         ],
         "price": 280,
-        "wtypeId": 1
+        "wtypeId": 1,
+        "_original": {
+            "name": "ナイフ",
+            "description": "【短剣】日常生活にも使えるナイフ。"
+        }
     },
     {
         "id": 294,
         "animationId": 6,
-        "description": "【短剣】接近戦で使用する短刀。",
+        "description": "[Dagger] A short blade used in close combat.",
         "etypeId": 1,
         "traits": [
             {
@@ -9712,7 +9923,7 @@
             }
         ],
         "iconIndex": 96,
-        "name": "ダガー",
+        "name": "Dagger",
         "note": "",
         "params": [
             0,
@@ -9725,12 +9936,16 @@
             0
         ],
         "price": 690,
-        "wtypeId": 1
+        "wtypeId": 1,
+        "_original": {
+            "name": "ダガー",
+            "description": "【短剣】接近戦で使用する短刀。"
+        }
     },
     {
         "id": 295,
         "animationId": 6,
-        "description": "【短剣】刀身が厚く丈夫な短刀。",
+        "description": "[Dagger] A sturdy short blade with a thick edge.",
         "etypeId": 1,
         "traits": [
             {
@@ -9745,7 +9960,7 @@
             }
         ],
         "iconIndex": 96,
-        "name": "マシェット",
+        "name": "Machete",
         "note": "",
         "params": [
             0,
@@ -9758,12 +9973,16 @@
             0
         ],
         "price": 1280,
-        "wtypeId": 1
+        "wtypeId": 1,
+        "_original": {
+            "name": "マシェット",
+            "description": "【短剣】刀身が厚く丈夫な短刀。"
+        }
     },
     {
         "id": 296,
         "animationId": 6,
-        "description": "【短剣】ミスリルで作られた短刀。",
+        "description": "[Dagger] A short blade made of mithril.",
         "etypeId": 1,
         "traits": [
             {
@@ -9778,7 +9997,7 @@
             }
         ],
         "iconIndex": 96,
-        "name": "ミスリルダガー",
+        "name": "Mithril Dagger",
         "note": "",
         "params": [
             0,
@@ -9791,12 +10010,16 @@
             0
         ],
         "price": 2930,
-        "wtypeId": 1
+        "wtypeId": 1,
+        "_original": {
+            "name": "ミスリルダガー",
+            "description": "【短剣】ミスリルで作られた短刀。"
+        }
     },
     {
         "id": 297,
         "animationId": 6,
-        "description": "【短剣】ドラゴンのキバで作られた短刀。",
+        "description": "[Dagger] A short blade made from a dragon's fang.",
         "etypeId": 1,
         "traits": [
             {
@@ -9811,7 +10034,7 @@
             }
         ],
         "iconIndex": 96,
-        "name": "ドラゴンダガー",
+        "name": "Dragon Dagger",
         "note": "",
         "params": [
             0,
@@ -9824,7 +10047,11 @@
             0
         ],
         "price": 5820,
-        "wtypeId": 1
+        "wtypeId": 1,
+        "_original": {
+            "name": "ドラゴンダガー",
+            "description": "【短剣】ドラゴンのキバで作られた短刀。"
+        }
     },
     {
         "id": 298,

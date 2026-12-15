@@ -6,13 +6,13 @@
         "chanceByDamage": 100,
         "iconIndex": 1,
         "maxTurns": 1,
-        "message1": "%1は倒れた！",
-        "message2": "%1を倒した！",
+        "message1": "%1 has fallen!",
+        "message2": "%1 was defeated!",
         "message3": "",
-        "message4": "%1は立ち上がった！",
+        "message4": "%1 got back up!",
         "minTurns": 1,
         "motion": 3,
-        "name": "戦闘不能",
+        "name": "Incapacitated",
         "note": "ステート1番はHP0のときに付加されます。",
         "overlay": 0,
         "priority": 100,
@@ -30,7 +30,13 @@
                 "value": 0
             }
         ],
-        "messageType": 1
+        "messageType": 1,
+        "_original": {
+            "name": "戦闘不能",
+            "message1": "%1は倒れた！",
+            "message2": "%1を倒した！",
+            "message4": "%1は立ち上がった！"
+        }
     },
     {
         "id": 2,
@@ -44,7 +50,7 @@
         "message4": "",
         "minTurns": 1,
         "motion": 0,
-        "name": "防御",
+        "name": "Guard",
         "note": "",
         "overlay": 0,
         "priority": 0,
@@ -61,7 +67,10 @@
                 "value": 0
             }
         ],
-        "messageType": 1
+        "messageType": 1,
+        "_original": {
+            "name": "防御"
+        }
     },
     {
         "id": 3,
@@ -546,7 +555,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "入室中",
+        "name": "In Room",
         "note": "アクターが入室しているとき\nｱｲﾃﾑ使用不可はプラグインItemSeal.jsで管理\n",
         "overlay": 0,
         "priority": 50,
@@ -555,7 +564,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "入室中"
+        }
     },
     {
         "id": 18,
@@ -571,7 +583,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "E脱走",
+        "name": "E Breakout",
         "note": "<ステートヘルプ>\n部屋から脱走している状態\n</ステートヘルプ>",
         "overlay": 0,
         "priority": 50,
@@ -580,7 +592,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "E脱走"
+        }
     },
     {
         "id": 19,
@@ -588,13 +603,13 @@
         "chanceByDamage": 50,
         "iconIndex": 56,
         "maxTurns": 4,
-        "message1": "%1は魅了された！",
-        "message2": "%1を魅了した！",
+        "message1": "%1 was charmed!",
+        "message2": "%1 has been charmed!",
         "message3": "",
-        "message4": "%1は我に返った！",
+        "message4": "%1 snapped out of it!",
         "minTurns": 2,
         "motion": 1,
-        "name": "恋の虜",
+        "name": "Lovestruck",
         "note": "<srpgWeaponSkill:8>",
         "overlay": 6,
         "priority": 80,
@@ -612,7 +627,13 @@
                 "value": 0
             }
         ],
-        "messageType": 1
+        "messageType": 1,
+        "_original": {
+            "name": "恋の虜",
+            "message1": "%1は魅了された！",
+            "message2": "%1を魅了した！",
+            "message4": "%1は我に返った！"
+        }
     },
     {
         "id": 20,
@@ -628,7 +649,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "入室時の接近で行動不能",
+        "name": "Incapacitated by the approach upon entering the room",
         "note": "",
         "overlay": 0,
         "priority": 50,
@@ -637,7 +658,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 4,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "入室時の接近で行動不能"
+        }
     },
     {
         "id": 21,
@@ -663,7 +687,7 @@
         "message4": "",
         "minTurns": 4,
         "motion": 0,
-        "name": "再生区画",
+        "name": "Regeneration Zone",
         "note": "<ステートヘルプ>\n味方ターン開始時、精神力を最大値の10％回復\n</ステートヘルプ>",
         "overlay": 0,
         "priority": 40,
@@ -673,7 +697,10 @@
         "removeByWalking": false,
         "restriction": 0,
         "stepsToRemove": 100,
-        "messageType": 1
+        "messageType": 1,
+        "_original": {
+            "name": "再生区画"
+        }
     },
     {
         "id": 22,
@@ -720,7 +747,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "寸止め♡",
+        "name": "Edging♡",
         "note": "",
         "overlay": 0,
         "priority": 50,
@@ -729,7 +756,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 4,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "寸止め♡"
+        }
     },
     {
         "id": 23,
@@ -751,7 +781,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "回避",
+        "name": "Evade",
         "note": "",
         "overlay": 0,
         "priority": 50,
@@ -760,7 +790,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "回避"
+        }
     },
     {
         "id": 24,
@@ -776,7 +809,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "↓～500まで解除可能",
+        "name": "↓ Can be unlocked up to 500",
         "note": "",
         "overlay": 0,
         "priority": 50,
@@ -785,7 +818,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "↓～500まで解除可能"
+        }
     },
     {
         "id": 25,
@@ -801,7 +837,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "口に弱い",
+        "name": "Weak to Mouths",
         "note": "\n",
         "overlay": 0,
         "priority": 50,
@@ -810,7 +846,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "口に弱い"
+        }
     },
     {
         "id": 26,
@@ -826,7 +865,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "口に夢中",
+        "name": "Hooked on Mouths",
         "note": "",
         "overlay": 0,
         "priority": 50,
@@ -835,7 +874,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "口に夢中"
+        }
     },
     {
         "id": 27,
@@ -851,7 +893,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "口依存♡",
+        "name": "Mouth Addict♡",
         "note": "",
         "overlay": 0,
         "priority": 50,
@@ -860,7 +902,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "口依存♡"
+        }
     },
     {
         "id": 28,
@@ -876,7 +921,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "胸に弱い",
+        "name": "Weak to Breasts",
         "note": "",
         "overlay": 0,
         "priority": 50,
@@ -885,7 +930,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "胸に弱い"
+        }
     },
     {
         "id": 29,
@@ -901,7 +949,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "おっぱいに夢中",
+        "name": "Hooked on Boobies",
         "note": "",
         "overlay": 0,
         "priority": 50,
@@ -910,7 +958,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "おっぱいに夢中"
+        }
     },
     {
         "id": 30,
@@ -926,7 +977,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "おっぱい依存♡",
+        "name": "Boobie Addict♡",
         "note": "",
         "overlay": 0,
         "priority": 50,
@@ -935,7 +986,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "おっぱい依存♡"
+        }
     },
     {
         "id": 31,
@@ -951,7 +1005,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "尻に弱い",
+        "name": "Weak to Butts",
         "note": "",
         "overlay": 0,
         "priority": 50,
@@ -960,7 +1014,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "尻に弱い"
+        }
     },
     {
         "id": 32,
@@ -976,7 +1033,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "おしりに夢中",
+        "name": "Hooked on Butts",
         "note": "",
         "overlay": 0,
         "priority": 50,
@@ -985,7 +1042,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "おしりに夢中"
+        }
     },
     {
         "id": 33,
@@ -1001,7 +1061,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "おしり依存♡",
+        "name": "Butt Addict♡",
         "note": "",
         "overlay": 0,
         "priority": 50,
@@ -1010,7 +1070,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "おしり依存♡"
+        }
     },
     {
         "id": 34,
@@ -1026,7 +1089,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "足に弱い",
+        "name": "Weak to Feet",
         "note": "",
         "overlay": 0,
         "priority": 50,
@@ -1035,7 +1098,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "足に弱い"
+        }
     },
     {
         "id": 35,
@@ -1051,7 +1117,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "足に夢中",
+        "name": "Hooked on Feet",
         "note": "",
         "overlay": 0,
         "priority": 50,
@@ -1060,7 +1126,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "足に夢中"
+        }
     },
     {
         "id": 36,
@@ -1076,7 +1145,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "あんよ依存♡",
+        "name": "Footsies Addict♡",
         "note": "",
         "overlay": 0,
         "priority": 50,
@@ -1085,7 +1154,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "あんよ依存♡"
+        }
     },
     {
         "id": 37,
@@ -1101,7 +1173,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "手に弱い",
+        "name": "Weak to Hands",
         "note": "",
         "overlay": 0,
         "priority": 50,
@@ -1110,7 +1182,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "手に弱い"
+        }
     },
     {
         "id": 38,
@@ -1126,7 +1201,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "おててに夢中",
+        "name": "Hooked on Little Hands",
         "note": "",
         "overlay": 0,
         "priority": 50,
@@ -1135,7 +1210,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "おててに夢中"
+        }
     },
     {
         "id": 39,
@@ -1151,7 +1229,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "おてて依存♡",
+        "name": "Handsie Addict♡",
         "note": "",
         "overlay": 0,
         "priority": 50,
@@ -1160,7 +1238,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "おてて依存♡"
+        }
     },
     {
         "id": 40,
@@ -1176,7 +1257,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "キスに弱い",
+        "name": "Weak to Kisses",
         "note": "\n",
         "overlay": 0,
         "priority": 50,
@@ -1185,7 +1266,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "キスに弱い"
+        }
     },
     {
         "id": 41,
@@ -1201,7 +1285,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "キスに夢中",
+        "name": "Hooked on Kisses",
         "note": "",
         "overlay": 0,
         "priority": 50,
@@ -1210,7 +1294,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "キスに夢中"
+        }
     },
     {
         "id": 42,
@@ -1226,7 +1313,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "キス依存♡",
+        "name": "Kiss Addict♡",
         "note": "",
         "overlay": 0,
         "priority": 50,
@@ -1235,7 +1322,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "キス依存♡"
+        }
     },
     {
         "id": 43,
@@ -1257,7 +1347,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "魅了魔法に弱い",
+        "name": "Weak to Charm Magic",
         "note": "サブステート\n直接的に射精イベントには関与しない\n攻防弱体化やｽﾃｰﾄ付与しやすくなる",
         "overlay": 0,
         "priority": 50,
@@ -1266,7 +1356,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "魅了魔法に弱い"
+        }
     },
     {
         "id": 44,
@@ -1288,7 +1381,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "魅了魔法に夢中",
+        "name": "Hooked on Charm Magic",
         "note": "サブステート\n直接的に射精イベントには関与しない\n攻防弱体化やｽﾃｰﾄ付与しやすくなる",
         "overlay": 0,
         "priority": 50,
@@ -1297,7 +1390,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "魅了魔法に夢中"
+        }
     },
     {
         "id": 45,
@@ -1319,7 +1415,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "魅了魔法に依存♡",
+        "name": "Charm Magic Addict♡",
         "note": "サブステート\n直接的に射精イベントには関与しない\n攻防弱体化やｽﾃｰﾄ付与しやすくなる",
         "overlay": 0,
         "priority": 50,
@@ -1328,7 +1424,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "魅了魔法に依存♡"
+        }
     },
     {
         "id": 46,
@@ -1355,7 +1454,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "香りに弱い",
+        "name": "Weak to Scents",
         "note": "サブステート\n直接的に射精イベントには関与しない\n攻防弱体化やｽﾃｰﾄ付与しやすくなる",
         "overlay": 0,
         "priority": 50,
@@ -1364,7 +1463,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "香りに弱い"
+        }
     },
     {
         "id": 47,
@@ -1396,7 +1498,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "香りに夢中",
+        "name": "Hooked on the Scent",
         "note": "サブステート\n直接的に射精イベントには関与しない\n攻防弱体化やｽﾃｰﾄ付与しやすくなる",
         "overlay": 0,
         "priority": 50,
@@ -1405,7 +1507,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "香りに夢中"
+        }
     },
     {
         "id": 48,
@@ -1437,7 +1542,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "香り中毒♡",
+        "name": "Scent Addict♡",
         "note": "サブステート\n直接的に射精イベントには関与しない\n攻防弱体化やｽﾃｰﾄ付与しやすくなる",
         "overlay": 0,
         "priority": 50,
@@ -1446,7 +1551,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "香り中毒♡"
+        }
     },
     {
         "id": 49,
@@ -1473,7 +1581,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "乳首に弱い",
+        "name": "Weak to Nipples",
         "note": "サブステート\n直接的に射精イベントには関与しない\n攻防弱体化やｽﾃｰﾄ付与しやすくなる",
         "overlay": 0,
         "priority": 50,
@@ -1482,7 +1590,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "乳首に弱い"
+        }
     },
     {
         "id": 50,
@@ -1514,7 +1625,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "乳首に敏感",
+        "name": "Sensitive Nipples",
         "note": "サブステート\n直接的に射精イベントには関与しない\n攻防弱体化やｽﾃｰﾄ付与しやすくなる",
         "overlay": 0,
         "priority": 50,
@@ -1523,7 +1634,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "乳首に敏感"
+        }
     },
     {
         "id": 51,
@@ -1555,7 +1669,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "乳首マゾ♡",
+        "name": "Nipple Masochist♡",
         "note": "サブステート\n直接的に射精イベントには関与しない\n攻防弱体化やｽﾃｰﾄ付与しやすくなる",
         "overlay": 0,
         "priority": 50,
@@ -1564,7 +1678,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "乳首マゾ♡"
+        }
     },
     {
         "id": 52,
@@ -1579,7 +1696,7 @@
         "minTurns": 1,
         "motion": 0,
         "overlay": 0,
-        "name": "部屋ｽﾃｰﾄ1",
+        "name": "Room State 1",
         "note": "<SlipFormula>\n60\n</SlipFormula>\n\n",
         "priority": 100,
         "releaseByDamage": false,
@@ -1596,7 +1713,10 @@
                 "value": 1
             }
         ],
-        "messageType": 1
+        "messageType": 1,
+        "_original": {
+            "name": "部屋ｽﾃｰﾄ1"
+        }
     },
     {
         "id": 53,
@@ -1611,7 +1731,7 @@
         "minTurns": 1,
         "motion": 0,
         "overlay": 0,
-        "name": "部屋ｽﾃｰﾄ2",
+        "name": "Room State 2",
         "note": "<SlipFormula>\n60\n</SlipFormula>\n\n",
         "priority": 100,
         "releaseByDamage": false,
@@ -1628,7 +1748,10 @@
                 "value": 1
             }
         ],
-        "messageType": 1
+        "messageType": 1,
+        "_original": {
+            "name": "部屋ｽﾃｰﾄ2"
+        }
     },
     {
         "id": 54,
@@ -1643,7 +1766,7 @@
         "minTurns": 1,
         "motion": 0,
         "overlay": 0,
-        "name": "部屋ｽﾃｰﾄ3",
+        "name": "Room State 3",
         "note": "<SlipFormula>\n60\n</SlipFormula>\n\n",
         "priority": 100,
         "releaseByDamage": false,
@@ -1660,7 +1783,10 @@
                 "value": 1
             }
         ],
-        "messageType": 1
+        "messageType": 1,
+        "_original": {
+            "name": "部屋ｽﾃｰﾄ3"
+        }
     },
     {
         "id": 55,
@@ -1675,7 +1801,7 @@
         "minTurns": 1,
         "motion": 0,
         "overlay": 0,
-        "name": "部屋ｽﾃｰﾄ4",
+        "name": "Room State 4",
         "note": "<SlipType:MP>\n\n<SlipFormula>\n30\n</SlipFormula>\n\n<SlipVariance:20>",
         "priority": 100,
         "releaseByDamage": false,
@@ -1692,7 +1818,10 @@
                 "value": 1
             }
         ],
-        "messageType": 1
+        "messageType": 1,
+        "_original": {
+            "name": "部屋ｽﾃｰﾄ4"
+        }
     },
     {
         "id": 56,
@@ -1707,7 +1836,7 @@
         "minTurns": 1,
         "motion": 0,
         "overlay": 0,
-        "name": "部屋ｽﾃｰﾄ5",
+        "name": "Room State 5",
         "note": "<SlipType:MP>\n\n<SlipFormula>\n30\n</SlipFormula>\n\n<SlipVariance:20>",
         "priority": 100,
         "releaseByDamage": false,
@@ -1724,7 +1853,10 @@
                 "value": 1
             }
         ],
-        "messageType": 1
+        "messageType": 1,
+        "_original": {
+            "name": "部屋ｽﾃｰﾄ5"
+        }
     },
     {
         "id": 57,
@@ -1739,7 +1871,7 @@
         "minTurns": 1,
         "motion": 0,
         "overlay": 0,
-        "name": "部屋ｽﾃｰﾄ8",
+        "name": "Room State 8",
         "note": "<SlipFormula>\n170\n</SlipFormula>\n\n<SlipVariance:5>\n",
         "priority": 100,
         "releaseByDamage": false,
@@ -1756,7 +1888,10 @@
                 "value": 1
             }
         ],
-        "messageType": 1
+        "messageType": 1,
+        "_original": {
+            "name": "部屋ｽﾃｰﾄ8"
+        }
     },
     {
         "id": 58,
@@ -1771,7 +1906,7 @@
         "minTurns": 1,
         "motion": 0,
         "overlay": 0,
-        "name": "部屋ｽﾃｰﾄ13",
+        "name": "Room State 13",
         "note": "<SlipType:MP>\n\n<SlipFormula>\n45\n</SlipFormula>\n\n<SlipVariance:5>",
         "priority": 50,
         "releaseByDamage": false,
@@ -1788,7 +1923,10 @@
                 "value": 1
             }
         ],
-        "messageType": 1
+        "messageType": 1,
+        "_original": {
+            "name": "部屋ｽﾃｰﾄ13"
+        }
     },
     {
         "id": 59,
@@ -1803,7 +1941,7 @@
         "minTurns": 1,
         "motion": 0,
         "overlay": 0,
-        "name": "部屋ｽﾃｰﾄ15",
+        "name": "Room State 15",
         "note": "<SlipHpFormula>\n155\n</SlipHpFormula>\n\n<SlipMpFormula>\n49\n</SlipMpFormula>\n\n<SlipVariance:5>",
         "priority": 100,
         "releaseByDamage": false,
@@ -1820,7 +1958,10 @@
                 "value": 1
             }
         ],
-        "messageType": 1
+        "messageType": 1,
+        "_original": {
+            "name": "部屋ｽﾃｰﾄ15"
+        }
     },
     {
         "id": 60,
@@ -1835,7 +1976,7 @@
         "minTurns": 1,
         "motion": 0,
         "overlay": 0,
-        "name": "部屋ｽﾃｰﾄ16",
+        "name": "Room State 16",
         "note": "<SlipType:MP>\n\n<SlipFormula>\n75\n</SlipFormula>\n\n<SlipVariance:20>",
         "priority": 100,
         "releaseByDamage": false,
@@ -1852,7 +1993,10 @@
                 "value": 1
             }
         ],
-        "messageType": 1
+        "messageType": 1,
+        "_original": {
+            "name": "部屋ｽﾃｰﾄ16"
+        }
     },
     {
         "id": 61,
@@ -1867,7 +2011,7 @@
         "minTurns": 1,
         "motion": 0,
         "overlay": 0,
-        "name": "部屋ｽﾃｰﾄ17",
+        "name": "Room State 17",
         "note": "<SlipType:MP>\n\n<SlipFormula>\n70\n</SlipFormula>\n\n<SlipVariance:10>",
         "priority": 100,
         "releaseByDamage": false,
@@ -1884,7 +2028,10 @@
                 "value": 1
             }
         ],
-        "messageType": 1
+        "messageType": 1,
+        "_original": {
+            "name": "部屋ｽﾃｰﾄ17"
+        }
     },
     {
         "id": 62,
@@ -1899,7 +2046,7 @@
         "minTurns": 1,
         "motion": 0,
         "overlay": 0,
-        "name": "部屋ｽﾃｰﾄ19",
+        "name": "Room State 19",
         "note": "<SlipType:MP>\n\n<SlipFormula>\n70\n</SlipFormula>\n\n<SlipVariance:15>",
         "priority": 100,
         "releaseByDamage": false,
@@ -1916,7 +2063,10 @@
                 "value": 1
             }
         ],
-        "messageType": 1
+        "messageType": 1,
+        "_original": {
+            "name": "部屋ｽﾃｰﾄ19"
+        }
     },
     {
         "id": 63,
@@ -1931,7 +2081,7 @@
         "minTurns": 1,
         "motion": 0,
         "overlay": 0,
-        "name": "部屋ｽﾃｰﾄ20",
+        "name": "Room State 20",
         "note": "<SlipFormula>\n205\n</SlipFormula>\n\n<SlipVariance:20>",
         "priority": 50,
         "releaseByDamage": false,
@@ -1948,7 +2098,10 @@
                 "value": 1
             }
         ],
-        "messageType": 1
+        "messageType": 1,
+        "_original": {
+            "name": "部屋ｽﾃｰﾄ20"
+        }
     },
     {
         "id": 64,
@@ -1963,7 +2116,7 @@
         "minTurns": 1,
         "motion": 0,
         "overlay": 0,
-        "name": "部屋ｽﾃｰﾄ21",
+        "name": "Room State 21",
         "note": "<SlipFormula>\n195\n</SlipFormula>\n\n<SlipVariance:15>",
         "priority": 100,
         "releaseByDamage": false,
@@ -1980,7 +2133,10 @@
                 "value": 1
             }
         ],
-        "messageType": 1
+        "messageType": 1,
+        "_original": {
+            "name": "部屋ｽﾃｰﾄ21"
+        }
     },
     {
         "id": 65,
@@ -1995,7 +2151,7 @@
         "minTurns": 1,
         "motion": 0,
         "overlay": 0,
-        "name": "部屋ｽﾃｰﾄ23",
+        "name": "Room State 23",
         "note": "<SlipHpFormula>\n165\n</SlipHpFormula>\n\n<SlipMpFormula>\n60\n</SlipMpFormula>\n\n<SlipVariance:10>",
         "priority": 100,
         "releaseByDamage": false,
@@ -2012,7 +2168,10 @@
                 "value": 1
             }
         ],
-        "messageType": 1
+        "messageType": 1,
+        "_original": {
+            "name": "部屋ｽﾃｰﾄ23"
+        }
     },
     {
         "id": 66,
@@ -2027,7 +2186,7 @@
         "minTurns": 1,
         "motion": 0,
         "overlay": 0,
-        "name": "部屋ｽﾃｰﾄ24",
+        "name": "Room State 24",
         "note": "<SlipType:MP>\n\n<SlipFormula>\na.mat * 1.3 + a.mdf * 0.75 +a.mmp * 0.2 + 50\n</SlipFormula>\n\n<SlipVariance:20>",
         "priority": 100,
         "releaseByDamage": false,
@@ -2044,7 +2203,10 @@
                 "value": 1
             }
         ],
-        "messageType": 1
+        "messageType": 1,
+        "_original": {
+            "name": "部屋ｽﾃｰﾄ24"
+        }
     },
     {
         "id": 67,
@@ -2059,7 +2221,7 @@
         "minTurns": 1,
         "motion": 0,
         "overlay": 0,
-        "name": "部屋ｽﾃｰﾄ27",
+        "name": "Room State 27",
         "note": "<SlipFormula>\n150\n</SlipFormula>\n\n<SlipVariance:10>",
         "priority": 100,
         "releaseByDamage": false,
@@ -2076,7 +2238,10 @@
                 "value": 1
             }
         ],
-        "messageType": 1
+        "messageType": 1,
+        "_original": {
+            "name": "部屋ｽﾃｰﾄ27"
+        }
     },
     {
         "id": 68,
@@ -2091,7 +2256,7 @@
         "minTurns": 1,
         "motion": 0,
         "overlay": 0,
-        "name": "部屋ｽﾃｰﾄ29",
+        "name": "Room State 29",
         "note": "<SlipFormula>\na.atk * 1.2 + a.def * 0.5 +a.mhp * 0.15 + 50\n</SlipFormula>\n\n<SlipVariance:20>",
         "priority": 50,
         "releaseByDamage": false,
@@ -2108,7 +2273,10 @@
                 "value": 1
             }
         ],
-        "messageType": 1
+        "messageType": 1,
+        "_original": {
+            "name": "部屋ｽﾃｰﾄ29"
+        }
     },
     {
         "id": 69,
@@ -2123,7 +2291,7 @@
         "minTurns": 1,
         "motion": 0,
         "overlay": 0,
-        "name": "部屋ｽﾃｰﾄ31",
+        "name": "Room State 31",
         "note": "<SlipHpFormula>\n195\n</SlipHpFormula>\n\n<SlipMpFormula>\n70\n</SlipMpFormula>\n\n<SlipVariance:15>",
         "priority": 100,
         "releaseByDamage": false,
@@ -2140,7 +2308,10 @@
                 "value": 1
             }
         ],
-        "messageType": 1
+        "messageType": 1,
+        "_original": {
+            "name": "部屋ｽﾃｰﾄ31"
+        }
     },
     {
         "id": 70,
@@ -2155,7 +2326,7 @@
         "minTurns": 1,
         "motion": 0,
         "overlay": 0,
-        "name": "部屋ｽﾃｰﾄ35",
+        "name": "Room State 35",
         "note": "<SlipHpFormula>\n215\n</SlipHpFormula>\n\n<SlipMpFormula>\n90\n</SlipMpFormula>\n\n<SlipVariance:20>",
         "priority": 100,
         "releaseByDamage": false,
@@ -2172,7 +2343,10 @@
                 "value": 1
             }
         ],
-        "messageType": 1
+        "messageType": 1,
+        "_original": {
+            "name": "部屋ｽﾃｰﾄ35"
+        }
     },
     {
         "id": 71,
@@ -2187,7 +2361,7 @@
         "minTurns": 1,
         "motion": 0,
         "overlay": 0,
-        "name": "部屋ｽﾃｰﾄ39",
+        "name": "Room State 39",
         "note": "<SlipType:MP>\n\n<SlipFormula>\n80\n</SlipFormula>\n\n<SlipVariance:20>",
         "priority": 100,
         "releaseByDamage": false,
@@ -2204,7 +2378,10 @@
                 "value": 1
             }
         ],
-        "messageType": 1
+        "messageType": 1,
+        "_original": {
+            "name": "部屋ｽﾃｰﾄ39"
+        }
     },
     {
         "id": 72,
@@ -2219,7 +2396,7 @@
         "minTurns": 1,
         "motion": 0,
         "overlay": 0,
-        "name": "部屋ｽﾃｰﾄ1",
+        "name": "Room State 1",
         "note": "<SlipFormula>\na.mhp * 0.05\n</SlipFormula>\n\n<SlipVariance:20>",
         "priority": 100,
         "releaseByDamage": false,
@@ -2236,7 +2413,10 @@
                 "value": 1
             }
         ],
-        "messageType": 1
+        "messageType": 1,
+        "_original": {
+            "name": "部屋ｽﾃｰﾄ1"
+        }
     },
     {
         "id": 73,
@@ -2251,7 +2431,7 @@
         "minTurns": 1,
         "motion": 0,
         "overlay": 0,
-        "name": "部屋ｽﾃｰﾄ",
+        "name": "Room State",
         "note": "<SlipType:MP>\n\n<SlipFormula>\n50\n</SlipFormula>\n\n<SlipVariance:20>",
         "priority": 50,
         "releaseByDamage": false,
@@ -2268,7 +2448,10 @@
                 "value": -0.05
             }
         ],
-        "messageType": 1
+        "messageType": 1,
+        "_original": {
+            "name": "部屋ｽﾃｰﾄ"
+        }
     },
     {
         "id": 74,
@@ -2283,7 +2466,7 @@
         "minTurns": 1,
         "motion": 0,
         "overlay": 0,
-        "name": "部屋ｽﾃｰﾄ",
+        "name": "Room State",
         "note": "<SlipFormula>\na.mhp * 0.05\n</SlipFormula>\n\n<SlipVariance:20>",
         "priority": 100,
         "releaseByDamage": false,
@@ -2300,7 +2483,10 @@
                 "value": 1
             }
         ],
-        "messageType": 1
+        "messageType": 1,
+        "_original": {
+            "name": "部屋ｽﾃｰﾄ"
+        }
     },
     {
         "id": 75,
@@ -2315,7 +2501,7 @@
         "minTurns": 1,
         "motion": 0,
         "overlay": 0,
-        "name": "部屋ｽﾃｰﾄ",
+        "name": "Room State",
         "note": "<SlipFormula>\na.mhp * 0.05\n</SlipFormula>\n\n<SlipVariance:20>",
         "priority": 100,
         "releaseByDamage": false,
@@ -2332,7 +2518,10 @@
                 "value": 1
             }
         ],
-        "messageType": 1
+        "messageType": 1,
+        "_original": {
+            "name": "部屋ｽﾃｰﾄ"
+        }
     },
     {
         "id": 76,
@@ -2347,7 +2536,7 @@
         "minTurns": 1,
         "motion": 0,
         "overlay": 0,
-        "name": "部屋ｽﾃｰﾄ",
+        "name": "Room State",
         "note": "<SlipFormula>\na.mhp * 0.05\n</SlipFormula>\n\n<SlipVariance:20>",
         "priority": 100,
         "releaseByDamage": false,
@@ -2364,7 +2553,10 @@
                 "value": 1
             }
         ],
-        "messageType": 1
+        "messageType": 1,
+        "_original": {
+            "name": "部屋ｽﾃｰﾄ"
+        }
     },
     {
         "id": 77,
@@ -2396,7 +2588,7 @@
         "messageType": 1,
         "minTurns": 3,
         "motion": 0,
-        "name": "魅了",
+        "name": "Charm",
         "note": "<srpgWeaponSkill:8>\n<aiIgnore>",
         "overlay": 0,
         "priority": 50,
@@ -2405,7 +2597,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 3,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "魅了"
+        }
     },
     {
         "id": 78,
@@ -2421,7 +2616,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "貢ぎ癖",
+        "name": "Offering Habit",
         "note": "貢ぎ量1.5倍にを増やす",
         "overlay": 0,
         "priority": 50,
@@ -2430,7 +2625,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "貢ぎ癖"
+        }
     },
     {
         "id": 79,
@@ -2446,7 +2644,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "詠唱中",
+        "name": "Chanting",
         "note": "",
         "overlay": 0,
         "priority": 50,
@@ -2455,7 +2653,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "詠唱中"
+        }
     },
     {
         "id": 80,
@@ -2471,7 +2672,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "カトレア脱走時スキル用",
+        "name": "For Cattleya's skill during escape",
         "note": "",
         "overlay": 0,
         "priority": 50,
@@ -2480,7 +2681,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "カトレア脱走時スキル用"
+        }
     },
     {
         "id": 81,
@@ -2496,7 +2700,7 @@
         "messageType": 1,
         "minTurns": 2,
         "motion": 0,
-        "name": "見惚れ",
+        "name": "Captivated",
         "note": "",
         "overlay": 0,
         "priority": 50,
@@ -2505,7 +2709,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 4,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "見惚れ"
+        }
     },
     {
         "id": 82,
@@ -2521,7 +2728,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "カロア準備",
+        "name": "Kaloa Preparation",
         "note": "",
         "overlay": 0,
         "priority": 50,
@@ -2530,7 +2737,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "カロア準備"
+        }
     },
     {
         "id": 83,
@@ -2546,7 +2756,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "メアリ召喚",
+        "name": "Summon Mary",
         "note": "",
         "overlay": 0,
         "priority": 50,
@@ -2555,7 +2765,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "メアリ召喚"
+        }
     },
     {
         "id": 84,
@@ -3007,7 +3220,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "セラのキスマーク",
+        "name": "Sera's Kiss Mark",
         "note": "",
         "overlay": 0,
         "priority": 50,
@@ -3016,7 +3229,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "セラのキスマーク"
+        }
     },
     {
         "id": 102,
@@ -3032,7 +3248,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "母乳に弱い",
+        "name": "Weak to Breast Milk",
         "note": "<ステートヘルプ>\nヘイズの母乳が気になっている状態。\nヘイズからの攻撃に少し弱くなる。\n</ステートヘルプ>",
         "overlay": 0,
         "priority": 50,
@@ -3041,7 +3257,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "母乳に弱い"
+        }
     },
     {
         "id": 103,
@@ -3057,7 +3276,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "ミルクに夢中",
+        "name": "Hooked on Milk",
         "note": "<ステートヘルプ>\nヘイズのミルクの味に夢中になっている状態。\nヘイズからの攻撃に弱くなる。\nヘイズの誘惑に抗いにくくなる。\n</ステートヘルプ>",
         "overlay": 0,
         "priority": 50,
@@ -3066,7 +3285,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "ミルクに夢中"
+        }
     },
     {
         "id": 104,
@@ -3082,7 +3304,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "ミルク依存♡",
+        "name": "Milk Addict♡",
         "note": "",
         "overlay": 0,
         "priority": 50,
@@ -3091,7 +3313,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "ミルク依存♡"
+        }
     },
     {
         "id": 105,
@@ -3107,7 +3332,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "ウィチアンのマーキング(弱)",
+        "name": "Wichian's Marking (Weak)",
         "note": "",
         "overlay": 0,
         "priority": 50,
@@ -3116,7 +3341,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "ウィチアンのマーキング(弱)"
+        }
     },
     {
         "id": 106,
@@ -3132,7 +3360,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "ウィチアンのマーキング(中)",
+        "name": "Wichian's Marking (Medium)",
         "note": "",
         "overlay": 0,
         "priority": 50,
@@ -3141,7 +3369,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "ウィチアンのマーキング(中)"
+        }
     },
     {
         "id": 107,
@@ -3157,7 +3388,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "ウィチアンのマーキング(強)",
+        "name": "Wichian's Marking (Strong)",
         "note": "",
         "overlay": 0,
         "priority": 50,
@@ -3166,7 +3397,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "ウィチアンのマーキング(強)"
+        }
     },
     {
         "id": 108,
@@ -3182,7 +3416,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "イマリが気になる",
+        "name": "Curious about Imari",
         "note": "",
         "overlay": 0,
         "priority": 50,
@@ -3191,7 +3425,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "イマリが気になる"
+        }
     },
     {
         "id": 109,
@@ -3207,7 +3444,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "イマリに夢中",
+        "name": "Hooked on Imari",
         "note": "",
         "overlay": 0,
         "priority": 50,
@@ -3216,7 +3453,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "イマリに夢中"
+        }
     },
     {
         "id": 110,
@@ -3278,7 +3518,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "イマリの恋奴隷♡",
+        "name": "Imari's Love Slave♡",
         "note": "<srpgWeaponSkill:8>\n<aiIgnore>",
         "overlay": 0,
         "priority": 50,
@@ -3287,7 +3527,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 3,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "イマリの恋奴隷♡"
+        }
     },
     {
         "id": 111,
@@ -3303,7 +3546,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "セルルと知りあい",
+        "name": "Acquainted with Selulu",
         "note": "",
         "overlay": 0,
         "priority": 50,
@@ -3312,7 +3555,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "セルルと知りあい"
+        }
     },
     {
         "id": 112,
@@ -3328,7 +3574,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "セルルと仲良し",
+        "name": "Friends with Selulu",
         "note": "",
         "overlay": 0,
         "priority": 50,
@@ -3337,7 +3583,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "セルルと仲良し"
+        }
     },
     {
         "id": 113,
@@ -3353,7 +3602,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "セルルのお兄ちゃん♡",
+        "name": "Selulu's onii-san♡",
         "note": "",
         "overlay": 0,
         "priority": 50,
@@ -3362,7 +3611,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "セルルのお兄ちゃん♡"
+        }
     },
     {
         "id": 114,
@@ -3378,7 +3630,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "カロアの歌が気になる",
+        "name": "I'm curious about Kaloa's song.",
         "note": "<srpgMovePlus:-1>",
         "overlay": 0,
         "priority": 50,
@@ -3387,7 +3639,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "カロアの歌が気になる"
+        }
     },
     {
         "id": 115,
@@ -3403,7 +3658,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "カロアの歌に夢中",
+        "name": "Hooked on Kaloa's Song",
         "note": "<srpgMovePlus:-2>",
         "overlay": 0,
         "priority": 50,
@@ -3412,7 +3667,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "カロアの歌に夢中"
+        }
     },
     {
         "id": 116,
@@ -3474,7 +3732,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "カロアの恋奴隷♡",
+        "name": "Kaloa's Love Slave♡",
         "note": "<srpgWeaponSkill:8>\n<aiIgnore>",
         "overlay": 0,
         "priority": 50,
@@ -3483,7 +3741,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 3,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "カロアの恋奴隷♡"
+        }
     },
     {
         "id": 117,
@@ -3499,7 +3760,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "フラウが気になる",
+        "name": "Curious about Frau",
         "note": "",
         "overlay": 0,
         "priority": 50,
@@ -3508,7 +3769,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "フラウが気になる"
+        }
     },
     {
         "id": 118,
@@ -3524,7 +3788,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "フラウに夢中",
+        "name": "Hooked on Frau",
         "note": "",
         "overlay": 0,
         "priority": 50,
@@ -3533,7 +3797,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "フラウに夢中"
+        }
     },
     {
         "id": 119,
@@ -3549,7 +3816,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "フラウの貢ぎ奴隷",
+        "name": "Frau's Tribute Slave",
         "note": "",
         "overlay": 0,
         "priority": 50,
@@ -3558,7 +3825,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "フラウの貢ぎ奴隷"
+        }
     },
     {
         "id": 120,
@@ -3574,7 +3844,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "エリアの弓矢1本目",
+        "name": "Elia's First Arrow",
         "note": "",
         "overlay": 0,
         "priority": 50,
@@ -3583,7 +3853,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "エリアの弓矢1本目"
+        }
     },
     {
         "id": 121,
@@ -3599,7 +3872,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "エリアの弓矢2本目",
+        "name": "Elia's Arrow (2nd)",
         "note": "",
         "overlay": 0,
         "priority": 50,
@@ -3608,7 +3881,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "エリアの弓矢2本目"
+        }
     },
     {
         "id": 122,
@@ -3670,7 +3946,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "エリアの恋奴隷♡",
+        "name": "Elia's Love Slave♡",
         "note": "<srpgWeaponSkill:8>\n<aiIgnore>",
         "overlay": 0,
         "priority": 50,
@@ -3679,7 +3955,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 3,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "エリアの恋奴隷♡"
+        }
     },
     {
         "id": 123,
@@ -3701,7 +3980,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "マリィの洗礼(弱)",
+        "name": "Marie's Baptism (Weak)",
         "note": "",
         "overlay": 0,
         "priority": 50,
@@ -3710,7 +3989,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "マリィの洗礼(弱)"
+        }
     },
     {
         "id": 124,
@@ -3732,7 +4014,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "マリィの洗礼(中)",
+        "name": "Marie's Baptism (Medium)",
         "note": "胸固有持っている淫魔相手にはWPが",
         "overlay": 0,
         "priority": 50,
@@ -3741,7 +4023,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "マリィの洗礼(中)"
+        }
     },
     {
         "id": 125,
@@ -3763,7 +4048,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "マリィの洗礼(強)",
+        "name": "Marie's Baptism (Strong)",
         "note": "胸固有持っている淫魔相手にはWPが0",
         "overlay": 0,
         "priority": 50,
@@ -3772,7 +4057,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "マリィの洗礼(強)"
+        }
     },
     {
         "id": 126,
@@ -3875,7 +4163,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "ラーネの包帯",
+        "name": "Rane's Bandages",
         "note": "<srpgMovePlus:-2>",
         "overlay": 0,
         "priority": 50,
@@ -3884,7 +4172,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "ラーネの包帯"
+        }
     },
     {
         "id": 130,
@@ -3916,7 +4207,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "ラーネの包帯拘束",
+        "name": "Rane's Bandage Bind",
         "note": "<srpgMovePlus:-10>",
         "overlay": 0,
         "priority": 50,
@@ -3925,7 +4216,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 4,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "ラーネの包帯拘束"
+        }
     },
     {
         "id": 131,
@@ -3957,7 +4251,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "ラーネ（眷族）",
+        "name": "Rane (Kin)",
         "note": "<srpgWeaponSkill:8>",
         "overlay": 0,
         "priority": 50,
@@ -3966,7 +4260,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 3,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "ラーネ（眷族）"
+        }
     },
     {
         "id": 132,
@@ -4008,7 +4305,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "親愛の胞子",
+        "name": "Affection Spores",
         "note": "<srpgMovePlus:5>\n\n\n\n入室最初のアクターに付与",
         "overlay": 0,
         "priority": 50,
@@ -4017,7 +4314,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "親愛の胞子"
+        }
     },
     {
         "id": 133,
@@ -4064,7 +4364,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "迷いの菌糸",
+        "name": "Bewildering Mycelium",
         "note": "<srpgMovePlus:-1>\n\n\n\n入室二回目のマイクイズ不正解１回目\nS-V、C-Vでまき散らされるため、解除可能",
         "overlay": 0,
         "priority": 50,
@@ -4073,7 +4373,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "迷いの菌糸"
+        }
     },
     {
         "id": 134,
@@ -4120,7 +4423,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "裏切りのキノコ",
+        "name": "Mushroom of Betrayal",
         "note": "<srpgMovePlus:-5>\n\n解除不可\n入室二回目のマイクイズ不正解１回目\n132で別部屋などすると付与",
         "overlay": 0,
         "priority": 50,
@@ -4129,7 +4432,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "裏切りのキノコ"
+        }
     },
     {
         "id": 135,
@@ -4176,7 +4482,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "マイだけのお兄様♡",
+        "name": "My very own Onii-sama, only Mai's♡",
         "note": "<srpgMovePlus:-10>",
         "overlay": 0,
         "priority": 50,
@@ -4185,7 +4491,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 4,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "マイだけのお兄様♡"
+        }
     },
     {
         "id": 136,
@@ -4217,7 +4526,7 @@
         "messageType": 1,
         "minTurns": 2,
         "motion": 0,
-        "name": "魅了（ルージュ）",
+        "name": "Charm (Rouge)",
         "note": "<srpgWeaponSkill:8>\n<aiIgnore>",
         "overlay": 0,
         "priority": 50,
@@ -4226,7 +4535,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 3,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "魅了（ルージュ）"
+        }
     },
     {
         "id": 137,
@@ -4248,7 +4560,7 @@
         "messageType": 1,
         "minTurns": 3,
         "motion": 0,
-        "name": "ルージュへの恋慕",
+        "name": "Infatuated with Rouge",
         "note": "",
         "overlay": 0,
         "priority": 50,
@@ -4257,7 +4569,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "ルージュへの恋慕"
+        }
     },
     {
         "id": 138,
@@ -4294,7 +4609,7 @@
         "messageType": 1,
         "minTurns": 3,
         "motion": 0,
-        "name": "ルージュの恋奴隷",
+        "name": "Rouge's Love Slave",
         "note": "<srpgWeaponSkill:8>\n<aiIgnore>",
         "overlay": 0,
         "priority": 50,
@@ -4303,7 +4618,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 3,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "ルージュの恋奴隷"
+        }
     },
     {
         "id": 139,
@@ -4325,7 +4643,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "ローズの花粉",
+        "name": "Rose's Pollen",
         "note": "初回入室中",
         "overlay": 0,
         "priority": 50,
@@ -4334,7 +4652,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "ローズの花粉"
+        }
     },
     {
         "id": 140,
@@ -4366,7 +4687,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "ローズの花纏い",
+        "name": "Rose's Flower Mantle",
         "note": "<srpgMovePlus:3>\n初回退室後",
         "overlay": 0,
         "priority": 50,
@@ -4375,7 +4696,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "ローズの花纏い"
+        }
     },
     {
         "id": 141,
@@ -4412,7 +4736,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "ローズの花惑い♡",
+        "name": "Rose's Floral Daze♡",
         "note": "２回目退室後\n<srpgMovePlus:3>\n",
         "overlay": 0,
         "priority": 50,
@@ -4421,7 +4745,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "ローズの花惑い♡"
+        }
     },
     {
         "id": 142,
@@ -4453,7 +4780,7 @@
         "messageType": 1,
         "minTurns": 7,
         "motion": 0,
-        "name": "ルナ魅了解除可",
+        "name": "Luna Charm Dispel Enabled",
         "note": "ラーネの拘束解除、解除可能\n<srpgWeaponSkill:8>\n<aiIgnore>",
         "overlay": 0,
         "priority": 50,
@@ -4462,7 +4789,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 3,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "ルナ魅了解除可"
+        }
     },
     {
         "id": 143,
@@ -4509,7 +4839,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "ルナ勃起",
+        "name": "Luna Erection",
         "note": "<srpgMovePlus:-5>",
         "overlay": 0,
         "priority": 50,
@@ -4518,7 +4848,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "ルナ勃起"
+        }
     },
     {
         "id": 144,
@@ -4550,7 +4883,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "ルナ魅了解除不可",
+        "name": "Luna's Charm: Cannot Be Removed",
         "note": "<srpgWeaponSkill:8>\n<aiIgnore>",
         "overlay": 0,
         "priority": 50,
@@ -4559,7 +4892,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 3,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "ルナ魅了解除不可"
+        }
     },
     {
         "id": 145,
@@ -4606,7 +4942,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "アリスのお気に入り",
+        "name": "Alice's Favorite",
         "note": "<srpgMovePlus:3>",
         "overlay": 0,
         "priority": 50,
@@ -4615,7 +4951,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "アリスのお気に入り"
+        }
     },
     {
         "id": 146,
@@ -4677,7 +5016,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "アリスだけのお兄さん♡",
+        "name": "Alice's very own Onii-san♡",
         "note": "<srpgMovePlus:5>\n<srpgWeaponSkill:8>\n<aiIgnore>",
         "overlay": 0,
         "priority": 50,
@@ -4686,7 +5025,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 3,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "アリスだけのお兄さん♡"
+        }
     },
     {
         "id": 147,
@@ -4702,7 +5044,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "ヒナの恋縛り",
+        "name": "Hina's Love Bind",
         "note": "精製量半減　実装済\n退室時に確定付与、次回ヒナ精製で確定死亡",
         "overlay": 0,
         "priority": 50,
@@ -4711,7 +5053,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "ヒナの恋縛り"
+        }
     },
     {
         "id": 148,
@@ -4743,7 +5088,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "ヒナの恋奴隷",
+        "name": "Hina's Love Slave",
         "note": "精製量半減　実装済\n<srpgWeaponSkill:8>\n<aiIgnore>",
         "overlay": 0,
         "priority": 50,
@@ -4752,7 +5097,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 3,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "ヒナの恋奴隷"
+        }
     },
     {
         "id": 149,
@@ -4839,7 +5187,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "奪われた恋心",
+        "name": "Stolen Heart",
         "note": "精製量半減　実装済\n解除不可",
         "overlay": 0,
         "priority": 50,
@@ -4848,7 +5196,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "奪われた恋心"
+        }
     },
     {
         "id": 150,
@@ -4875,7 +5226,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "クーラの触手拘束",
+        "name": "Kula's Tentacle Bind",
         "note": "",
         "overlay": 0,
         "priority": 50,
@@ -4884,7 +5235,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 4,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "クーラの触手拘束"
+        }
     },
     {
         "id": 151,
@@ -4916,7 +5270,7 @@
         "messageType": 1,
         "minTurns": 5,
         "motion": 0,
-        "name": "海姫の戯れ",
+        "name": "Sea Princess's Frolic",
         "note": "<srpgWeaponSkill:8>\n<aiIgnore>",
         "overlay": 0,
         "priority": 50,
@@ -4925,7 +5279,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 2,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "海姫の戯れ"
+        }
     },
     {
         "id": 152,
@@ -4941,7 +5298,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "クーラ",
+        "name": "Kula",
         "note": "",
         "overlay": 0,
         "priority": 50,
@@ -4950,7 +5307,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "クーラ"
+        }
     },
     {
         "id": 153,
@@ -4966,7 +5326,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "九尾の加護",
+        "name": "Nine-Tailed Blessing",
         "note": "<StateResistRange:25-51>",
         "overlay": 0,
         "priority": 50,
@@ -4975,7 +5335,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "九尾の加護"
+        }
     },
     {
         "id": 154,
@@ -4991,7 +5354,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "シャーロット",
+        "name": "Charlotte",
         "note": "",
         "overlay": 0,
         "priority": 50,
@@ -5000,7 +5363,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "シャーロット"
+        }
     },
     {
         "id": 155,
@@ -5016,7 +5382,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "シャーロット",
+        "name": "Charlotte",
         "note": "",
         "overlay": 0,
         "priority": 50,
@@ -5025,7 +5391,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "シャーロット"
+        }
     },
     {
         "id": 156,
@@ -5041,7 +5410,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "マユが気になる",
+        "name": "Drawn to Mayu",
         "note": "<srpgMovePlus:-1>",
         "overlay": 0,
         "priority": 50,
@@ -5050,7 +5419,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "マユが気になる"
+        }
     },
     {
         "id": 157,
@@ -5066,7 +5438,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "マユのファン",
+        "name": "Mayu's Fan",
         "note": "<srpgMovePlus:-3>",
         "overlay": 0,
         "priority": 50,
@@ -5075,7 +5447,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "マユのファン"
+        }
     },
     {
         "id": 158,
@@ -5091,7 +5466,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "マユのガチ恋",
+        "name": "Mayu's Die-Hard Crush",
         "note": "<srpgMovePlus:-5>",
         "overlay": 0,
         "priority": 50,
@@ -5100,7 +5475,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "マユのガチ恋"
+        }
     },
     {
         "id": 159,
@@ -5132,7 +5510,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "マユの恋奴隷",
+        "name": "Mayu's Love Slave",
         "note": "<srpgWeaponSkill:8>\n<aiIgnore>",
         "overlay": 0,
         "priority": 50,
@@ -5141,7 +5519,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 3,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "マユの恋奴隷"
+        }
     },
     {
         "id": 160,
@@ -5157,7 +5538,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "メアリが気になる",
+        "name": "Curious about Mary",
         "note": "",
         "overlay": 0,
         "priority": 50,
@@ -5166,7 +5547,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "メアリが気になる"
+        }
     },
     {
         "id": 161,
@@ -5188,7 +5572,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "メアリに夢中",
+        "name": "Hooked on Mary",
         "note": "",
         "overlay": 0,
         "priority": 50,
@@ -5197,7 +5581,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "メアリに夢中"
+        }
     },
     {
         "id": 162,
@@ -5229,7 +5616,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "メアリのご主人様",
+        "name": "Mary's Master",
         "note": "",
         "overlay": 0,
         "priority": 50,
@@ -5238,7 +5625,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "メアリのご主人様"
+        }
     },
     {
         "id": 163,
@@ -5254,7 +5644,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "メアリのキスマーク1",
+        "name": "Mary's Kiss Mark 1",
         "note": "「スキル：キスマークをぬぐう」のみ解除可能",
         "overlay": 0,
         "priority": 50,
@@ -5263,7 +5653,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "メアリのキスマーク1"
+        }
     },
     {
         "id": 164,
@@ -5279,7 +5672,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "メアリのキスマーク2",
+        "name": "Mary's Kiss Mark 2",
         "note": "「スキル：キスマークをぬぐう」のみ解除可能",
         "overlay": 0,
         "priority": 50,
@@ -5288,7 +5681,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "メアリのキスマーク2"
+        }
     },
     {
         "id": 165,
@@ -5304,7 +5700,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "メアリのキスマーク3",
+        "name": "Mary's Kiss Mark 3",
         "note": "「スキル：キスマークをぬぐう」のみ解除可能",
         "overlay": 0,
         "priority": 50,
@@ -5313,7 +5709,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "メアリのキスマーク3"
+        }
     },
     {
         "id": 166,
@@ -5329,7 +5728,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "メアリのキスマーク4",
+        "name": "Mary's Kiss Mark 4",
         "note": "「スキル：キスマークをぬぐう」のみ解除可能",
         "overlay": 0,
         "priority": 50,
@@ -5338,7 +5737,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "メアリのキスマーク4"
+        }
     },
     {
         "id": 167,
@@ -5354,7 +5756,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "メアリのキスマーク5",
+        "name": "Mary's Kiss Mark 5",
         "note": "「スキル：キスマークをぬぐう」のみ解除可能",
         "overlay": 0,
         "priority": 50,
@@ -5363,7 +5765,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "メアリのキスマーク5"
+        }
     },
     {
         "id": 168,
@@ -5410,7 +5815,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "誓いのキス",
+        "name": "Kiss of Vows",
         "note": "<srpgMovePlus:5>\n<StateResistRange:43-51>\n",
         "overlay": 0,
         "priority": 50,
@@ -5419,7 +5824,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "誓いのキス"
+        }
     },
     {
         "id": 169,
@@ -5435,7 +5843,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "カトレアの夫候補",
+        "name": "Cattleya's Husband Candidate",
         "note": "",
         "overlay": 0,
         "priority": 50,
@@ -5444,7 +5852,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "カトレアの夫候補"
+        }
     },
     {
         "id": 170,
@@ -5476,7 +5887,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "カトレアの夫♡",
+        "name": "Cattleya's Husband♡",
         "note": "<srpgWeaponSkill:8>\n<aiIgnore>",
         "overlay": 0,
         "priority": 50,
@@ -5485,7 +5896,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 3,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "カトレアの夫♡"
+        }
     },
     {
         "id": 171,
@@ -5517,7 +5931,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "ローズの花の虜",
+        "name": "Enthralled by Rose's Flower",
         "note": "<srpgWeaponSkill:8>\n<aiIgnore>",
         "overlay": 0,
         "priority": 50,
@@ -5526,7 +5940,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 3,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "ローズの花の虜"
+        }
     },
     {
         "id": 172,
@@ -5542,7 +5959,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "詳細不明",
+        "name": "Details Unknown",
         "note": "ヒナ敗北ステート\n解除不可",
         "overlay": 0,
         "priority": 50,
@@ -5551,7 +5968,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "詳細不明"
+        }
     },
     {
         "id": 173,
@@ -5567,7 +5987,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "セラキスマーク",
+        "name": "Sera's Kiss Mark",
         "note": "",
         "overlay": 0,
         "priority": 50,
@@ -5576,7 +5996,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "セラキスマーク"
+        }
     },
     {
         "id": 174,
@@ -5592,7 +6015,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "B4セラキスマーク（ｔｒ）",
+        "name": "B4 Sera Kiss Mark (tr)",
         "note": "解除不可",
         "overlay": 0,
         "priority": 50,
@@ -5601,7 +6024,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "B4セラキスマーク（ｔｒ）"
+        }
     },
     {
         "id": 175,
@@ -5633,7 +6059,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "セラの恋奴隷",
+        "name": "Sera's Love Slave",
         "note": "<srpgWeaponSkill:8>\n<aiIgnore>",
         "overlay": 0,
         "priority": 50,
@@ -5642,7 +6068,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 3,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "セラの恋奴隷"
+        }
     },
     {
         "id": 176,
@@ -5699,7 +6128,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "セラの記憶解放",
+        "name": "Sera's Memories Unlocked",
         "note": "<StateResistRange:25-51>",
         "overlay": 0,
         "priority": 50,
@@ -5708,7 +6137,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "セラの記憶解放"
+        }
     },
     {
         "id": 177,
@@ -5724,7 +6156,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "塗りカワル世界1",
+        "name": "Overwritten World 1",
         "note": "",
         "overlay": 0,
         "priority": 50,
@@ -5733,7 +6165,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "塗りカワル世界1"
+        }
     },
     {
         "id": 178,
@@ -5749,7 +6184,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "塗りカワル世界2",
+        "name": "Overwritten World 2",
         "note": "",
         "overlay": 0,
         "priority": 50,
@@ -5758,7 +6193,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "塗りカワル世界2"
+        }
     },
     {
         "id": 179,
@@ -5790,7 +6228,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "ゼパエルの恋奴隷♡",
+        "name": "Zepael's Love Slave♡",
         "note": "<srpgWeaponSkill:8>\n<aiIgnore>",
         "overlay": 0,
         "priority": 50,
@@ -5799,7 +6237,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "ゼパエルの恋奴隷♡"
+        }
     },
     {
         "id": 180,
@@ -5836,7 +6277,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "ゼパエルの防御壁",
+        "name": "Zepael's Barrier",
         "note": "ゼパエル第2形態",
         "overlay": 0,
         "priority": 50,
@@ -5845,7 +6286,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "ゼパエルの防御壁"
+        }
     },
     {
         "id": 181,
@@ -5867,7 +6311,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "ゼパエル無敵",
+        "name": "Zepael Invincible",
         "note": "ゼパエル第1形態",
         "overlay": 0,
         "priority": 50,
@@ -5876,7 +6320,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "ゼパエル無敵"
+        }
     },
     {
         "id": 182,
@@ -5898,7 +6345,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "セラの防御壁",
+        "name": "Sera's Barrier",
         "note": "セラ",
         "overlay": 0,
         "priority": 50,
@@ -5907,7 +6354,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "セラの防御壁"
+        }
     },
     {
         "id": 183,
@@ -5923,7 +6373,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "セラ拘束",
+        "name": "Sera Restrained",
         "note": "",
         "overlay": 0,
         "priority": 50,
@@ -5932,7 +6382,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 4,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "セラ拘束"
+        }
     },
     {
         "id": 184,
@@ -7021,7 +7474,7 @@
         "message4": "",
         "minTurns": 1,
         "motion": 0,
-        "name": "不死身",
+        "name": "Immortal",
         "note": "",
         "overlay": 0,
         "priority": 50,
@@ -7038,7 +7491,10 @@
                 "value": 0
             }
         ],
-        "messageType": 1
+        "messageType": 1,
+        "_original": {
+            "name": "不死身"
+        }
     },
     {
         "id": 228,
@@ -7046,14 +7502,14 @@
         "chanceByDamage": 100,
         "iconIndex": 2,
         "maxTurns": 1,
-        "message1": "%1は毒にかかった！",
-        "message2": "%1に毒をかけた！",
+        "message1": "%1 was poisoned!",
+        "message2": "%1 has been poisoned!",
         "message3": "",
-        "message4": "%1の毒が消えた！",
+        "message4": "%1 is no longer poisoned!",
         "minTurns": 1,
         "motion": 1,
         "overlay": 1,
-        "name": "毒",
+        "name": "Poison",
         "note": "",
         "priority": 50,
         "releaseByDamage": false,
@@ -7070,7 +7526,13 @@
                 "value": -0.1
             }
         ],
-        "messageType": 1
+        "messageType": 1,
+        "_original": {
+            "name": "毒",
+            "message1": "%1は毒にかかった！",
+            "message2": "%1に毒をかけた！",
+            "message4": "%1の毒が消えた！"
+        }
     },
     {
         "id": 229,
@@ -7078,13 +7540,13 @@
         "chanceByDamage": 100,
         "iconIndex": 3,
         "maxTurns": 5,
-        "message1": "%1は暗闇に閉ざされた！",
-        "message2": "%1を暗闇に閉ざした！",
+        "message1": "%1 was shrouded in darkness!",
+        "message2": "%1 was shrouded in darkness!",
         "message3": "",
-        "message4": "%1の暗闇が消えた！",
+        "message4": "%1's darkness lifted!",
         "minTurns": 3,
         "motion": 1,
-        "name": "暗闇",
+        "name": "Blind",
         "note": "",
         "overlay": 2,
         "priority": 50,
@@ -7102,7 +7564,13 @@
                 "value": -0.5
             }
         ],
-        "messageType": 1
+        "messageType": 1,
+        "_original": {
+            "name": "暗闇",
+            "message1": "%1は暗闇に閉ざされた！",
+            "message2": "%1を暗闇に閉ざした！",
+            "message4": "%1の暗闇が消えた！"
+        }
     },
     {
         "id": 230,
@@ -7110,13 +7578,13 @@
         "chanceByDamage": 100,
         "iconIndex": 4,
         "maxTurns": 5,
-        "message1": "%1は沈黙した！",
-        "message2": "%1を沈黙させた！",
+        "message1": "%1 was silenced!",
+        "message2": "%1 was silenced!",
         "message3": "",
-        "message4": "%1の沈黙が解けた！",
+        "message4": "%1 is no longer silenced!",
         "minTurns": 3,
         "motion": 1,
-        "name": "沈黙",
+        "name": "Silence",
         "note": "",
         "overlay": 3,
         "priority": 50,
@@ -7134,7 +7602,13 @@
                 "value": 0
             }
         ],
-        "messageType": 1
+        "messageType": 1,
+        "_original": {
+            "name": "沈黙",
+            "message1": "%1は沈黙した！",
+            "message2": "%1を沈黙させた！",
+            "message4": "%1の沈黙が解けた！"
+        }
     },
     {
         "id": 231,
@@ -7142,13 +7616,13 @@
         "chanceByDamage": 50,
         "iconIndex": 5,
         "maxTurns": 4,
-        "message1": "%1は激昂した！",
-        "message2": "%1を激昂させた！",
+        "message1": "%1 became enraged!",
+        "message2": "%1 was enraged!",
         "message3": "",
-        "message4": "%1は我に返った！",
+        "message4": "%1 came to their senses!",
         "minTurns": 2,
         "motion": 1,
-        "name": "激昂",
+        "name": "Enraged",
         "note": "",
         "overlay": 4,
         "priority": 50,
@@ -7160,7 +7634,13 @@
         "restriction": 1,
         "stepsToRemove": 100,
         "traits": [],
-        "messageType": 1
+        "messageType": 1,
+        "_original": {
+            "name": "激昂",
+            "message1": "%1は激昂した！",
+            "message2": "%1を激昂させた！",
+            "message4": "%1は我に返った！"
+        }
     },
     {
         "id": 232,
@@ -7168,13 +7648,13 @@
         "chanceByDamage": 50,
         "iconIndex": 6,
         "maxTurns": 4,
-        "message1": "%1は混乱した！",
-        "message2": "%1を混乱させた！",
+        "message1": "%1 became confused!",
+        "message2": "%1 was confused!",
         "message3": "",
-        "message4": "%1は我に返った！",
+        "message4": "%1 came to their senses!",
         "minTurns": 2,
         "motion": 1,
-        "name": "混乱",
+        "name": "Confusion",
         "note": "",
         "overlay": 5,
         "priority": 50,
@@ -7186,7 +7666,13 @@
         "restriction": 2,
         "stepsToRemove": 100,
         "traits": [],
-        "messageType": 1
+        "messageType": 1,
+        "_original": {
+            "name": "混乱",
+            "message1": "%1は混乱した！",
+            "message2": "%1を混乱させた！",
+            "message4": "%1は我に返った！"
+        }
     },
     {
         "id": 233,
@@ -7194,13 +7680,13 @@
         "chanceByDamage": 50,
         "iconIndex": 7,
         "maxTurns": 4,
-        "message1": "%1は魅了された！",
-        "message2": "%1を魅了した！",
+        "message1": "%1 was charmed!",
+        "message2": "%1 was charmed!",
         "message3": "",
-        "message4": "%1は我に返った！",
+        "message4": "%1 came to their senses!",
         "minTurns": 2,
         "motion": 1,
-        "name": "魅了",
+        "name": "Charm",
         "note": "",
         "overlay": 6,
         "priority": 50,
@@ -7212,7 +7698,13 @@
         "restriction": 3,
         "stepsToRemove": 100,
         "traits": [],
-        "messageType": 1
+        "messageType": 1,
+        "_original": {
+            "name": "魅了",
+            "message1": "%1は魅了された！",
+            "message2": "%1を魅了した！",
+            "message4": "%1は我に返った！"
+        }
     },
     {
         "id": 234,
@@ -7220,13 +7712,13 @@
         "chanceByDamage": 100,
         "iconIndex": 8,
         "maxTurns": 5,
-        "message1": "%1は眠った！",
-        "message2": "%1を眠らせた！",
-        "message3": "%1は眠っている。",
-        "message4": "%1は目を覚ました！",
+        "message1": "%1 fell asleep!",
+        "message2": "%1 was put to sleep!",
+        "message3": "%1 is asleep.",
+        "message4": "%1 woke up!",
         "minTurns": 3,
         "motion": 2,
-        "name": "睡眠",
+        "name": "Sleep",
         "note": "",
         "overlay": 7,
         "priority": 50,
@@ -7244,7 +7736,14 @@
                 "value": -1
             }
         ],
-        "messageType": 1
+        "messageType": 1,
+        "_original": {
+            "name": "睡眠",
+            "message1": "%1は眠った！",
+            "message2": "%1を眠らせた！",
+            "message3": "%1は眠っている。",
+            "message4": "%1は目を覚ました！"
+        }
     },
     {
         "id": 235,
@@ -7284,13 +7783,13 @@
         ],
         "iconIndex": 9,
         "maxTurns": 3,
-        "message1": "%1はしびれて動けなくなった！",
-        "message2": "%1を麻痺させた！",
-        "message3": "%1は体がしびれて動けない！",
-        "message4": "%1の麻痺が解けた！",
+        "message1": "%1 is paralyzed and can't move!",
+        "message2": "%1 was paralyzed!",
+        "message3": "%1's body is numb and can't move!",
+        "message4": "%1 is no longer paralyzed!",
         "minTurns": 3,
         "motion": 2,
-        "name": "麻痺",
+        "name": "Paralysis",
         "note": "",
         "overlay": 8,
         "priority": 95,
@@ -7300,7 +7799,14 @@
         "removeByWalking": false,
         "restriction": 4,
         "stepsToRemove": 100,
-        "messageType": 1
+        "messageType": 1,
+        "_original": {
+            "name": "麻痺",
+            "message1": "%1はしびれて動けなくなった！",
+            "message2": "%1を麻痺させた！",
+            "message3": "%1は体がしびれて動けない！",
+            "message4": "%1の麻痺が解けた！"
+        }
     },
     {
         "id": 237,
@@ -7315,13 +7821,13 @@
         ],
         "iconIndex": 9,
         "maxTurns": 2,
-        "message1": "%1はバランスを崩した！",
-        "message2": "%1はバランスを崩した！",
-        "message3": "%1はバランスを崩している……",
-        "message4": "%1は体勢を立て直した！",
+        "message1": "%1 lost their balance!",
+        "message2": "%1 lost their balance!",
+        "message3": "%1 is off balance...",
+        "message4": "%1 regained their footing!",
         "minTurns": 1,
         "motion": 1,
-        "name": "スタン",
+        "name": "Stun",
         "note": "",
         "overlay": 10,
         "priority": 90,
@@ -7331,7 +7837,14 @@
         "removeByWalking": false,
         "restriction": 4,
         "stepsToRemove": 100,
-        "messageType": 1
+        "messageType": 1,
+        "_original": {
+            "name": "スタン",
+            "message1": "%1はバランスを崩した！",
+            "message2": "%1はバランスを崩した！",
+            "message3": "%1はバランスを崩している……",
+            "message4": "%1は体勢を立て直した！"
+        }
     },
     {
         "id": 238,
@@ -7377,7 +7890,7 @@
         "message4": "",
         "minTurns": 4,
         "motion": 0,
-        "name": "HP再生",
+        "name": "HP Regen",
         "note": "",
         "overlay": 0,
         "priority": 40,
@@ -7387,7 +7900,10 @@
         "removeByWalking": false,
         "restriction": 0,
         "stepsToRemove": 100,
-        "messageType": 1
+        "messageType": 1,
+        "_original": {
+            "name": "HP再生"
+        }
     },
     {
         "id": 240,
@@ -7408,7 +7924,7 @@
         "message4": "",
         "minTurns": 4,
         "motion": 0,
-        "name": "MP再生",
+        "name": "WP Regen",
         "note": "",
         "overlay": 0,
         "priority": 40,
@@ -7418,7 +7934,10 @@
         "removeByWalking": false,
         "restriction": 0,
         "stepsToRemove": 100,
-        "messageType": 1
+        "messageType": 1,
+        "_original": {
+            "name": "MP再生"
+        }
     },
     {
         "id": 241,
@@ -7439,7 +7958,7 @@
         "message4": "",
         "minTurns": 4,
         "motion": 0,
-        "name": "TP再生",
+        "name": "TP Regen",
         "note": "",
         "overlay": 0,
         "priority": 40,
@@ -7449,7 +7968,10 @@
         "removeByWalking": false,
         "restriction": 0,
         "stepsToRemove": 100,
-        "messageType": 1
+        "messageType": 1,
+        "_original": {
+            "name": "TP再生"
+        }
     },
     {
         "id": 242,
@@ -7470,7 +7992,7 @@
         "message4": "",
         "minTurns": 5,
         "motion": 0,
-        "name": "魔法反射",
+        "name": "Magic Reflection",
         "note": "",
         "overlay": 0,
         "priority": 40,
@@ -7480,7 +8002,10 @@
         "removeByWalking": false,
         "restriction": 0,
         "stepsToRemove": 100,
-        "messageType": 1
+        "messageType": 1,
+        "_original": {
+            "name": "魔法反射"
+        }
     },
     {
         "id": 243,
@@ -7501,7 +8026,7 @@
         "message4": "",
         "minTurns": 1,
         "motion": 0,
-        "name": "かばう",
+        "name": "Cover",
         "note": "",
         "overlay": 0,
         "priority": 40,
@@ -7511,7 +8036,10 @@
         "removeByWalking": false,
         "restriction": 0,
         "stepsToRemove": 100,
-        "messageType": 1
+        "messageType": 1,
+        "_original": {
+            "name": "かばう"
+        }
     },
     {
         "id": 244,
@@ -7526,13 +8054,13 @@
         ],
         "iconIndex": 76,
         "maxTurns": 5,
-        "message1": "%1は狙われやすくなった！",
+        "message1": "%1 became more likely to be targeted!",
         "message2": "",
         "message3": "",
         "message4": "",
         "minTurns": 5,
         "motion": 0,
-        "name": "挑発",
+        "name": "Provoke",
         "note": "",
         "overlay": 0,
         "priority": 40,
@@ -7542,7 +8070,11 @@
         "removeByWalking": false,
         "restriction": 0,
         "stepsToRemove": 100,
-        "messageType": 1
+        "messageType": 1,
+        "_original": {
+            "name": "挑発",
+            "message1": "%1は狙われやすくなった！"
+        }
     },
     {
         "id": 245,
@@ -7557,13 +8089,13 @@
         ],
         "iconIndex": 81,
         "maxTurns": 5,
-        "message1": "%1は狙われにくくなった！",
+        "message1": "%1 became harder to target!",
         "message2": "",
         "message3": "",
         "message4": "",
         "minTurns": 5,
         "motion": 0,
-        "name": "隠れる",
+        "name": "Hide",
         "note": "",
         "overlay": 0,
         "priority": 40,
@@ -7573,7 +8105,11 @@
         "removeByWalking": false,
         "restriction": 0,
         "stepsToRemove": 100,
-        "messageType": 1
+        "messageType": 1,
+        "_original": {
+            "name": "隠れる",
+            "message1": "%1は狙われにくくなった！"
+        }
     },
     {
         "id": 246,
@@ -7594,7 +8130,7 @@
         "message4": "",
         "minTurns": 3,
         "motion": 0,
-        "name": "反撃",
+        "name": "Counterattack",
         "note": "",
         "overlay": 0,
         "priority": 50,
@@ -7604,7 +8140,10 @@
         "removeByWalking": false,
         "restriction": 0,
         "stepsToRemove": 100,
-        "messageType": 1
+        "messageType": 1,
+        "_original": {
+            "name": "反撃"
+        }
     },
     {
         "id": 247,
@@ -7665,7 +8204,7 @@
         "message4": "",
         "minTurns": 5,
         "motion": 0,
-        "name": "状態異常防止",
+        "name": "Status Ailment Prevention",
         "note": "",
         "overlay": 0,
         "priority": 50,
@@ -7675,7 +8214,10 @@
         "removeByWalking": false,
         "restriction": 0,
         "stepsToRemove": 100,
-        "messageType": 1
+        "messageType": 1,
+        "_original": {
+            "name": "状態異常防止"
+        }
     },
     {
         "id": 248,
@@ -7696,7 +8238,7 @@
         "message4": "",
         "minTurns": 5,
         "motion": 0,
-        "name": "消費MP減",
+        "name": "Reduced WP Cost",
         "note": "",
         "overlay": 0,
         "priority": 50,
@@ -7706,7 +8248,10 @@
         "removeByWalking": false,
         "restriction": 0,
         "stepsToRemove": 100,
-        "messageType": 1
+        "messageType": 1,
+        "_original": {
+            "name": "消費MP減"
+        }
     },
     {
         "id": 249,
@@ -7731,13 +8276,13 @@
         ],
         "iconIndex": 64,
         "maxTurns": 5,
-        "message1": "%1は炎の力を身にまとった。",
-        "message2": "%1は炎の力を身にまとった。",
+        "message1": "%1 is clad in the power of flame.",
+        "message2": "%1 is clad in the power of flame.",
         "message3": "",
         "message4": "",
         "minTurns": 5,
         "motion": 0,
-        "name": "炎の力",
+        "name": "Power of Flame",
         "note": "",
         "overlay": 0,
         "priority": 50,
@@ -7747,7 +8292,12 @@
         "removeByWalking": false,
         "restriction": 0,
         "stepsToRemove": 100,
-        "messageType": 1
+        "messageType": 1,
+        "_original": {
+            "name": "炎の力",
+            "message1": "%1は炎の力を身にまとった。",
+            "message2": "%1は炎の力を身にまとった。"
+        }
     },
     {
         "id": 250,
@@ -7772,13 +8322,13 @@
         ],
         "iconIndex": 65,
         "maxTurns": 5,
-        "message1": "%1は氷の力を身にまとった。",
-        "message2": "%1は氷の力を身にまとった。",
+        "message1": "%1 is clad in the power of ice.",
+        "message2": "%1 is clad in the power of ice.",
         "message3": "",
         "message4": "",
         "minTurns": 5,
         "motion": 0,
-        "name": "氷の力",
+        "name": "Power of Ice",
         "note": "",
         "overlay": 0,
         "priority": 50,
@@ -7788,7 +8338,12 @@
         "removeByWalking": false,
         "restriction": 0,
         "stepsToRemove": 100,
-        "messageType": 1
+        "messageType": 1,
+        "_original": {
+            "name": "氷の力",
+            "message1": "%1は氷の力を身にまとった。",
+            "message2": "%1は氷の力を身にまとった。"
+        }
     },
     {
         "id": 251,
@@ -7813,13 +8368,13 @@
         ],
         "iconIndex": 66,
         "maxTurns": 5,
-        "message1": "%1は雷の力を身にまとった。",
-        "message2": "%1は雷の力を身にまとった。",
+        "message1": "%1 was cloaked in the power of thunder.",
+        "message2": "%1 was cloaked in the power of thunder.",
         "message3": "",
         "message4": "",
         "minTurns": 5,
         "motion": 0,
-        "name": "雷の力",
+        "name": "Power of Thunder",
         "note": "",
         "overlay": 0,
         "priority": 50,
@@ -7829,7 +8384,12 @@
         "removeByWalking": false,
         "restriction": 0,
         "stepsToRemove": 100,
-        "messageType": 1
+        "messageType": 1,
+        "_original": {
+            "name": "雷の力",
+            "message1": "%1は雷の力を身にまとった。",
+            "message2": "%1は雷の力を身にまとった。"
+        }
     },
     {
         "id": 252,
@@ -7875,7 +8435,7 @@
         "message4": "",
         "minTurns": 1,
         "motion": 0,
-        "name": "エンカウント半減",
+        "name": "Encounter Rate Halved",
         "note": "",
         "overlay": 0,
         "priority": 20,
@@ -7885,7 +8445,10 @@
         "removeByWalking": true,
         "restriction": 0,
         "stepsToRemove": 100,
-        "messageType": 1
+        "messageType": 1,
+        "_original": {
+            "name": "エンカウント半減"
+        }
     },
     {
         "id": 254,
@@ -7911,7 +8474,7 @@
         "message4": "",
         "minTurns": 1,
         "motion": 0,
-        "name": "賞金・アイテム2倍",
+        "name": "Double Prize Money & Items",
         "note": "",
         "overlay": 0,
         "priority": 20,
@@ -7921,7 +8484,10 @@
         "removeByWalking": true,
         "restriction": 0,
         "stepsToRemove": 100,
-        "messageType": 1
+        "messageType": 1,
+        "_original": {
+            "name": "賞金・アイテム2倍"
+        }
     },
     {
         "id": 255,
@@ -9087,7 +9653,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "D弱23ラーネ",
+        "name": "D Weak 23 Rane",
         "note": "",
         "overlay": 0,
         "priority": 50,
@@ -9096,7 +9662,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "D弱23ラーネ"
+        }
     },
     {
         "id": 302,
@@ -9112,7 +9681,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "D中23ラーネ",
+        "name": "D Mid 23 Rane",
         "note": "",
         "overlay": 0,
         "priority": 50,
@@ -9121,7 +9690,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "D中23ラーネ"
+        }
     },
     {
         "id": 303,
@@ -9137,7 +9709,7 @@
         "messageType": 1,
         "minTurns": 1,
         "motion": 0,
-        "name": "D強23ラーネ",
+        "name": "D Strong 23 Rane",
         "note": "",
         "overlay": 0,
         "priority": 50,
@@ -9146,7 +9718,10 @@
         "removeByRestriction": false,
         "removeByWalking": false,
         "restriction": 0,
-        "stepsToRemove": 100
+        "stepsToRemove": 100,
+        "_original": {
+            "name": "D強23ラーネ"
+        }
     },
     {
         "id": 304,

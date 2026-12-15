@@ -1482,8 +1482,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "……………………。"
-                            ]
+                                "...................."
+                            ],
+                            "_original": "……………………。"
                         },
                         {
                             "code": 101,
@@ -1500,8 +1501,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…………全部…………"
-                            ]
+                                "............Everything............"
+                            ],
+                            "_original": "…………全部…………"
                         },
                         {
                             "code": 101,
@@ -1518,8 +1520,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…………全部…思い出した………"
-                            ]
+                                "............I remember...everything........."
+                            ],
+                            "_original": "…………全部…思い出した………"
                         },
                         {
                             "code": 101,
@@ -1536,8 +1539,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…俺は、ゼパエルに言われた。"
-                            ]
+                                "...Zepael told me."
+                            ],
+                            "_original": "…俺は、ゼパエルに言われた。"
                         },
                         {
                             "code": 101,
@@ -1554,8 +1558,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…セラは死んだと…"
-                            ]
+                                "...That Sera was dead..."
+                            ],
+                            "_original": "…セラは死んだと…"
                         },
                         {
                             "code": 101,
@@ -1572,15 +1577,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "不慮の事故だったと。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "その時の映像も全て見せてもらった…"
-                            ]
+                                "That it was a tragic accident. She even showed me footage of\nthe whole thing..."
+                            ],
+                            "_original": "不慮の事故だったと。\nその時の映像も全て見せてもらった…"
                         },
                         {
                             "code": 101,
@@ -1597,15 +1596,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "また家族を失った。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "そう思ったときに、ゼパエルの洗礼を受けた。"
-                            ]
+                                "I'd lost my family again. That was when I received Zepael's\nBaptism."
+                            ],
+                            "_original": "また家族を失った。\nそう思ったときに、ゼパエルの洗礼を受けた。"
                         },
                         {
                             "code": 101,
@@ -1622,8 +1615,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "あの時から…ずっと記憶を書き換えられていた…"
-                            ]
+                                "Ever since then...my memories had been rewritten..."
+                            ],
+                            "_original": "あの時から…ずっと記憶を書き換えられていた…"
                         },
                         {
                             "code": 101,
@@ -1640,8 +1634,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "……………………。"
-                            ]
+                                "...................."
+                            ],
+                            "_original": "……………………。"
                         },
                         {
                             "code": 101,
@@ -1658,8 +1653,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…泣いている場合じゃない…"
-                            ]
+                                "...This is no time to cry..."
+                            ],
+                            "_original": "…泣いている場合じゃない…"
                         },
                         {
                             "code": 101,
@@ -1676,8 +1672,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…今度は俺の番だ…"
-                            ]
+                                "...Now it's my turn..."
+                            ],
+                            "_original": "…今度は俺の番だ…"
                         },
                         {
                             "code": 101,
@@ -1694,8 +1691,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…俺が、セラを救う。"
-                            ]
+                                "...I'm going to save Sera."
+                            ],
+                            "_original": "…俺が、セラを救う。"
                         },
                         {
                             "code": 101,
@@ -1712,8 +1710,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…俺は、勇者になりたかった。"
-                            ]
+                                "...I wanted to become a Hero."
+                            ],
+                            "_original": "…俺は、勇者になりたかった。"
                         },
                         {
                             "code": 101,
@@ -1730,8 +1729,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…でも、厳密には違う。"
-                            ]
+                                "...But, strictly speaking, that's not quite it."
+                            ],
+                            "_original": "…でも、厳密には違う。"
                         },
                         {
                             "code": 101,
@@ -1748,8 +1748,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "大勢の人はもちろん助けたい。"
-                            ]
+                                "Of course I want to help lots of people."
+                            ],
+                            "_original": "大勢の人はもちろん助けたい。"
                         },
                         {
                             "code": 101,
@@ -1766,8 +1767,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "でも、一番助けたいのは。"
-                            ]
+                                "But the one I want to help most of all..."
+                            ],
+                            "_original": "でも、一番助けたいのは。"
                         },
                         {
                             "code": 101,
@@ -1784,8 +1786,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "セラだ。"
-                            ]
+                                "Is Sera."
+                            ],
+                            "_original": "セラだ。"
                         },
                         {
                             "code": 101,
@@ -1802,8 +1805,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "セラを守りたい。"
-                            ]
+                                "I want to protect Sera."
+                            ],
+                            "_original": "セラを守りたい。"
                         },
                         {
                             "code": 101,
@@ -1820,8 +1824,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "セラの勇者になりたい。"
-                            ]
+                                "I want to be Sera's Hero."
+                            ],
+                            "_original": "セラの勇者になりたい。"
                         },
                         {
                             "code": 101,
@@ -1838,8 +1843,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "セラが大好きだから。"
-                            ]
+                                "Because I love Sera."
+                            ],
+                            "_original": "セラが大好きだから。"
                         },
                         {
                             "code": 357,
@@ -1956,8 +1962,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "記憶の水晶が光ってる…！"
-                            ]
+                                "The Memory Crystal is glowing...!"
+                            ],
+                            "_original": "記憶の水晶が光ってる…！"
                         },
                         {
                             "code": 101,
@@ -1974,8 +1981,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "頼む、力を貸してくれ。"
-                            ]
+                                "Please, lend me your strength."
+                            ],
+                            "_original": "頼む、力を貸してくれ。"
                         },
                         {
                             "code": 101,
@@ -1992,8 +2000,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "セラを、"
-                            ]
+                                "To protect Sera,"
+                            ],
+                            "_original": "セラを、"
                         },
                         {
                             "code": 101,
@@ -2010,8 +2019,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "大切な人を守るために！"
-                            ]
+                                "to protect the one who matters most to me!"
+                            ],
+                            "_original": "大切な人を守るために！"
                         },
                         {
                             "code": 357,
@@ -2264,15 +2274,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ありがとう、\\N[1]。気がついてくれて。"
-                            ]
+                                "Thank you, \\N[1]. For remembering me."
+                            ],
+                            "_original": "ありがとう、\\N[1]。気がついてくれて。"
                         },
                         {
                             "code": 101,
@@ -2282,15 +2294,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "セラ！"
-                            ]
+                                "Sera!"
+                            ],
+                            "_original": "セラ！"
                         },
                         {
                             "code": 101,
@@ -2300,15 +2314,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ごめん！ごめん！！セラ…本当に…本当にごめん…"
-                            ]
+                                "I'm sorry! I'm so sorry!! Sera... I'm really... really\nsorry..."
+                            ],
+                            "_original": "ごめん！ごめん！！セラ…本当に…本当にごめん…"
                         },
                         {
                             "code": 101,
@@ -2318,15 +2334,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "俺は…セラのことを忘れてた…大事なのに…"
-                            ]
+                                "I... I forgot about you, Sera... even though you meant so\nmuch to me..."
+                            ],
+                            "_original": "俺は…セラのことを忘れてた…大事なのに…"
                         },
                         {
                             "code": 101,
@@ -2336,15 +2354,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "セラが俺のために、こんなにしてくれたのに…俺は…"
-                            ]
+                                "You did all this for me, Sera, and I..."
+                            ],
+                            "_original": "セラが俺のために、こんなにしてくれたのに…俺は…"
                         },
                         {
                             "code": 101,
@@ -2354,15 +2374,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "そんなことないよ。\\N[1]がたくさん努力したのは、知ってる。\\N[1]の名前は色んなところで聞いていたから。"
-                            ]
+                                "That's not true. I know how hard you worked, \\N[1]. I heard your\nname everywhere I went."
+                            ],
+                            "_original": "そんなことないよ。\\N[1]がたくさん努力したのは、知ってる。\\N[1]の名前は色んなところで聞いていたから。"
                         },
                         {
                             "code": 101,
@@ -2372,15 +2394,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "稀代の天才。彼がいればロセリア教は安泰だ。"
-                            ]
+                                "\"A once-in-a-generation genius. With him around, the Roselia\nFaith's future is secure.\""
+                            ],
+                            "_original": "稀代の天才。彼がいればロセリア教は安泰だ。"
                         },
                         {
                             "code": 101,
@@ -2390,15 +2414,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\N[1]に感謝して、尊敬している人、たくさん見てきたよ。私はとても誇らしかった。"
-                            ]
+                                "I saw so many people who were grateful to you and looked up\nto you, \\N[1]. I was so proud."
+                            ],
+                            "_original": "\\N[1]に感謝して、尊敬している人、たくさん見てきたよ。私はとても誇らしかった。"
                         },
                         {
                             "code": 101,
@@ -2408,15 +2434,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…セラ…"
-                            ]
+                                "...Sera..."
+                            ],
+                            "_original": "…セラ…"
                         },
                         {
                             "code": 101,
@@ -2426,15 +2454,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…それに、嬉しかったです。"
-                            ]
+                                "...And besides, I was happy."
+                            ],
+                            "_original": "…それに、嬉しかったです。"
                         },
                         {
                             "code": 101,
@@ -2444,15 +2474,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "え？"
-                            ]
+                                "Huh?"
+                            ],
+                            "_original": "え？"
                         },
                         {
                             "code": 101,
@@ -2462,15 +2494,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "私のこと、まだ大切に想ってくれてたって。"
-                            ]
+                                "To know you still cared about me."
+                            ],
+                            "_original": "私のこと、まだ大切に想ってくれてたって。"
                         },
                         {
                             "code": 101,
@@ -2480,15 +2514,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…っ！当たり前だよ！俺にとってセラは唯一の家族で…"
-                            ]
+                                "...! Of course I do! You're the only family I have, Sera..."
+                            ],
+                            "_original": "…っ！当たり前だよ！俺にとってセラは唯一の家族で…"
                         },
                         {
                             "code": 101,
@@ -2498,15 +2534,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…俺の…"
-                            ]
+                                "...You're my..."
+                            ],
+                            "_original": "…俺の…"
                         },
                         {
                             "code": 101,
@@ -2516,15 +2554,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "俺の大好きな人だから…！"
-                            ]
+                                "You're the person I love most...!"
+                            ],
+                            "_original": "俺の大好きな人だから…！"
                         },
                         {
                             "code": 101,
@@ -2534,15 +2574,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…っ！うん…ありがとう、私も…"
-                            ]
+                                "...! Mm... Thank you. I..."
+                            ],
+                            "_original": "…っ！うん…ありがとう、私も…"
                         },
                         {
                             "code": 101,
@@ -2552,15 +2594,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "私も\\N[1]が好き。"
-                            ]
+                                "I love you too, \\N[1]."
+                            ],
+                            "_original": "私も\\N[1]が好き。"
                         },
                         {
                             "code": 101,
@@ -2570,15 +2614,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "大好き。"
-                            ]
+                                "I love you so much."
+                            ],
+                            "_original": "大好き。"
                         },
                         {
                             "code": 101,
@@ -2588,15 +2634,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ずっと一緒にいたい。"
-                            ]
+                                "I want to be with you forever."
+                            ],
+                            "_original": "ずっと一緒にいたい。"
                         },
                         {
                             "code": 101,
@@ -2606,15 +2654,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "うん。"
-                            ]
+                                "Yeah."
+                            ],
+                            "_original": "うん。"
                         },
                         {
                             "code": 101,
@@ -2624,15 +2674,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "今度こそ約束守るよ、セラ。"
-                            ]
+                                "This time, I'll keep my promise, Sera."
+                            ],
+                            "_original": "今度こそ約束守るよ、セラ。"
                         },
                         {
                             "code": 101,
@@ -2642,15 +2694,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "うん…！"
-                            ]
+                                "Mm...!"
+                            ],
+                            "_original": "うん…！"
                         },
                         {
                             "code": 0,

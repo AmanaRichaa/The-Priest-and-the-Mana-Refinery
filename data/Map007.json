@@ -1275,8 +1275,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "あの日、届いたのは一通の書面。"
-                            ]
+                                "That day, a single letter arrived."
+                            ],
+                            "_original": "あの日、届いたのは一通の書面。"
                         },
                         {
                             "code": 101,
@@ -1286,15 +1287,17 @@
                                 0,
                                 0,
                                 2,
-                                "信徒"
-                            ]
+                                "Believer"
+                            ],
+                            "_original": "信徒"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "聞いたか？あの話。"
-                            ]
+                                "Did you hear? About that thing?"
+                            ],
+                            "_original": "聞いたか？あの話。"
                         },
                         {
                             "code": 101,
@@ -1304,33 +1307,17 @@
                                 0,
                                 0,
                                 2,
-                                "信徒"
-                            ]
+                                "Believer"
+                            ],
+                            "_original": "信徒"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "聞いた、聞いた。本当に残念…"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                ""
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "…教皇様の名前で通達があった。"
-                            ]
+                                "I heard, I heard. It's such a shame..."
+                            ],
+                            "_original": "聞いた、聞いた。本当に残念…"
                         },
                         {
                             "code": 101,
@@ -1347,8 +1334,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "俺が勇者に選ばれなかったあの日に。"
-                            ]
+                                "...A notice came, issued in the name of His Holiness the\nPope."
+                            ],
+                            "_original": "…教皇様の名前で通達があった。"
                         },
                         {
                             "code": 101,
@@ -1358,15 +1346,16 @@
                                 0,
                                 0,
                                 2,
-                                "信徒"
+                                ""
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "次は絶対に選ばれるって言われてたのにな…"
-                            ]
+                                "On the day I wasn't chosen as the Hero."
+                            ],
+                            "_original": "俺が勇者に選ばれなかったあの日に。"
                         },
                         {
                             "code": 101,
@@ -1376,15 +1365,37 @@
                                 0,
                                 0,
                                 2,
-                                "信徒"
-                            ]
+                                "Believer"
+                            ],
+                            "_original": "信徒"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "これもロセリア様の思し召しなのかしら…"
-                            ]
+                                "And everyone said he'd be chosen next time for sure..."
+                            ],
+                            "_original": "次は絶対に選ばれるって言われてたのにな…"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Believer"
+                            ],
+                            "_original": "信徒"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "Perhaps this, too, is Roselia-sama's will..."
+                            ],
+                            "_original": "これもロセリア様の思し召しなのかしら…"
                         },
                         {
                             "code": 250,
@@ -1413,8 +1424,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "『神父\\N[1]、貴殿に以下の配属を命じる』"
-                            ]
+                                "'Priest \\N[1], you are hereby assigned to the following post.'"
+                            ],
+                            "_original": "『神父\\N[1]、貴殿に以下の配属を命じる』"
                         },
                         {
                             "code": 101,
@@ -1431,15 +1443,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "周囲の期待に答えられなかったのは申し訳なかったけど、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "俺はたった一人を守れればいいから。"
-                            ]
+                                "I'm sorry I couldn't live up to everyone's expectations, but\nall I need is to protect just one person."
+                            ],
+                            "_original": "周囲の期待に答えられなかったのは申し訳なかったけど、\n俺はたった一人を守れればいいから。"
                         },
                         {
                             "code": 101,
@@ -1449,22 +1455,17 @@
                                 0,
                                 0,
                                 2,
-                                "信徒"
-                            ]
+                                "Believer"
+                            ],
+                            "_original": "信徒"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "その通りね、ロセリア様は偉大な方。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "それに、あの施設を任せられるなんて、なんと誉高い。"
-                            ]
+                                "Quite right. Roselia-sama is truly great. Besides, being\nentrusted with that facility is such a great honor."
+                            ],
+                            "_original": "その通りね、ロセリア様は偉大な方。\nそれに、あの施設を任せられるなんて、なんと誉高い。"
                         },
                         {
                             "code": 101,
@@ -1474,22 +1475,17 @@
                                 0,
                                 0,
                                 2,
-                                "信徒"
-                            ]
+                                "Believer"
+                            ],
+                            "_original": "信徒"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "あの施設はロセリア様の威光を示す場所。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "ロセリア様に直接お仕えすると言っても過言はありません。"
-                            ]
+                                "That facility is a place that shows Roselia-sama's glory.\nIt's no exaggeration to say it means serving Roselia-sama\ndirectly."
+                            ],
+                            "_original": "あの施設はロセリア様の威光を示す場所。\nロセリア様に直接お仕えすると言っても過言はありません。"
                         },
                         {
                             "code": 250,
@@ -1518,8 +1514,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "『ロセリア魔力精製所、所長』"
-                            ]
+                                "'Director of the Roselia Mana Refinery.'"
+                            ],
+                            "_original": "『ロセリア魔力精製所、所長』"
                         },
                         {
                             "code": 101,
@@ -1536,15 +1533,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "俺は彼女のために生きていくんだ。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "ずっと彼女と一緒だ。"
-                            ]
+                                "I'll live my life for her. I'll be with her forever."
+                            ],
+                            "_original": "俺は彼女のために生きていくんだ。\nずっと彼女と一緒だ。"
                         },
                         {
                             "code": 101,
@@ -1554,15 +1545,17 @@
                                 0,
                                 0,
                                 2,
-                                "信徒"
-                            ]
+                                "Believer"
+                            ],
+                            "_original": "信徒"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "全てはロセリア様のために。"
-                            ]
+                                "All for Roselia-sama."
+                            ],
+                            "_original": "全てはロセリア様のために。"
                         },
                         {
                             "code": 101,
@@ -1572,33 +1565,17 @@
                                 0,
                                 0,
                                 2,
-                                "信徒"
-                            ]
+                                "Believer"
+                            ],
+                            "_original": "信徒"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "全てはロセリア様のために。"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                ""
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "ーそうだ。"
-                            ]
+                                "All for Roselia-sama."
+                            ],
+                            "_original": "全てはロセリア様のために。"
                         },
                         {
                             "code": 101,
@@ -1615,8 +1592,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…全ては…"
-                            ]
+                                "―That's right."
+                            ],
+                            "_original": "ーそうだ。"
                         },
                         {
                             "code": 101,
@@ -1633,8 +1611,28 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "彼女のために。"
+                                "...All of it..."
+                            ],
+                            "_original": "…全ては…"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                ""
                             ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "...is for her."
+                            ],
+                            "_original": "彼女のために。"
                         },
                         {
                             "code": 205,
@@ -1713,8 +1711,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ここか…"
-                            ]
+                                "So this is it..."
+                            ],
+                            "_original": "ここか…"
                         },
                         {
                             "code": 213,
@@ -1740,8 +1739,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "『ロセリア魔力精製所』"
-                            ]
+                                "'Roselia Mana Refinery'"
+                            ],
+                            "_original": "『ロセリア魔力精製所』"
                         },
                         {
                             "code": 101,
@@ -1758,22 +1758,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "自分が所長を任される事になった施設の名前。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "ロセリア教は、神ロセリア様を信奉する宗教で、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "活動の一環として、特に市民への貢献を第一に活動している。"
-                            ]
+                                "The name of the facility I've been put in charge of as\nDirector. The Roselia Faith is a religion devoted to the god\nRoselia-sama, and as part of its work, it puts contributing\nto the citizens above all else."
+                            ],
+                            "_original": "自分が所長を任される事になった施設の名前。\nロセリア教は、神ロセリア様を信奉する宗教で、\n活動の一環として、特に市民への貢献を第一に活動している。"
                         },
                         {
                             "code": 101,
@@ -1790,8 +1777,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "孤児だった自分もその活動で、こうして今も生きている。"
-                            ]
+                                "I was an orphan myself, and it's thanks to that work that\nI'm still alive today."
+                            ],
+                            "_original": "孤児だった自分もその活動で、こうして今も生きている。"
                         },
                         {
                             "code": 101,
@@ -1808,15 +1796,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "魔力精製所は、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "市民の生活に非常に大きく寄与している施設である。"
-                            ]
+                                "The Mana Refinery is a facility that contributes enormously\nto the lives of the citizens."
+                            ],
+                            "_original": "魔力精製所は、\n市民の生活に非常に大きく寄与している施設である。"
                         },
                         {
                             "code": 101,
@@ -1833,15 +1815,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "この世界はあらゆるものが魔力によって動いている。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "乗り物、灯りなど、生活と魔力は切っても切り離せない。"
-                            ]
+                                "In this world, everything runs on Magic Energy. Vehicles,\nlights... daily life and Magic Energy are inseparable."
+                            ],
+                            "_original": "この世界はあらゆるものが魔力によって動いている。\n乗り物、灯りなど、生活と魔力は切っても切り離せない。"
                         },
                         {
                             "code": 101,
@@ -1858,15 +1834,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "しかし、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "人が生み出す魔力だけでは、必要量を賄うことができない。"
-                            ]
+                                "However, the Magic Energy people produce alone can't cover\nthe amount needed."
+                            ],
+                            "_original": "しかし、\n人が生み出す魔力だけでは、必要量を賄うことができない。"
                         },
                         {
                             "code": 101,
@@ -1883,15 +1853,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "そのため、ロセリア教は、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "この施設を建て、魔力の提供を開始し、市民の生活を豊かにした。"
-                            ]
+                                "That's why the Roselia Faith built this facility, began\nsupplying Magic Energy, and made the citizens' lives richer."
+                            ],
+                            "_original": "そのため、ロセリア教は、\nこの施設を建て、魔力の提供を開始し、市民の生活を豊かにした。"
                         },
                         {
                             "code": 101,
@@ -1908,15 +1872,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "そんな施設の所長を任されることになった。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "ロセリア教の信徒でも優秀な者しか、この施設では働けない。"
-                            ]
+                                "And now I've been made Director of such a facility. Only the\nmost outstanding members of the Roselia Faith are allowed to\nwork here."
+                            ],
+                            "_original": "そんな施設の所長を任されることになった。\nロセリア教の信徒でも優秀な者しか、この施設では働けない。"
                         },
                         {
                             "code": 101,
@@ -1933,8 +1891,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "一体どのような業務なのだろうか…"
-                            ]
+                                "I wonder what kind of work it'll be..."
+                            ],
+                            "_original": "一体どのような業務なのだろうか…"
                         },
                         {
                             "code": 221,
@@ -2038,8 +1997,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ようこそ、お待ちしていました。"
-                            ]
+                                "Welcome. I've been expecting you."
+                            ],
+                            "_original": "ようこそ、お待ちしていました。"
                         },
                         {
                             "code": 213,
@@ -2065,8 +2025,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "……君は？"
-                            ]
+                                "......And you are?"
+                            ],
+                            "_original": "……君は？"
                         },
                         {
                             "code": 231,
@@ -2130,22 +2091,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "はじめまして。神父\\N[1]さん。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "私の名前はセラと言います。"
-                            ]
+                                "Nice to meet you, Priest \\N[1]-san. My name is Sera."
+                            ],
+                            "_original": "はじめまして。神父\\N[1]さん。\n私の名前はセラと言います。"
                         },
                         {
                             "code": 101,
@@ -2155,22 +2111,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "所長になる\\N[1]さんの秘書を任されました。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "どうぞよろしくお願いします。"
-                            ]
+                                "I've been assigned as secretary to you, \\N[1]-san, our new\nDirector. I look forward to working with you."
+                            ],
+                            "_original": "所長になる\\N[1]さんの秘書を任されました。\nどうぞよろしくお願いします。"
                         },
                         {
                             "code": 101,
@@ -2198,8 +2149,9 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
@@ -2216,15 +2168,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "どうかしましたか？"
-                            ]
+                                "Is something wrong?"
+                            ],
+                            "_original": "どうかしましたか？"
                         },
                         {
                             "code": 101,
@@ -2259,15 +2213,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "い、いや、なんでもない。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "こちらこそ、よろしくお願いします。"
-                            ]
+                                "N-No, it's nothing. Likewise, I look forward to working with\nyou."
+                            ],
+                            "_original": "い、いや、なんでもない。\nこちらこそ、よろしくお願いします。"
                         },
                         {
                             "code": 101,
@@ -2284,8 +2232,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "（…なんだ？なぜかじっと見てしまった。）"
-                            ]
+                                "(...What was that? For some reason, I couldn't stop staring\nat her.)"
+                            ],
+                            "_original": "（…なんだ？なぜかじっと見てしまった。）"
                         },
                         {
                             "code": 101,
@@ -2295,8 +2244,9 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
@@ -2313,15 +2263,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…あ、もしかして。"
-                            ]
+                                "...Ah, could it be..."
+                            ],
+                            "_original": "…あ、もしかして。"
                         },
                         {
                             "code": 221,
@@ -2357,15 +2309,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "私に一目惚れしちゃいましたか？♡"
-                            ]
+                                "Did you fall for me at first sight?♡"
+                            ],
+                            "_original": "私に一目惚れしちゃいましたか？♡"
                         },
                         {
                             "code": 121,
@@ -2391,8 +2345,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "なっ…！？"
-                            ]
+                                "Wha...!?"
+                            ],
+                            "_original": "なっ…！？"
                         },
                         {
                             "code": 101,
@@ -2402,22 +2357,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ダメですよ♡こう見えて私…♡"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "淫魔♡ですから…♡"
-                            ]
+                                "You mustn't♡ I may not look it, but I'm...♡ a succubus♡, you\nknow...♡"
+                            ],
+                            "_original": "ダメですよ♡こう見えて私…♡\n淫魔♡ですから…♡"
                         },
                         {
                             "code": 101,
@@ -2427,15 +2377,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "隙を見せたらぁ…♡襲っちゃいますよ？♡"
-                            ]
+                                "If you let your guard dowwn...♡ I'll pounce on you, okay?♡"
+                            ],
+                            "_original": "隙を見せたらぁ…♡襲っちゃいますよ？♡"
                         },
                         {
                             "code": 101,
@@ -2452,8 +2404,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "なっ…！？♡"
-                            ]
+                                "Wha...!?♡"
+                            ],
+                            "_original": "なっ…！？♡"
                         },
                         {
                             "code": 101,
@@ -2463,15 +2416,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "クスクス♡"
-                            ]
+                                "Hehe♡"
+                            ],
+                            "_original": "クスクス♡"
                         },
                         {
                             "code": 221,
@@ -2514,15 +2469,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "冗談はさておき。"
-                            ]
+                                "Jokes aside."
+                            ],
+                            "_original": "冗談はさておき。"
                         },
                         {
                             "code": 101,
@@ -2532,22 +2489,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "これからしっかりサポートしますので、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "改めてよろしくお願いしますね？"
-                            ]
+                                "I'll be giving you my full support from now on, so once\nagain, I look forward to working with you, okay?"
+                            ],
+                            "_original": "これからしっかりサポートしますので、\n改めてよろしくお願いしますね？"
                         },
                         {
                             "code": 101,
@@ -2564,8 +2516,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "あ、ああ…こちらこそ、よろしく。"
-                            ]
+                                "Y-Yeah... Likewise. Nice to work with you."
+                            ],
+                            "_original": "あ、ああ…こちらこそ、よろしく。"
                         },
                         {
                             "code": 221,

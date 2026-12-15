@@ -3,7 +3,7 @@
     {
         "id": 1,
         "atypeId": 1,
-        "description": "[手に弱い]にならない。\n※既にその状態になっている場合は、装備不可。",
+        "description": "Prevents [Weak to Hands]. ※Cannot be equipped if already afflicted.",
         "etypeId": 2,
         "traits": [
             {
@@ -13,7 +13,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "【手】小ガード",
+        "name": "[Hand]Small Guard",
         "note": "",
         "params": [
             0,
@@ -25,12 +25,16 @@
             0,
             0
         ],
-        "price": 0
+        "price": 0,
+        "_original": {
+            "name": "【手】小ガード",
+            "description": "[手に弱い]にならない。\n※既にその状態になっている場合は、装備不可。"
+        }
     },
     {
         "id": 2,
         "atypeId": 1,
-        "description": "[胸に弱い]にならない。\n※既にその状態になっている場合は、装備不可。",
+        "description": "Prevents [Weak to Breasts]. ※Cannot be equipped if already afflicted.",
         "etypeId": 2,
         "traits": [
             {
@@ -40,7 +44,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "【胸】小ガード",
+        "name": "[Chest]Small Guard",
         "note": "",
         "params": [
             0,
@@ -52,12 +56,16 @@
             0,
             0
         ],
-        "price": 0
+        "price": 0,
+        "_original": {
+            "name": "【胸】小ガード",
+            "description": "[胸に弱い]にならない。\n※既にその状態になっている場合は、装備不可。"
+        }
     },
     {
         "id": 3,
         "atypeId": 1,
-        "description": "[足に弱い]にならない。\n※既にその状態になっている場合は、装備不可。",
+        "description": "Prevents [Weak to Feet]. ※Cannot be equipped if already afflicted.",
         "etypeId": 2,
         "traits": [
             {
@@ -67,7 +75,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "【足】小ガード",
+        "name": "[Feet]Small Guard",
         "note": "",
         "params": [
             0,
@@ -79,12 +87,16 @@
             0,
             0
         ],
-        "price": 0
+        "price": 0,
+        "_original": {
+            "name": "【足】小ガード",
+            "description": "[足に弱い]にならない。\n※既にその状態になっている場合は、装備不可。"
+        }
     },
     {
         "id": 4,
         "atypeId": 1,
-        "description": "[尻に弱い]にならない。\n※既にその状態になっている場合は、装備不可。",
+        "description": "Prevents [Weak to Butt]. ※Cannot be equipped if already afflicted.",
         "etypeId": 2,
         "traits": [
             {
@@ -94,7 +106,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "【尻】小ガード",
+        "name": "[Butt]Small Guard",
         "note": "",
         "params": [
             0,
@@ -106,12 +118,16 @@
             0,
             0
         ],
-        "price": 0
+        "price": 0,
+        "_original": {
+            "name": "【尻】小ガード",
+            "description": "[尻に弱い]にならない。\n※既にその状態になっている場合は、装備不可。"
+        }
     },
     {
         "id": 5,
         "atypeId": 1,
-        "description": "[口に弱い]にならない。\n※既にその状態になっている場合は、装備不可。",
+        "description": "Prevents [Weak to Mouth]. ※Cannot be equipped if already afflicted.",
         "etypeId": 2,
         "traits": [
             {
@@ -121,7 +137,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "【口】小ガード",
+        "name": "[Mouth]Small Guard",
         "note": "",
         "params": [
             0,
@@ -133,12 +149,16 @@
             0,
             0
         ],
-        "price": 0
+        "price": 0,
+        "_original": {
+            "name": "【口】小ガード",
+            "description": "[口に弱い]にならない。\n※既にその状態になっている場合は、装備不可。"
+        }
     },
     {
         "id": 6,
         "atypeId": 1,
-        "description": "[キスに弱い]にならない。\n※既にその状態になっている場合は、装備不可。",
+        "description": "Prevents [Weak to Kisses]. ※Cannot be equipped if already afflicted.",
         "etypeId": 2,
         "traits": [
             {
@@ -148,7 +168,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "【キス】小ガード",
+        "name": "[Kiss]Small Guard",
         "note": "",
         "params": [
             0,
@@ -160,12 +180,16 @@
             0,
             0
         ],
-        "price": 0
+        "price": 0,
+        "_original": {
+            "name": "【キス】小ガード",
+            "description": "[キスに弱い]にならない。\n※既にその状態になっている場合は、装備不可。"
+        }
     },
     {
         "id": 7,
         "atypeId": 1,
-        "description": "[手に弱い],[おててに夢中]にならない。\n※既にその状態になっている場合は、装備不可。",
+        "description": "Prevents [Weak to Hands], [Hooked on Handies]. ※Cannot be equipped if already afflicted.",
         "etypeId": 2,
         "traits": [
             {
@@ -180,7 +204,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "【手】中ガード",
+        "name": "[Hand]Medium Guard",
         "note": "",
         "params": [
             0,
@@ -192,12 +216,16 @@
             0,
             0
         ],
-        "price": 0
+        "price": 0,
+        "_original": {
+            "name": "【手】中ガード",
+            "description": "[手に弱い],[おててに夢中]にならない。\n※既にその状態になっている場合は、装備不可。"
+        }
     },
     {
         "id": 8,
         "atypeId": 1,
-        "description": "[胸に弱い],[おっぱい夢中]にならない。\n※既にその状態になっている場合は、装備不可。",
+        "description": "Prevents [Weak to Breasts], [Hooked on Boobies]. ※Cannot be equipped if already afflicted.",
         "etypeId": 2,
         "traits": [
             {
@@ -212,7 +240,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "【胸】中ガード",
+        "name": "[Chest]Medium Guard",
         "note": "",
         "params": [
             0,
@@ -224,12 +252,16 @@
             0,
             0
         ],
-        "price": 0
+        "price": 0,
+        "_original": {
+            "name": "【胸】中ガード",
+            "description": "[胸に弱い],[おっぱい夢中]にならない。\n※既にその状態になっている場合は、装備不可。"
+        }
     },
     {
         "id": 9,
         "atypeId": 1,
-        "description": "[足に弱い],[足に夢中にならない。\n※既にその状態になっている場合は、装備不可。",
+        "description": "Prevents [Weak to Feet], [Hooked on Feet]. ※Cannot be equipped if already afflicted.",
         "etypeId": 2,
         "traits": [
             {
@@ -244,7 +276,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "【足】中ガード",
+        "name": "[Feet]Medium Guard",
         "note": "",
         "params": [
             0,
@@ -256,12 +288,16 @@
             0,
             0
         ],
-        "price": 0
+        "price": 0,
+        "_original": {
+            "name": "【足】中ガード",
+            "description": "[足に弱い],[足に夢中にならない。\n※既にその状態になっている場合は、装備不可。"
+        }
     },
     {
         "id": 10,
         "atypeId": 1,
-        "description": "[尻に弱い],[おしりに夢中]にならない。\n※既にその状態になっている場合は、装備不可。",
+        "description": "Prevents [Weak to Butt], [Hooked on Booty]. ※Cannot be equipped if already afflicted.",
         "etypeId": 2,
         "traits": [
             {
@@ -276,7 +312,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "【尻】中ガード",
+        "name": "[Butt]Medium Guard",
         "note": "",
         "params": [
             0,
@@ -288,12 +324,16 @@
             0,
             0
         ],
-        "price": 0
+        "price": 0,
+        "_original": {
+            "name": "【尻】中ガード",
+            "description": "[尻に弱い],[おしりに夢中]にならない。\n※既にその状態になっている場合は、装備不可。"
+        }
     },
     {
         "id": 11,
         "atypeId": 1,
-        "description": "[口に弱い],[口に夢中]にならない。\n※既にその状態になっている場合は、装備不可。",
+        "description": "Prevents [Weak to Mouth], [Hooked on Mouth]. ※Cannot be equipped if already afflicted.",
         "etypeId": 2,
         "traits": [
             {
@@ -308,7 +348,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "【口】中ガード",
+        "name": "[Mouth]Medium Guard",
         "note": "",
         "params": [
             0,
@@ -320,12 +360,16 @@
             0,
             0
         ],
-        "price": 0
+        "price": 0,
+        "_original": {
+            "name": "【口】中ガード",
+            "description": "[口に弱い],[口に夢中]にならない。\n※既にその状態になっている場合は、装備不可。"
+        }
     },
     {
         "id": 12,
         "atypeId": 1,
-        "description": "[キスに弱い],[キスに夢中]にならない。\n※既にその状態になっている場合は、装備不可。",
+        "description": "Prevents [Weak to Kisses], [Hooked on Kisses]. ※Cannot be equipped if already afflicted.",
         "etypeId": 2,
         "traits": [
             {
@@ -340,7 +384,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "移動式隔壁【キス】中ガード",
+        "name": "Mobile Barrier[Kiss]Medium Guard",
         "note": "",
         "params": [
             0,
@@ -352,12 +396,16 @@
             0,
             0
         ],
-        "price": 0
+        "price": 0,
+        "_original": {
+            "name": "移動式隔壁【キス】中ガード",
+            "description": "[キスに弱い],[キスに夢中]にならない。\n※既にその状態になっている場合は、装備不可。"
+        }
     },
     {
         "id": 13,
         "atypeId": 1,
-        "description": "[手に弱い],[おててに夢中],[おてて依存♡]にならない。\n",
+        "description": "Prevents [Weak to Hands], [Hooked on Handies], [Handies Addict♡].",
         "etypeId": 2,
         "traits": [
             {
@@ -377,7 +425,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "移動式隔壁-手-",
+        "name": "Mobile Barrier -Hand-",
         "note": "",
         "params": [
             0,
@@ -389,12 +437,16 @@
             0,
             0
         ],
-        "price": 150
+        "price": 150,
+        "_original": {
+            "name": "移動式隔壁-手-",
+            "description": "[手に弱い],[おててに夢中],[おてて依存♡]にならない。\n"
+        }
     },
     {
         "id": 14,
         "atypeId": 1,
-        "description": "[胸に弱い],[おっぱい夢中],[おっぱい依存♡]にならない。\n",
+        "description": "Prevents [Weak to Breasts], [Hooked on Boobies], [Boobies Addict♡].",
         "etypeId": 2,
         "traits": [
             {
@@ -414,7 +466,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "移動式隔壁-胸-",
+        "name": "Mobile Barrier -Chest-",
         "note": "",
         "params": [
             0,
@@ -426,12 +478,16 @@
             0,
             0
         ],
-        "price": 150
+        "price": 150,
+        "_original": {
+            "name": "移動式隔壁-胸-",
+            "description": "[胸に弱い],[おっぱい夢中],[おっぱい依存♡]にならない。\n"
+        }
     },
     {
         "id": 15,
         "atypeId": 1,
-        "description": "[足に弱い],[足に夢中],[あんよ依存♡]にならない。\n",
+        "description": "Prevents [Weak to Feet], [Hooked on Feet], [Footsies Addict♡].",
         "etypeId": 2,
         "traits": [
             {
@@ -451,7 +507,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "移動式隔壁-足-",
+        "name": "Mobile Barrier -Feet-",
         "note": "",
         "params": [
             0,
@@ -463,12 +519,16 @@
             0,
             0
         ],
-        "price": 150
+        "price": 150,
+        "_original": {
+            "name": "移動式隔壁-足-",
+            "description": "[足に弱い],[足に夢中],[あんよ依存♡]にならない。\n"
+        }
     },
     {
         "id": 16,
         "atypeId": 1,
-        "description": "[尻に弱い],[おしりに夢中],[おしり依存♡]にならない。\n",
+        "description": "Prevents [Weak to Butt], [Hooked on Booty], [Booty Addict♡].",
         "etypeId": 2,
         "traits": [
             {
@@ -488,7 +548,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "移動式隔壁-尻-",
+        "name": "Mobile Barrier -Butt-",
         "note": "",
         "params": [
             0,
@@ -500,12 +560,16 @@
             0,
             0
         ],
-        "price": 150
+        "price": 150,
+        "_original": {
+            "name": "移動式隔壁-尻-",
+            "description": "[尻に弱い],[おしりに夢中],[おしり依存♡]にならない。\n"
+        }
     },
     {
         "id": 17,
         "atypeId": 1,
-        "description": "[口に弱い],[口に夢中],[口依存♡]にならない。\n",
+        "description": "Prevents [Weak to Mouth], [Hooked on Mouth], [Mouth Addict♡].",
         "etypeId": 2,
         "traits": [
             {
@@ -525,7 +589,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "移動式隔壁-口-",
+        "name": "Mobile Barrier -Mouth-",
         "note": "",
         "params": [
             0,
@@ -537,12 +601,16 @@
             0,
             0
         ],
-        "price": 150
+        "price": 150,
+        "_original": {
+            "name": "移動式隔壁-口-",
+            "description": "[口に弱い],[口に夢中],[口依存♡]にならない。\n"
+        }
     },
     {
         "id": 18,
         "atypeId": 1,
-        "description": "[キスに弱い],[キスに夢中],[キス依存♡]にならない。\n",
+        "description": "Prevents [Weak to Kisses], [Hooked on Kisses], [Kiss Addict♡].",
         "etypeId": 2,
         "traits": [
             {
@@ -562,7 +630,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "移動式隔壁-キス-",
+        "name": "Mobile Barrier -Kiss-",
         "note": "",
         "params": [
             0,
@@ -574,12 +642,16 @@
             0,
             0
         ],
-        "price": 150
+        "price": 150,
+        "_original": {
+            "name": "移動式隔壁-キス-",
+            "description": "[キスに弱い],[キスに夢中],[キス依存♡]にならない。\n"
+        }
     },
     {
         "id": 19,
         "atypeId": 1,
-        "description": "最大HPが上がる。",
+        "description": "Increases Max HP.",
         "etypeId": 5,
         "traits": [
             {
@@ -589,7 +661,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "体力の水晶Ⅰ",
+        "name": "Vitality Crystal I",
         "note": "",
         "params": [
             60,
@@ -601,12 +673,16 @@
             0,
             0
         ],
-        "price": 8
+        "price": 8,
+        "_original": {
+            "name": "体力の水晶Ⅰ",
+            "description": "最大HPが上がる。"
+        }
     },
     {
         "id": 20,
         "atypeId": 1,
-        "description": "最大HPが上がる。",
+        "description": "Increases Max HP.",
         "etypeId": 5,
         "traits": [
             {
@@ -616,7 +692,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "体力の水晶Ⅱ",
+        "name": "Vitality Crystal II",
         "note": "",
         "params": [
             100,
@@ -628,12 +704,16 @@
             0,
             0
         ],
-        "price": 20
+        "price": 20,
+        "_original": {
+            "name": "体力の水晶Ⅱ",
+            "description": "最大HPが上がる。"
+        }
     },
     {
         "id": 21,
         "atypeId": 1,
-        "description": "最大HPが上がる。",
+        "description": "Increases Max HP.",
         "etypeId": 5,
         "traits": [
             {
@@ -643,7 +723,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "体力の水晶Ⅲ",
+        "name": "Vitality Crystal III",
         "note": "",
         "params": [
             140,
@@ -655,12 +735,16 @@
             0,
             0
         ],
-        "price": 40
+        "price": 40,
+        "_original": {
+            "name": "体力の水晶Ⅲ",
+            "description": "最大HPが上がる。"
+        }
     },
     {
         "id": 22,
         "atypeId": 1,
-        "description": "最大HPが上がる。",
+        "description": "Increases Max HP.",
         "etypeId": 5,
         "traits": [
             {
@@ -670,7 +754,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "体力の水晶Ⅳ",
+        "name": "Vitality Crystal IV",
         "note": "",
         "params": [
             180,
@@ -682,12 +766,16 @@
             0,
             0
         ],
-        "price": 80
+        "price": 80,
+        "_original": {
+            "name": "体力の水晶Ⅳ",
+            "description": "最大HPが上がる。"
+        }
     },
     {
         "id": 23,
         "atypeId": 1,
-        "description": "最大HPが上がる。",
+        "description": "Increases Max HP.",
         "etypeId": 5,
         "traits": [
             {
@@ -697,7 +785,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "体力の水晶Ⅴ",
+        "name": "Vitality Crystal V",
         "note": "",
         "params": [
             230,
@@ -709,12 +797,16 @@
             0,
             0
         ],
-        "price": 150
+        "price": 150,
+        "_original": {
+            "name": "体力の水晶Ⅴ",
+            "description": "最大HPが上がる。"
+        }
     },
     {
         "id": 24,
         "atypeId": 1,
-        "description": "最大WPが上がる。",
+        "description": "Increases Max WP.",
         "etypeId": 5,
         "traits": [
             {
@@ -724,7 +816,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "理性の水晶Ⅰ",
+        "name": "Reason Crystal I",
         "note": "",
         "params": [
             0,
@@ -736,12 +828,16 @@
             0,
             0
         ],
-        "price": 8
+        "price": 8,
+        "_original": {
+            "name": "理性の水晶Ⅰ",
+            "description": "最大WPが上がる。"
+        }
     },
     {
         "id": 25,
         "atypeId": 1,
-        "description": "最大WPが上がる。",
+        "description": "Increases Max WP.",
         "etypeId": 5,
         "traits": [
             {
@@ -751,7 +847,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "理性の水晶Ⅱ",
+        "name": "Reason Crystal II",
         "note": "",
         "params": [
             0,
@@ -763,12 +859,16 @@
             0,
             0
         ],
-        "price": 20
+        "price": 20,
+        "_original": {
+            "name": "理性の水晶Ⅱ",
+            "description": "最大WPが上がる。"
+        }
     },
     {
         "id": 26,
         "atypeId": 1,
-        "description": "最大WPが上がる。",
+        "description": "Increases Max WP.",
         "etypeId": 5,
         "traits": [
             {
@@ -778,7 +878,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "理性の水晶Ⅲ",
+        "name": "Reason Crystal III",
         "note": "",
         "params": [
             0,
@@ -790,12 +890,16 @@
             0,
             0
         ],
-        "price": 40
+        "price": 40,
+        "_original": {
+            "name": "理性の水晶Ⅲ",
+            "description": "最大WPが上がる。"
+        }
     },
     {
         "id": 27,
         "atypeId": 1,
-        "description": "最大WPが上がる。",
+        "description": "Increases Max WP.",
         "etypeId": 5,
         "traits": [
             {
@@ -805,7 +909,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "理性の水晶Ⅳ",
+        "name": "Reason Crystal IV",
         "note": "",
         "params": [
             0,
@@ -817,12 +921,16 @@
             0,
             0
         ],
-        "price": 80
+        "price": 80,
+        "_original": {
+            "name": "理性の水晶Ⅳ",
+            "description": "最大WPが上がる。"
+        }
     },
     {
         "id": 28,
         "atypeId": 1,
-        "description": "最大WPが上がる。",
+        "description": "Increases Max WP.",
         "etypeId": 5,
         "traits": [
             {
@@ -832,7 +940,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "理性の水晶Ⅴ",
+        "name": "Reason Crystal V",
         "note": "",
         "params": [
             0,
@@ -844,7 +952,11 @@
             0,
             0
         ],
-        "price": 150
+        "price": 150,
+        "_original": {
+            "name": "理性の水晶Ⅴ",
+            "description": "最大WPが上がる。"
+        }
     },
     {
         "id": 29,
@@ -859,7 +971,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "α防御",
+        "name": "α Defense",
         "note": "",
         "params": [
             0,
@@ -871,7 +983,10 @@
             0,
             0
         ],
-        "price": 0
+        "price": 0,
+        "_original": {
+            "name": "α防御"
+        }
     },
     {
         "id": 30,
@@ -886,7 +1001,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "β防御",
+        "name": "β Defense",
         "note": "",
         "params": [
             0,
@@ -898,7 +1013,10 @@
             0,
             0
         ],
-        "price": 0
+        "price": 0,
+        "_original": {
+            "name": "β防御"
+        }
     },
     {
         "id": 31,
@@ -913,7 +1031,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "γ防御",
+        "name": "γ Defense",
         "note": "",
         "params": [
             0,
@@ -925,7 +1043,10 @@
             0,
             0
         ],
-        "price": 0
+        "price": 0,
+        "_original": {
+            "name": "γ防御"
+        }
     },
     {
         "id": 32,
@@ -940,7 +1061,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "δ防御",
+        "name": "δ Defense",
         "note": "",
         "params": [
             0,
@@ -952,7 +1073,10 @@
             0,
             0
         ],
-        "price": 0
+        "price": 0,
+        "_original": {
+            "name": "δ防御"
+        }
     },
     {
         "id": 33,
@@ -967,7 +1091,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "ε防御",
+        "name": "ε Defense",
         "note": "",
         "params": [
             0,
@@ -979,7 +1103,10 @@
             0,
             0
         ],
-        "price": 0
+        "price": 0,
+        "_original": {
+            "name": "ε防御"
+        }
     },
     {
         "id": 34,
@@ -994,7 +1121,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "α魔法防御",
+        "name": "α Magic Defense",
         "note": "",
         "params": [
             0,
@@ -1006,7 +1133,10 @@
             0,
             0
         ],
-        "price": 0
+        "price": 0,
+        "_original": {
+            "name": "α魔法防御"
+        }
     },
     {
         "id": 35,
@@ -1021,7 +1151,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "β魔法防御",
+        "name": "β Magic Defense",
         "note": "",
         "params": [
             0,
@@ -1033,7 +1163,10 @@
             0,
             0
         ],
-        "price": 0
+        "price": 0,
+        "_original": {
+            "name": "β魔法防御"
+        }
     },
     {
         "id": 36,
@@ -1048,7 +1181,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "γ魔法防御",
+        "name": "γ Magic Defense",
         "note": "",
         "params": [
             0,
@@ -1060,7 +1193,10 @@
             0,
             0
         ],
-        "price": 0
+        "price": 0,
+        "_original": {
+            "name": "γ魔法防御"
+        }
     },
     {
         "id": 37,
@@ -1075,7 +1211,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "δ魔法防御",
+        "name": "δ Magic Defense",
         "note": "",
         "params": [
             0,
@@ -1087,7 +1223,10 @@
             0,
             0
         ],
-        "price": 0
+        "price": 0,
+        "_original": {
+            "name": "δ魔法防御"
+        }
     },
     {
         "id": 38,
@@ -1102,7 +1241,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "ε魔法防御",
+        "name": "ε Magic Defense",
         "note": "",
         "params": [
             0,
@@ -1114,7 +1253,10 @@
             0,
             0
         ],
-        "price": 0
+        "price": 0,
+        "_original": {
+            "name": "ε魔法防御"
+        }
     },
     {
         "id": 39,
@@ -1291,7 +1433,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "最強防具",
+        "name": "Ultimate Armor",
         "note": "",
         "params": [
             9999,
@@ -1303,7 +1445,10 @@
             0,
             0
         ],
-        "price": 0
+        "price": 0,
+        "_original": {
+            "name": "最強防具"
+        }
     },
     {
         "id": 46,
@@ -1443,11 +1588,11 @@
     {
         "id": 51,
         "atypeId": 1,
-        "description": "セルルと被り物。\nかわいい見た目のわりに、防御性能も高い。",
+        "description": "Selulu's headgear. Despite its cute look, it offers high defense.",
         "etypeId": 4,
         "traits": [],
         "iconIndex": 0,
-        "name": "アザラシの被り物",
+        "name": "Seal Hood",
         "note": "",
         "params": [
             10,
@@ -1459,12 +1604,16 @@
             0,
             0
         ],
-        "price": 0
+        "price": 0,
+        "_original": {
+            "name": "アザラシの被り物",
+            "description": "セルルと被り物。\nかわいい見た目のわりに、防御性能も高い。"
+        }
     },
     {
         "id": 52,
         "atypeId": 1,
-        "description": "セラの精製残滓\n経験値獲得量UP",
+        "description": "Sera's Refining Residue. EXP gain UP.",
         "etypeId": 3,
         "traits": [
             {
@@ -1479,7 +1628,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "イルカのキャップ",
+        "name": "Dolphin Cap",
         "note": "",
         "params": [
             80,
@@ -1491,16 +1640,20 @@
             0,
             0
         ],
-        "price": 0
+        "price": 0,
+        "_original": {
+            "name": "イルカのキャップ",
+            "description": "セラの精製残滓\n経験値獲得量UP"
+        }
     },
     {
         "id": 53,
         "atypeId": 1,
-        "description": "マイの精製残滓\nマイとお揃いの髪留め。いつでも視線を感じるようになる。",
+        "description": "Mai's Refining Residue. A hair clip matching Mai's. You'll feel eyes on you at all times.",
         "etypeId": 3,
         "traits": [],
         "iconIndex": 0,
-        "name": "キノコの髪留め",
+        "name": "Mushroom Hairclip",
         "note": "",
         "params": [
             200,
@@ -1512,12 +1665,16 @@
             0,
             0
         ],
-        "price": 0
+        "price": 0,
+        "_original": {
+            "name": "キノコの髪留め",
+            "description": "マイの精製残滓\nマイとお揃いの髪留め。いつでも視線を感じるようになる。"
+        }
     },
     {
         "id": 54,
         "atypeId": 1,
-        "description": "ルージュの精製残滓\n心を盗むことはできないが、身軽になる",
+        "description": "Rouge's Refining Residue. It can't steal hearts, but it makes you light on your feet.",
         "etypeId": 4,
         "traits": [
             {
@@ -1527,7 +1684,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "怪盗服",
+        "name": "Phantom Thief Outfit",
         "note": "<srpgMovePlus:2>",
         "params": [
             0,
@@ -1539,7 +1696,11 @@
             0,
             0
         ],
-        "price": 0
+        "price": 0,
+        "_original": {
+            "name": "怪盗服",
+            "description": "ルージュの精製残滓\n心を盗むことはできないが、身軽になる"
+        }
     },
     {
         "id": 55,
@@ -1554,7 +1715,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "香る包帯",
+        "name": "Fragrant Bandages",
         "note": "",
         "params": [
             180,
@@ -1566,12 +1727,15 @@
             0,
             0
         ],
-        "price": 0
+        "price": 0,
+        "_original": {
+            "name": "香る包帯"
+        }
     },
     {
         "id": 56,
         "atypeId": 1,
-        "description": "カロアの精製残滓\n防音性能はありません。",
+        "description": "Kaloa's Refining Residue. Offers no soundproofing.",
         "etypeId": 3,
         "traits": [
             {
@@ -1581,7 +1745,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "耳バン",
+        "name": "Ear Band",
         "note": "",
         "params": [
             0,
@@ -1593,12 +1757,16 @@
             0,
             0
         ],
-        "price": 0
+        "price": 0,
+        "_original": {
+            "name": "耳バン",
+            "description": "カロアの精製残滓\n防音性能はありません。"
+        }
     },
     {
         "id": 57,
         "atypeId": 1,
-        "description": "マリィの精製残滓\n従業員が一度は来たことがあるロセリア教会の修道服",
+        "description": "Marie's Refining Residue. A nun's habit from the Roselia Church every employee has visited at least\nonce.",
         "etypeId": 4,
         "traits": [
             {
@@ -1608,7 +1776,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "教会の修道服",
+        "name": "Church Habit",
         "note": "",
         "params": [
             150,
@@ -1620,12 +1788,16 @@
             0,
             0
         ],
-        "price": 0
+        "price": 0,
+        "_original": {
+            "name": "教会の修道服",
+            "description": "マリィの精製残滓\n従業員が一度は来たことがあるロセリア教会の修道服"
+        }
     },
     {
         "id": 58,
         "atypeId": 1,
-        "description": "ヒナの精製残滓\nいつでも忘れることができない恋",
+        "description": "Hina's Refining Residue. A love you can never forget.",
         "etypeId": 4,
         "traits": [
             {
@@ -1635,7 +1807,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "恋の糸",
+        "name": "Thread of Love",
         "note": "",
         "params": [
             240,
@@ -1647,12 +1819,16 @@
             0,
             0
         ],
-        "price": 0
+        "price": 0,
+        "_original": {
+            "name": "恋の糸",
+            "description": "ヒナの精製残滓\nいつでも忘れることができない恋"
+        }
     },
     {
         "id": 59,
         "atypeId": 1,
-        "description": "アリスの精製残滓\nかわいいリボン。",
+        "description": "Alice's Refining Residue. A cute ribbon.",
         "etypeId": 3,
         "traits": [
             {
@@ -1662,7 +1838,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "アリスのリボン",
+        "name": "Alice's Ribbon",
         "note": "",
         "params": [
             240,
@@ -1674,12 +1850,16 @@
             0,
             0
         ],
-        "price": 0
+        "price": 0,
+        "_original": {
+            "name": "アリスのリボン",
+            "description": "アリスの精製残滓\nかわいいリボン。"
+        }
     },
     {
         "id": 60,
         "atypeId": 1,
-        "description": "シャーロットの精製残滓\n身にまとうと良い香りがする",
+        "description": "Charlotte's Refining Residue. Smells lovely when worn.",
         "etypeId": 4,
         "traits": [
             {
@@ -1689,7 +1869,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "九尾の衣",
+        "name": "Nine-Tailed Robe",
         "note": "",
         "params": [
             300,
@@ -1701,12 +1881,16 @@
             0,
             0
         ],
-        "price": 0
+        "price": 0,
+        "_original": {
+            "name": "九尾の衣",
+            "description": "シャーロットの精製残滓\n身にまとうと良い香りがする"
+        }
     },
     {
         "id": 61,
         "atypeId": 1,
-        "description": "シャーロットの精製残滓\n目に見えないほど透明なベール",
+        "description": "Cattleya's Refining Residue. A veil so sheer it's practically invisible.",
         "etypeId": 3,
         "traits": [
             {
@@ -1716,7 +1900,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "純白のベール",
+        "name": "Pure White Veil",
         "note": "",
         "params": [
             275,
@@ -1728,7 +1912,11 @@
             0,
             0
         ],
-        "price": 0
+        "price": 0,
+        "_original": {
+            "name": "純白のベール",
+            "description": "シャーロットの精製残滓\n目に見えないほど透明なベール"
+        }
     },
     {
         "id": 62,
@@ -5496,7 +5684,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "-----鎧系",
+        "name": "-----Armor",
         "note": "",
         "params": [
             0,
@@ -5508,12 +5696,15 @@
             0,
             0
         ],
-        "price": 100
+        "price": 100,
+        "_original": {
+            "name": "-----鎧系"
+        }
     },
     {
         "id": 202,
         "atypeId": 1,
-        "description": "【一般装備】通気性の高い布の服。",
+        "description": "[General Gear]Breathable cloth clothing.",
         "etypeId": 4,
         "traits": [
             {
@@ -5523,7 +5714,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "布の服",
+        "name": "Cloth Clothes",
         "note": "",
         "params": [
             0,
@@ -5535,12 +5726,16 @@
             0,
             0
         ],
-        "price": 100
+        "price": 100,
+        "_original": {
+            "name": "布の服",
+            "description": "【一般装備】通気性の高い布の服。"
+        }
     },
     {
         "id": 203,
         "atypeId": 1,
-        "description": "【一般装備】なめし皮で作られたベスト。",
+        "description": "[General Gear]A vest made of tanned leather.",
         "etypeId": 4,
         "traits": [
             {
@@ -5550,7 +5745,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "レザーベスト",
+        "name": "Leather Vest",
         "note": "",
         "params": [
             0,
@@ -5562,12 +5757,16 @@
             0,
             0
         ],
-        "price": 200
+        "price": 200,
+        "_original": {
+            "name": "レザーベスト",
+            "description": "【一般装備】なめし皮で作られたベスト。"
+        }
     },
     {
         "id": 204,
         "atypeId": 1,
-        "description": "【一般装備】過酷な旅にも耐えられる丈夫な服。",
+        "description": "[General Gear]Sturdy clothing that can endure grueling journeys.",
         "etypeId": 4,
         "traits": [
             {
@@ -5577,7 +5776,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "冒険者の服",
+        "name": "Adventurer's Clothes",
         "note": "",
         "params": [
             0,
@@ -5589,12 +5788,16 @@
             0,
             0
         ],
-        "price": 550
+        "price": 550,
+        "_original": {
+            "name": "冒険者の服",
+            "description": "【一般装備】過酷な旅にも耐えられる丈夫な服。"
+        }
     },
     {
         "id": 205,
         "atypeId": 1,
-        "description": "【一般装備】にかわで固めた硬皮のベスト。",
+        "description": "[General Gear]A vest of hard leather stiffened with glue.",
         "etypeId": 4,
         "traits": [
             {
@@ -5604,7 +5807,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "ハードレザー",
+        "name": "Hard Leather",
         "note": "",
         "params": [
             0,
@@ -5616,12 +5819,16 @@
             0,
             0
         ],
-        "price": 980
+        "price": 980,
+        "_original": {
+            "name": "ハードレザー",
+            "description": "【一般装備】にかわで固めた硬皮のベスト。"
+        }
     },
     {
         "id": 206,
         "atypeId": 1,
-        "description": "【一般装備】鋼板で補強したなめし皮製の服。",
+        "description": "[General Gear]Tanned leather clothing reinforced with steel plates.",
         "etypeId": 4,
         "traits": [
             {
@@ -5631,7 +5838,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "ブリガンダイン",
+        "name": "Brigandine",
         "note": "",
         "params": [
             0,
@@ -5643,7 +5850,11 @@
             0,
             0
         ],
-        "price": 1560
+        "price": 1560,
+        "_original": {
+            "name": "ブリガンダイン",
+            "description": "【一般装備】鋼板で補強したなめし皮製の服。"
+        }
     },
     {
         "id": 207,
@@ -5675,7 +5886,7 @@
     {
         "id": 208,
         "atypeId": 3,
-        "description": "【軽装備】丈夫な布で作られた鎧。",
+        "description": "[Light Gear]Armor made of sturdy cloth.",
         "etypeId": 4,
         "traits": [
             {
@@ -5685,7 +5896,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "クロースアーマー",
+        "name": "Cloth Armor",
         "note": "",
         "params": [
             0,
@@ -5697,12 +5908,16 @@
             0,
             0
         ],
-        "price": 260
+        "price": 260,
+        "_original": {
+            "name": "クロースアーマー",
+            "description": "【軽装備】丈夫な布で作られた鎧。"
+        }
     },
     {
         "id": 209,
         "atypeId": 3,
-        "description": "【軽装備】なめし皮を重ねて組んだ鎧。",
+        "description": "[Light Gear]Armor assembled from layered tanned leather.",
         "etypeId": 4,
         "traits": [
             {
@@ -5712,7 +5927,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "レザーアーマー",
+        "name": "Leather Armor",
         "note": "",
         "params": [
             0,
@@ -5724,12 +5939,16 @@
             0,
             0
         ],
-        "price": 550
+        "price": 550,
+        "_original": {
+            "name": "レザーアーマー",
+            "description": "【軽装備】なめし皮を重ねて組んだ鎧。"
+        }
     },
     {
         "id": 210,
         "atypeId": 3,
-        "description": "【軽装備】青銅製の胸当て。",
+        "description": "[Light Gear]A bronze breastplate.",
         "etypeId": 4,
         "traits": [
             {
@@ -5739,7 +5958,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "ブロンズブレスト",
+        "name": "Bronze Breastplate",
         "note": "",
         "params": [
             0,
@@ -5751,12 +5970,16 @@
             0,
             0
         ],
-        "price": 840
+        "price": 840,
+        "_original": {
+            "name": "ブロンズブレスト",
+            "description": "【軽装備】青銅製の胸当て。"
+        }
     },
     {
         "id": 211,
         "atypeId": 3,
-        "description": "【軽装備】鋼鉄製の胸当て。",
+        "description": "[Light Gear]A steel breastplate.",
         "etypeId": 4,
         "traits": [
             {
@@ -5766,7 +5989,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "アイアンブレスト",
+        "name": "Iron Breastplate",
         "note": "",
         "params": [
             0,
@@ -5778,12 +6001,16 @@
             0,
             0
         ],
-        "price": 1280
+        "price": 1280,
+        "_original": {
+            "name": "アイアンブレスト",
+            "description": "【軽装備】鋼鉄製の胸当て。"
+        }
     },
     {
         "id": 212,
         "atypeId": 3,
-        "description": "【軽装備】ミスリルで作られた胸当て。",
+        "description": "[Light Gear]A breastplate made of mithril.",
         "etypeId": 4,
         "traits": [
             {
@@ -5793,7 +6020,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "ミスリルブレスト",
+        "name": "Mithril Breastplate",
         "note": "",
         "params": [
             0,
@@ -5805,12 +6032,16 @@
             0,
             0
         ],
-        "price": 2800
+        "price": 2800,
+        "_original": {
+            "name": "ミスリルブレスト",
+            "description": "【軽装備】ミスリルで作られた胸当て。"
+        }
     },
     {
         "id": 213,
         "atypeId": 3,
-        "description": "【軽装備】ドラゴンの鱗作られた胸当て。",
+        "description": "[Light Gear]A breastplate made of dragon scales.",
         "etypeId": 4,
         "traits": [
             {
@@ -5820,7 +6051,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "ドラゴンブレスト",
+        "name": "Dragon Breastplate",
         "note": "",
         "params": [
             0,
@@ -5832,7 +6063,11 @@
             0,
             0
         ],
-        "price": 4680
+        "price": 4680,
+        "_original": {
+            "name": "ドラゴンブレスト",
+            "description": "【軽装備】ドラゴンの鱗作られた胸当て。"
+        }
     },
     {
         "id": 214,
@@ -5864,7 +6099,7 @@
     {
         "id": 215,
         "atypeId": 4,
-        "description": "【重装備】青銅製の鎧。",
+        "description": "[Heavy Gear]Bronze armor.",
         "etypeId": 4,
         "traits": [
             {
@@ -5874,7 +6109,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "ブロンズアーマー",
+        "name": "Bronze Armor",
         "note": "",
         "params": [
             0,
@@ -5886,12 +6121,16 @@
             0,
             0
         ],
-        "price": 680
+        "price": 680,
+        "_original": {
+            "name": "ブロンズアーマー",
+            "description": "【重装備】青銅製の鎧。"
+        }
     },
     {
         "id": 216,
         "atypeId": 4,
-        "description": "【重装備】鋼鉄製の鎧。",
+        "description": "[Heavy Gear]Steel armor.",
         "etypeId": 4,
         "traits": [
             {
@@ -5901,7 +6140,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "アイアンアーマー",
+        "name": "Iron Armor",
         "note": "",
         "params": [
             0,
@@ -5913,12 +6152,16 @@
             0,
             0
         ],
-        "price": 1480
+        "price": 1480,
+        "_original": {
+            "name": "アイアンアーマー",
+            "description": "【重装備】鋼鉄製の鎧。"
+        }
     },
     {
         "id": 217,
         "atypeId": 4,
-        "description": "【重装備】ミスリルで作られた鎧。",
+        "description": "[Heavy Gear]Armor made of mithril.",
         "etypeId": 4,
         "traits": [
             {
@@ -5928,7 +6171,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "ミスリルアーマー",
+        "name": "Mithril Armor",
         "note": "",
         "params": [
             0,
@@ -5940,12 +6183,16 @@
             0,
             0
         ],
-        "price": 3250
+        "price": 3250,
+        "_original": {
+            "name": "ミスリルアーマー",
+            "description": "【重装備】ミスリルで作られた鎧。"
+        }
     },
     {
         "id": 218,
         "atypeId": 4,
-        "description": "【重装備】ドラゴンの鱗で作られた鎧。",
+        "description": "[Heavy Gear]Armor made of dragon scales.",
         "etypeId": 4,
         "traits": [
             {
@@ -5955,7 +6202,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "ドラゴンアーマー",
+        "name": "Dragon Armor",
         "note": "",
         "params": [
             0,
@@ -5967,7 +6214,11 @@
             0,
             0
         ],
-        "price": 5260
+        "price": 5260,
+        "_original": {
+            "name": "ドラゴンアーマー",
+            "description": "【重装備】ドラゴンの鱗で作られた鎧。"
+        }
     },
     {
         "id": 219,
@@ -5999,7 +6250,7 @@
     {
         "id": 220,
         "atypeId": 2,
-        "description": "【魔法装備】広く普及している一般的なローブ。",
+        "description": "[Magic Gear]A common, widely used robe.",
         "etypeId": 4,
         "traits": [
             {
@@ -6009,7 +6260,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "木綿のローブ",
+        "name": "Cotton Robe",
         "note": "",
         "params": [
             0,
@@ -6021,12 +6272,16 @@
             0,
             0
         ],
-        "price": 150
+        "price": 150,
+        "_original": {
+            "name": "木綿のローブ",
+            "description": "【魔法装備】広く普及している一般的なローブ。"
+        }
     },
     {
         "id": 221,
         "atypeId": 2,
-        "description": "【魔法装備】絹で作られた上質なマント。",
+        "description": "[Magic Gear]A fine cloak made of silk.",
         "etypeId": 4,
         "traits": [
             {
@@ -6036,7 +6291,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "絹のマント",
+        "name": "Silk Mantle",
         "note": "",
         "params": [
             0,
@@ -6048,12 +6303,16 @@
             0,
             0
         ],
-        "price": 560
+        "price": 560,
+        "_original": {
+            "name": "絹のマント",
+            "description": "【魔法装備】絹で作られた上質なマント。"
+        }
     },
     {
         "id": 222,
         "atypeId": 2,
-        "description": "【魔法装備】ルーン文字が刻まれたローブ。",
+        "description": "[Magic Gear]A robe engraved with runes.",
         "etypeId": 4,
         "traits": [
             {
@@ -6063,7 +6322,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "術士のローブ",
+        "name": "Sorcerer's Robe",
         "note": "",
         "params": [
             0,
@@ -6075,12 +6334,16 @@
             0,
             0
         ],
-        "price": 1220
+        "price": 1220,
+        "_original": {
+            "name": "術士のローブ",
+            "description": "【魔法装備】ルーン文字が刻まれたローブ。"
+        }
     },
     {
         "id": 223,
         "atypeId": 2,
-        "description": "【魔法装備】魔力が織り込まれたローブ。",
+        "description": "[Magic Gear]A robe woven with magic power.",
         "etypeId": 4,
         "traits": [
             {
@@ -6090,7 +6353,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "賢者のローブ",
+        "name": "Sage's Robe",
         "note": "",
         "params": [
             0,
@@ -6102,12 +6365,16 @@
             0,
             0
         ],
-        "price": 2980
+        "price": 2980,
+        "_original": {
+            "name": "賢者のローブ",
+            "description": "【魔法装備】魔力が織り込まれたローブ。"
+        }
     },
     {
         "id": 224,
         "atypeId": 2,
-        "description": "【魔法装備】精霊王の力が宿る究極のマント。",
+        "description": "[Magic Gear]The ultimate cloak, imbued with the power of the Spirit King.",
         "etypeId": 4,
         "traits": [
             {
@@ -6117,7 +6384,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "エレメンタルマント",
+        "name": "Elemental Mantle",
         "note": "",
         "params": [
             0,
@@ -6129,7 +6396,11 @@
             0,
             0
         ],
-        "price": 5760
+        "price": 5760,
+        "_original": {
+            "name": "エレメンタルマント",
+            "description": "【魔法装備】精霊王の力が宿る究極のマント。"
+        }
     },
     {
         "id": 225,
@@ -6171,7 +6442,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "-----盾系",
+        "name": "-----Shields",
         "note": "",
         "params": [
             0,
@@ -6183,12 +6454,15 @@
             0,
             0
         ],
-        "price": 100
+        "price": 100,
+        "_original": {
+            "name": "-----盾系"
+        }
     },
     {
         "id": 227,
         "atypeId": 5,
-        "description": "【小型盾】攻撃を受け流すための小型盾。",
+        "description": "[Small Shield]A small shield for parrying attacks.",
         "etypeId": 2,
         "traits": [
             {
@@ -6198,7 +6472,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "バックラー",
+        "name": "Buckler",
         "note": "",
         "params": [
             0,
@@ -6210,12 +6484,16 @@
             0,
             0
         ],
-        "price": 300
+        "price": 300,
+        "_original": {
+            "name": "バックラー",
+            "description": "【小型盾】攻撃を受け流すための小型盾。"
+        }
     },
     {
         "id": 228,
         "atypeId": 5,
-        "description": "【小型盾】鉄の枠で補強した木製の円盾。",
+        "description": "[Small Shield]A wooden round shield reinforced with an iron frame.",
         "etypeId": 2,
         "traits": [
             {
@@ -6225,7 +6503,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "ラウンドバックラー",
+        "name": "Round Buckler",
         "note": "",
         "params": [
             0,
@@ -6237,12 +6515,16 @@
             0,
             0
         ],
-        "price": 670
+        "price": 670,
+        "_original": {
+            "name": "ラウンドバックラー",
+            "description": "【小型盾】鉄の枠で補強した木製の円盾。"
+        }
     },
     {
         "id": 229,
         "atypeId": 5,
-        "description": "【小型盾】表面に攻撃用のトゲがついた円盾。",
+        "description": "[Small Shield]A round shield with offensive spikes on its surface.",
         "etypeId": 2,
         "traits": [
             {
@@ -6252,7 +6534,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "スパイクバックラー",
+        "name": "Spiked Buckler",
         "note": "",
         "params": [
             0,
@@ -6264,12 +6546,16 @@
             0,
             0
         ],
-        "price": 1320
+        "price": 1320,
+        "_original": {
+            "name": "スパイクバックラー",
+            "description": "【小型盾】表面に攻撃用のトゲがついた円盾。"
+        }
     },
     {
         "id": 230,
         "atypeId": 5,
-        "description": "【小型盾】ミスリルで作られた小型盾。",
+        "description": "[Small Shield]A small shield made of mithril.",
         "etypeId": 2,
         "traits": [
             {
@@ -6279,7 +6565,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "ミスリルバックラー",
+        "name": "Mithril Buckler",
         "note": "",
         "params": [
             0,
@@ -6291,12 +6577,16 @@
             0,
             0
         ],
-        "price": 2750
+        "price": 2750,
+        "_original": {
+            "name": "ミスリルバックラー",
+            "description": "【小型盾】ミスリルで作られた小型盾。"
+        }
     },
     {
         "id": 231,
         "atypeId": 5,
-        "description": "【小型盾】竜の鱗から作られた小型盾。",
+        "description": "[Small Shield]A small shield made from dragon scales.",
         "etypeId": 2,
         "traits": [
             {
@@ -6306,7 +6596,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "ドラゴンバックラー",
+        "name": "Dragon Buckler",
         "note": "",
         "params": [
             0,
@@ -6318,7 +6608,11 @@
             0,
             0
         ],
-        "price": 5280
+        "price": 5280,
+        "_original": {
+            "name": "ドラゴンバックラー",
+            "description": "【小型盾】竜の鱗から作られた小型盾。"
+        }
     },
     {
         "id": 232,
@@ -6350,7 +6644,7 @@
     {
         "id": 233,
         "atypeId": 6,
-        "description": "【大型盾】ごく普通の木製の大きな盾。",
+        "description": "[Large Shield]A perfectly ordinary large wooden shield.",
         "etypeId": 2,
         "traits": [
             {
@@ -6360,7 +6654,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "ウッドシールド",
+        "name": "Wooden Shield",
         "note": "",
         "params": [
             0,
@@ -6372,12 +6666,16 @@
             0,
             0
         ],
-        "price": 550
+        "price": 550,
+        "_original": {
+            "name": "ウッドシールド",
+            "description": "【大型盾】ごく普通の木製の大きな盾。"
+        }
     },
     {
         "id": 234,
         "atypeId": 6,
-        "description": "【大型盾】青銅の板で作られた大きな盾。",
+        "description": "[Large Shield]A large shield made of bronze plates.",
         "etypeId": 2,
         "traits": [
             {
@@ -6387,7 +6685,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "ブロンズシールド",
+        "name": "Bronze Shield",
         "note": "",
         "params": [
             0,
@@ -6399,12 +6697,16 @@
             0,
             0
         ],
-        "price": 960
+        "price": 960,
+        "_original": {
+            "name": "ブロンズシールド",
+            "description": "【大型盾】青銅の板で作られた大きな盾。"
+        }
     },
     {
         "id": 235,
         "atypeId": 6,
-        "description": "【大型盾】鋼鉄製の大きな盾。",
+        "description": "[Large Shield]A large steel shield.",
         "etypeId": 2,
         "traits": [
             {
@@ -6414,7 +6716,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "アイアンシールド",
+        "name": "Iron Shield",
         "note": "",
         "params": [
             0,
@@ -6426,12 +6728,16 @@
             0,
             0
         ],
-        "price": 1480
+        "price": 1480,
+        "_original": {
+            "name": "アイアンシールド",
+            "description": "【大型盾】鋼鉄製の大きな盾。"
+        }
     },
     {
         "id": 236,
         "atypeId": 6,
-        "description": "【大型盾】ミスリルで作られた大型の盾。",
+        "description": "[Large Shield]A large shield made of mithril.",
         "etypeId": 2,
         "traits": [
             {
@@ -6441,7 +6747,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "ミスリルシールド",
+        "name": "Mithril Shield",
         "note": "",
         "params": [
             0,
@@ -6453,12 +6759,16 @@
             0,
             0
         ],
-        "price": 2980
+        "price": 2980,
+        "_original": {
+            "name": "ミスリルシールド",
+            "description": "【大型盾】ミスリルで作られた大型の盾。"
+        }
     },
     {
         "id": 237,
         "atypeId": 6,
-        "description": "【大型盾】竜の鱗から作られた大型の盾。",
+        "description": "[Large Shield]A large shield made from dragon scales.",
         "etypeId": 2,
         "traits": [
             {
@@ -6468,7 +6778,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "ドラゴンシールド",
+        "name": "Dragon Shield",
         "note": "",
         "params": [
             0,
@@ -6480,7 +6790,11 @@
             0,
             0
         ],
-        "price": 6120
+        "price": 6120,
+        "_original": {
+            "name": "ドラゴンシールド",
+            "description": "【大型盾】竜の鱗から作られた大型の盾。"
+        }
     },
     {
         "id": 238,
@@ -6512,7 +6826,7 @@
     {
         "id": 239,
         "atypeId": 2,
-        "description": "【魔法装備】守護の魔法がかけられた腕輪。",
+        "description": "[Magic Gear]A bracelet enchanted with protective magic.",
         "etypeId": 2,
         "traits": [
             {
@@ -6522,7 +6836,7 @@
             }
         ],
         "iconIndex": 144,
-        "name": "ウッドバングル",
+        "name": "Wooden Bangle",
         "note": "",
         "params": [
             0,
@@ -6534,12 +6848,16 @@
             0,
             0
         ],
-        "price": 300
+        "price": 300,
+        "_original": {
+            "name": "ウッドバングル",
+            "description": "【魔法装備】守護の魔法がかけられた腕輪。"
+        }
     },
     {
         "id": 240,
         "atypeId": 2,
-        "description": "【魔法装備】守護の魔法がかけられた腕輪。",
+        "description": "[Magic Gear]A bracelet enchanted with protective magic.",
         "etypeId": 2,
         "traits": [
             {
@@ -6549,7 +6867,7 @@
             }
         ],
         "iconIndex": 144,
-        "name": "ブロンズバングル",
+        "name": "Bronze Bangle",
         "note": "",
         "params": [
             0,
@@ -6561,12 +6879,16 @@
             0,
             0
         ],
-        "price": 650
+        "price": 650,
+        "_original": {
+            "name": "ブロンズバングル",
+            "description": "【魔法装備】守護の魔法がかけられた腕輪。"
+        }
     },
     {
         "id": 241,
         "atypeId": 2,
-        "description": "【魔法装備】守護の魔法がかけられた腕輪。",
+        "description": "[Magic Gear]A bracelet enchanted with protective magic.",
         "etypeId": 2,
         "traits": [
             {
@@ -6576,7 +6898,7 @@
             }
         ],
         "iconIndex": 144,
-        "name": "アイアンバングル",
+        "name": "Iron Bangle",
         "note": "",
         "params": [
             0,
@@ -6588,12 +6910,16 @@
             0,
             0
         ],
-        "price": 1280
+        "price": 1280,
+        "_original": {
+            "name": "アイアンバングル",
+            "description": "【魔法装備】守護の魔法がかけられた腕輪。"
+        }
     },
     {
         "id": 242,
         "atypeId": 2,
-        "description": "【魔法装備】守護の魔法がかけられた腕輪。",
+        "description": "[Magic Gear]A bracelet enchanted with protective magic.",
         "etypeId": 2,
         "traits": [
             {
@@ -6603,7 +6929,7 @@
             }
         ],
         "iconIndex": 144,
-        "name": "ミスリルバングル",
+        "name": "Mithril Bangle",
         "note": "",
         "params": [
             0,
@@ -6615,12 +6941,16 @@
             0,
             0
         ],
-        "price": 2680
+        "price": 2680,
+        "_original": {
+            "name": "ミスリルバングル",
+            "description": "【魔法装備】守護の魔法がかけられた腕輪。"
+        }
     },
     {
         "id": 243,
         "atypeId": 2,
-        "description": "【魔法装備】守護の魔法がかけられた腕輪。",
+        "description": "[Magic Gear]A bracelet enchanted with protective magic.",
         "etypeId": 2,
         "traits": [
             {
@@ -6630,7 +6960,7 @@
             }
         ],
         "iconIndex": 144,
-        "name": "ドラゴンバングル",
+        "name": "Dragon Bangle",
         "note": "",
         "params": [
             0,
@@ -6642,7 +6972,11 @@
             0,
             0
         ],
-        "price": 4860
+        "price": 4860,
+        "_original": {
+            "name": "ドラゴンバングル",
+            "description": "【魔法装備】守護の魔法がかけられた腕輪。"
+        }
     },
     {
         "id": 244,
@@ -6684,7 +7018,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "-----兜系",
+        "name": "-----Helmets",
         "note": "",
         "params": [
             0,
@@ -6696,12 +7030,15 @@
             0,
             0
         ],
-        "price": 100
+        "price": 100,
+        "_original": {
+            "name": "-----兜系"
+        }
     },
     {
         "id": 246,
         "atypeId": 1,
-        "description": "【一般装備】額を守る布製のハチマキ。",
+        "description": "[General Gear]A cloth headband that protects the forehead.",
         "etypeId": 3,
         "traits": [
             {
@@ -6711,7 +7048,7 @@
             }
         ],
         "iconIndex": 150,
-        "name": "バンダナ",
+        "name": "Bandana",
         "note": "",
         "params": [
             0,
@@ -6723,12 +7060,16 @@
             0,
             0
         ],
-        "price": 50
+        "price": 50,
+        "_original": {
+            "name": "バンダナ",
+            "description": "【一般装備】額を守る布製のハチマキ。"
+        }
     },
     {
         "id": 247,
         "atypeId": 1,
-        "description": "【一般装備】額を守る皮製のハチマキ。",
+        "description": "[General Gear]A leather headband that protects the forehead.",
         "etypeId": 3,
         "traits": [
             {
@@ -6738,7 +7079,7 @@
             }
         ],
         "iconIndex": 150,
-        "name": "レザーバンダナ",
+        "name": "Leather Bandana",
         "note": "",
         "params": [
             0,
@@ -6750,12 +7091,16 @@
             0,
             0
         ],
-        "price": 120
+        "price": 120,
+        "_original": {
+            "name": "レザーバンダナ",
+            "description": "【一般装備】額を守る皮製のハチマキ。"
+        }
     },
     {
         "id": 248,
         "atypeId": 1,
-        "description": "【一般装備】皮で作られた帽子。",
+        "description": "[General Gear]A hat made of leather.",
         "etypeId": 3,
         "traits": [
             {
@@ -6765,7 +7110,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "皮の帽子",
+        "name": "Leather Hat",
         "note": "",
         "params": [
             0,
@@ -6777,12 +7122,16 @@
             0,
             0
         ],
-        "price": 480
+        "price": 480,
+        "_original": {
+            "name": "皮の帽子",
+            "description": "【一般装備】皮で作られた帽子。"
+        }
     },
     {
         "id": 249,
         "atypeId": 1,
-        "description": "【一般装備】重ねて巻きつけて頭を守る厚手の布。",
+        "description": "[General Gear]Thick cloth wrapped in layers to protect the head.",
         "etypeId": 3,
         "traits": [
             {
@@ -6792,7 +7141,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "ターバン",
+        "name": "Turban",
         "note": "",
         "params": [
             0,
@@ -6804,12 +7153,16 @@
             0,
             0
         ],
-        "price": 980
+        "price": 980,
+        "_original": {
+            "name": "ターバン",
+            "description": "【一般装備】重ねて巻きつけて頭を守る厚手の布。"
+        }
     },
     {
         "id": 250,
         "atypeId": 1,
-        "description": "【一般装備】鳥の羽がついたオシャレな帽子。",
+        "description": "[General Gear]A stylish hat adorned with a bird feather.",
         "etypeId": 3,
         "traits": [
             {
@@ -6819,7 +7172,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "羽根付き帽子",
+        "name": "Feathered Hat",
         "note": "",
         "params": [
             0,
@@ -6831,7 +7184,11 @@
             0,
             0
         ],
-        "price": 1890
+        "price": 1890,
+        "_original": {
+            "name": "羽根付き帽子",
+            "description": "【一般装備】鳥の羽がついたオシャレな帽子。"
+        }
     },
     {
         "id": 251,
@@ -6863,7 +7220,7 @@
     {
         "id": 252,
         "atypeId": 3,
-        "description": "【軽装備】なめし皮で作られた帽子。",
+        "description": "[Light Gear]A hat made of tanned leather.",
         "etypeId": 3,
         "traits": [
             {
@@ -6873,7 +7230,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "レザーキャップ",
+        "name": "Leather Cap",
         "note": "",
         "params": [
             0,
@@ -6885,12 +7242,16 @@
             0,
             0
         ],
-        "price": 100
+        "price": 100,
+        "_original": {
+            "name": "レザーキャップ",
+            "description": "【軽装備】なめし皮で作られた帽子。"
+        }
     },
     {
         "id": 253,
         "atypeId": 3,
-        "description": "【軽装備】木で作られた軽量のヘルメット。",
+        "description": "[Light Gear]A lightweight helmet made of wood.",
         "etypeId": 3,
         "traits": [
             {
@@ -6900,7 +7261,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "ウッドキャップ",
+        "name": "Wooden Cap",
         "note": "",
         "params": [
             0,
@@ -6912,12 +7273,16 @@
             0,
             0
         ],
-        "price": 300
+        "price": 300,
+        "_original": {
+            "name": "ウッドキャップ",
+            "description": "【軽装備】木で作られた軽量のヘルメット。"
+        }
     },
     {
         "id": 254,
         "atypeId": 3,
-        "description": "【軽装備】銅板で強化された軽量のヘルメット。",
+        "description": "[Light Gear]A lightweight helmet reinforced with copper plates.",
         "etypeId": 3,
         "traits": [
             {
@@ -6927,7 +7292,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "ブロンズキャップ",
+        "name": "Bronze Cap",
         "note": "",
         "params": [
             0,
@@ -6939,12 +7304,16 @@
             0,
             0
         ],
-        "price": 720
+        "price": 720,
+        "_original": {
+            "name": "ブロンズキャップ",
+            "description": "【軽装備】銅板で強化された軽量のヘルメット。"
+        }
     },
     {
         "id": 255,
         "atypeId": 3,
-        "description": "【軽装備】鉄板で強化された軽量のヘルメット。",
+        "description": "[Light Gear]A lightweight helmet reinforced with iron plates.",
         "etypeId": 3,
         "traits": [
             {
@@ -6954,7 +7323,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "アイアンキャップ",
+        "name": "Iron Cap",
         "note": "",
         "params": [
             0,
@@ -6966,12 +7335,16 @@
             0,
             0
         ],
-        "price": 1680
+        "price": 1680,
+        "_original": {
+            "name": "アイアンキャップ",
+            "description": "【軽装備】鉄板で強化された軽量のヘルメット。"
+        }
     },
     {
         "id": 256,
         "atypeId": 3,
-        "description": "【軽装備】ミスリルで強化された軽量のヘルメット。",
+        "description": "[Light Gear]A lightweight helmet reinforced with mithril.",
         "etypeId": 3,
         "traits": [
             {
@@ -6981,7 +7354,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "ミスリルキャップ",
+        "name": "Mithril Cap",
         "note": "",
         "params": [
             0,
@@ -6993,12 +7366,16 @@
             0,
             0
         ],
-        "price": 3250
+        "price": 3250,
+        "_original": {
+            "name": "ミスリルキャップ",
+            "description": "【軽装備】ミスリルで強化された軽量のヘルメット。"
+        }
     },
     {
         "id": 257,
         "atypeId": 3,
-        "description": "【軽装備】ドラゴンの鱗で強化された軽量のヘルメット。",
+        "description": "[Light Gear]A lightweight helmet reinforced with dragon scales.",
         "etypeId": 3,
         "traits": [
             {
@@ -7008,7 +7385,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "ドラゴンキャップ",
+        "name": "Dragon Cap",
         "note": "",
         "params": [
             0,
@@ -7020,7 +7397,11 @@
             0,
             0
         ],
-        "price": 5480
+        "price": 5480,
+        "_original": {
+            "name": "ドラゴンキャップ",
+            "description": "【軽装備】ドラゴンの鱗で強化された軽量のヘルメット。"
+        }
     },
     {
         "id": 258,
@@ -7052,7 +7433,7 @@
     {
         "id": 259,
         "atypeId": 4,
-        "description": "【重装備】細かい鎖を編んで作られた頭巾。",
+        "description": "[Heavy Gear]A hood made of finely woven chain.",
         "etypeId": 3,
         "traits": [
             {
@@ -7062,7 +7443,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "チェインコイフ",
+        "name": "Chain Coif",
         "note": "",
         "params": [
             0,
@@ -7074,12 +7455,16 @@
             0,
             0
         ],
-        "price": 250
+        "price": 250,
+        "_original": {
+            "name": "チェインコイフ",
+            "description": "【重装備】細かい鎖を編んで作られた頭巾。"
+        }
     },
     {
         "id": 260,
         "atypeId": 4,
-        "description": "【重装備】厚い青銅の板で作られた兜。",
+        "description": "[Heavy Gear] A helmet made of thick bronze plates.",
         "etypeId": 3,
         "traits": [
             {
@@ -7089,7 +7474,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "ブロンズヘルム",
+        "name": "Bronze Helm",
         "note": "",
         "params": [
             0,
@@ -7101,12 +7486,16 @@
             0,
             0
         ],
-        "price": 750
+        "price": 750,
+        "_original": {
+            "name": "ブロンズヘルム",
+            "description": "【重装備】厚い青銅の板で作られた兜。"
+        }
     },
     {
         "id": 261,
         "atypeId": 4,
-        "description": "【重装備】厚い鋼鉄の板で作られた兜。",
+        "description": "[Heavy Gear] A helmet made of thick steel plates.",
         "etypeId": 3,
         "traits": [
             {
@@ -7116,7 +7505,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "アイアンヘルム",
+        "name": "Iron Helm",
         "note": "",
         "params": [
             0,
@@ -7128,12 +7517,16 @@
             0,
             0
         ],
-        "price": 1580
+        "price": 1580,
+        "_original": {
+            "name": "アイアンヘルム",
+            "description": "【重装備】厚い鋼鉄の板で作られた兜。"
+        }
     },
     {
         "id": 262,
         "atypeId": 4,
-        "description": "【重装備】ミスリルで作られた兜。",
+        "description": "[Heavy Gear] A helmet made of mithril.",
         "etypeId": 3,
         "traits": [
             {
@@ -7143,7 +7536,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "ミスリルヘルム",
+        "name": "Mithril Helm",
         "note": "",
         "params": [
             0,
@@ -7155,12 +7548,16 @@
             0,
             0
         ],
-        "price": 3480
+        "price": 3480,
+        "_original": {
+            "name": "ミスリルヘルム",
+            "description": "【重装備】ミスリルで作られた兜。"
+        }
     },
     {
         "id": 263,
         "atypeId": 4,
-        "description": "【重装備】ドラゴンの鱗で作られた兜。",
+        "description": "[Heavy Gear] A helmet made of dragon scales.",
         "etypeId": 3,
         "traits": [
             {
@@ -7170,7 +7567,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "ドラゴンヘルム",
+        "name": "Dragon Helm",
         "note": "",
         "params": [
             0,
@@ -7182,7 +7579,11 @@
             0,
             0
         ],
-        "price": 6780
+        "price": 6780,
+        "_original": {
+            "name": "ドラゴンヘルム",
+            "description": "【重装備】ドラゴンの鱗で作られた兜。"
+        }
     },
     {
         "id": 264,
@@ -7214,7 +7615,7 @@
     {
         "id": 265,
         "atypeId": 2,
-        "description": "【魔法装備】なめし皮で作られたつばの広い三角の帽子。",
+        "description": "[Magic Gear] A wide-brimmed tricorn hat made of tanned leather.",
         "etypeId": 3,
         "traits": [
             {
@@ -7224,7 +7625,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "とんがり帽子",
+        "name": "Pointy Hat",
         "note": "",
         "params": [
             0,
@@ -7236,12 +7637,16 @@
             0,
             0
         ],
-        "price": 100
+        "price": 100,
+        "_original": {
+            "name": "とんがり帽子",
+            "description": "【魔法装備】なめし皮で作られたつばの広い三角の帽子。"
+        }
     },
     {
         "id": 266,
         "atypeId": 2,
-        "description": "【魔法装備】守護の魔法がかけられた簡素な冠。",
+        "description": "[Magic Gear] A simple circlet enchanted with protective magic.",
         "etypeId": 3,
         "traits": [
             {
@@ -7251,7 +7656,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "サークレット",
+        "name": "Circlet",
         "note": "",
         "params": [
             0,
@@ -7263,12 +7668,16 @@
             0,
             0
         ],
-        "price": 360
+        "price": 360,
+        "_original": {
+            "name": "サークレット",
+            "description": "【魔法装備】守護の魔法がかけられた簡素な冠。"
+        }
     },
     {
         "id": 267,
         "atypeId": 2,
-        "description": "【魔法装備】守護の魔法がかけられた銀細工の冠。",
+        "description": "[Magic Gear] A silverwork circlet enchanted with protective magic.",
         "etypeId": 3,
         "traits": [
             {
@@ -7278,7 +7687,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "シルバーサークレット",
+        "name": "Silver Circlet",
         "note": "",
         "params": [
             0,
@@ -7290,12 +7699,16 @@
             0,
             0
         ],
-        "price": 980
+        "price": 980,
+        "_original": {
+            "name": "シルバーサークレット",
+            "description": "【魔法装備】守護の魔法がかけられた銀細工の冠。"
+        }
     },
     {
         "id": 268,
         "atypeId": 2,
-        "description": "【魔法装備】守護の魔法がかけられた純金の冠。",
+        "description": "[Magic Gear] A pure gold circlet enchanted with protective magic.",
         "etypeId": 3,
         "traits": [
             {
@@ -7305,7 +7718,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "ゴールドサークレット",
+        "name": "Gold Circlet",
         "note": "",
         "params": [
             0,
@@ -7317,12 +7730,16 @@
             0,
             0
         ],
-        "price": 1980
+        "price": 1980,
+        "_original": {
+            "name": "ゴールドサークレット",
+            "description": "【魔法装備】守護の魔法がかけられた純金の冠。"
+        }
     },
     {
         "id": 269,
         "atypeId": 2,
-        "description": "【魔法装備】守護の魔法がかけられたミスリルの冠。",
+        "description": "[Magic Gear] A mithril circlet enchanted with protective magic.",
         "etypeId": 3,
         "traits": [
             {
@@ -7332,7 +7749,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "ミスリルサークレット",
+        "name": "Mithril Circlet",
         "note": "",
         "params": [
             0,
@@ -7344,12 +7761,16 @@
             0,
             0
         ],
-        "price": 3680
+        "price": 3680,
+        "_original": {
+            "name": "ミスリルサークレット",
+            "description": "【魔法装備】守護の魔法がかけられたミスリルの冠。"
+        }
     },
     {
         "id": 270,
         "atypeId": 2,
-        "description": "【魔法装備】守護の魔法がかけられた賢者の冠。",
+        "description": "[Magic Gear] A sage's circlet enchanted with protective magic.",
         "etypeId": 3,
         "traits": [
             {
@@ -7359,7 +7780,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "マスターサークレット",
+        "name": "Master Circlet",
         "note": "",
         "params": [
             0,
@@ -7371,7 +7792,11 @@
             0,
             0
         ],
-        "price": 5860
+        "price": 5860,
+        "_original": {
+            "name": "マスターサークレット",
+            "description": "【魔法装備】守護の魔法がかけられた賢者の冠。"
+        }
     },
     {
         "id": 271,
@@ -7413,7 +7838,7 @@
             }
         ],
         "iconIndex": 0,
-        "name": "-----装飾品系",
+        "name": "-----Accessories",
         "note": "",
         "params": [
             0,
@@ -7425,12 +7850,15 @@
             0,
             0
         ],
-        "price": 100
+        "price": 100,
+        "_original": {
+            "name": "-----装飾品系"
+        }
     },
     {
         "id": 273,
         "atypeId": 1,
-        "description": "【装飾品】防御力を高めてくれるお守り。",
+        "description": "[Accessory] A charm that raises Defense.",
         "etypeId": 5,
         "traits": [
             {
@@ -7440,7 +7868,7 @@
             }
         ],
         "iconIndex": 147,
-        "name": "ガードストーン",
+        "name": "Guard Stone",
         "note": "",
         "params": [
             0,
@@ -7452,12 +7880,16 @@
             0,
             0
         ],
-        "price": 500
+        "price": 500,
+        "_original": {
+            "name": "ガードストーン",
+            "description": "【装飾品】防御力を高めてくれるお守り。"
+        }
     },
     {
         "id": 274,
         "atypeId": 1,
-        "description": "【装飾品】防御力を高めてくれる指輪。",
+        "description": "[Accessory] A ring that raises Defense.",
         "etypeId": 5,
         "traits": [
             {
@@ -7467,7 +7899,7 @@
             }
         ],
         "iconIndex": 145,
-        "name": "ガードリング",
+        "name": "Guard Ring",
         "note": "",
         "params": [
             0,
@@ -7479,12 +7911,16 @@
             0,
             0
         ],
-        "price": 1000
+        "price": 1000,
+        "_original": {
+            "name": "ガードリング",
+            "description": "【装飾品】防御力を高めてくれる指輪。"
+        }
     },
     {
         "id": 275,
         "atypeId": 1,
-        "description": "【装飾品】攻撃力を高めてくれるお守り。",
+        "description": "[Accessory] A charm that raises Attack.",
         "etypeId": 5,
         "traits": [
             {
@@ -7494,7 +7930,7 @@
             }
         ],
         "iconIndex": 147,
-        "name": "パワーストーン",
+        "name": "Power Stone",
         "note": "",
         "params": [
             0,
@@ -7506,12 +7942,16 @@
             0,
             0
         ],
-        "price": 500
+        "price": 500,
+        "_original": {
+            "name": "パワーストーン",
+            "description": "【装飾品】攻撃力を高めてくれるお守り。"
+        }
     },
     {
         "id": 276,
         "atypeId": 1,
-        "description": "【装飾品】攻撃力を高めてくれる指輪。",
+        "description": "[Accessory] A ring that raises Attack.",
         "etypeId": 5,
         "traits": [
             {
@@ -7521,7 +7961,7 @@
             }
         ],
         "iconIndex": 145,
-        "name": "パワーリング",
+        "name": "Power Ring",
         "note": "",
         "params": [
             0,
@@ -7533,12 +7973,16 @@
             0,
             0
         ],
-        "price": 1000
+        "price": 1000,
+        "_original": {
+            "name": "パワーリング",
+            "description": "【装飾品】攻撃力を高めてくれる指輪。"
+        }
     },
     {
         "id": 277,
         "atypeId": 1,
-        "description": "【装飾品】敏捷性を高めてくれるお守り。",
+        "description": "[Accessory] A charm that raises Agility.",
         "etypeId": 5,
         "traits": [
             {
@@ -7548,7 +7992,7 @@
             }
         ],
         "iconIndex": 147,
-        "name": "スピードストーン",
+        "name": "Speed Stone",
         "note": "",
         "params": [
             0,
@@ -7560,12 +8004,16 @@
             5,
             0
         ],
-        "price": 500
+        "price": 500,
+        "_original": {
+            "name": "スピードストーン",
+            "description": "【装飾品】敏捷性を高めてくれるお守り。"
+        }
     },
     {
         "id": 278,
         "atypeId": 1,
-        "description": "【装飾品】敏捷性を高めてくれる指輪。",
+        "description": "[Accessory] A ring that raises Agility.",
         "etypeId": 5,
         "traits": [
             {
@@ -7575,7 +8023,7 @@
             }
         ],
         "iconIndex": 145,
-        "name": "スピードリング",
+        "name": "Speed Ring",
         "note": "",
         "params": [
             0,
@@ -7587,12 +8035,16 @@
             5,
             0
         ],
-        "price": 1000
+        "price": 1000,
+        "_original": {
+            "name": "スピードリング",
+            "description": "【装飾品】敏捷性を高めてくれる指輪。"
+        }
     },
     {
         "id": 279,
         "atypeId": 1,
-        "description": "【装飾品】運を高めてくれるお守り。",
+        "description": "[Accessory] A charm that raises Luck.",
         "etypeId": 5,
         "traits": [
             {
@@ -7602,7 +8054,7 @@
             }
         ],
         "iconIndex": 147,
-        "name": "ラッキーストーン",
+        "name": "Lucky Stone",
         "note": "",
         "params": [
             0,
@@ -7614,12 +8066,16 @@
             0,
             5
         ],
-        "price": 500
+        "price": 500,
+        "_original": {
+            "name": "ラッキーストーン",
+            "description": "【装飾品】運を高めてくれるお守り。"
+        }
     },
     {
         "id": 280,
         "atypeId": 1,
-        "description": "【装飾品】運を高めてくれる指輪。",
+        "description": "[Accessory] A ring that raises Luck.",
         "etypeId": 5,
         "traits": [
             {
@@ -7629,7 +8085,7 @@
             }
         ],
         "iconIndex": 145,
-        "name": "ラッキーリング",
+        "name": "Lucky Ring",
         "note": "",
         "params": [
             0,
@@ -7641,12 +8097,16 @@
             0,
             10
         ],
-        "price": 1000
+        "price": 1000,
+        "_original": {
+            "name": "ラッキーリング",
+            "description": "【装飾品】運を高めてくれる指輪。"
+        }
     },
     {
         "id": 281,
         "atypeId": 1,
-        "description": "【装飾品】魔法力を高めてくれるお守り。",
+        "description": "[Accessory] A charm that raises M. Power.",
         "etypeId": 5,
         "traits": [
             {
@@ -7656,7 +8116,7 @@
             }
         ],
         "iconIndex": 147,
-        "name": "マジカルストーン",
+        "name": "Magical Stone",
         "note": "",
         "params": [
             0,
@@ -7668,12 +8128,16 @@
             0,
             0
         ],
-        "price": 500
+        "price": 500,
+        "_original": {
+            "name": "マジカルストーン",
+            "description": "【装飾品】魔法力を高めてくれるお守り。"
+        }
     },
     {
         "id": 282,
         "atypeId": 1,
-        "description": "【装飾品】魔法力を高めてくれる指輪。",
+        "description": "[Accessory] A ring that raises M. Power.",
         "etypeId": 5,
         "traits": [
             {
@@ -7683,7 +8147,7 @@
             }
         ],
         "iconIndex": 145,
-        "name": "マジカルリング",
+        "name": "Magical Ring",
         "note": "",
         "params": [
             0,
@@ -7695,12 +8159,16 @@
             0,
             0
         ],
-        "price": 1000
+        "price": 1000,
+        "_original": {
+            "name": "マジカルリング",
+            "description": "【装飾品】魔法力を高めてくれる指輪。"
+        }
     },
     {
         "id": 283,
         "atypeId": 1,
-        "description": "【装飾品】攻撃の命中率を高めてくれるお守り。",
+        "description": "[Accessory] A charm that raises attack Accuracy.",
         "etypeId": 5,
         "traits": [
             {
@@ -7715,7 +8183,7 @@
             }
         ],
         "iconIndex": 147,
-        "name": "シューターストーン",
+        "name": "Shooter Stone",
         "note": "",
         "params": [
             0,
@@ -7727,12 +8195,16 @@
             0,
             0
         ],
-        "price": 500
+        "price": 500,
+        "_original": {
+            "name": "シューターストーン",
+            "description": "【装飾品】攻撃の命中率を高めてくれるお守り。"
+        }
     },
     {
         "id": 284,
         "atypeId": 1,
-        "description": "【装飾品】攻撃の命中率を高めてくれるお守り。",
+        "description": "[Accessory] A charm that raises attack Accuracy.",
         "etypeId": 5,
         "traits": [
             {
@@ -7747,7 +8219,7 @@
             }
         ],
         "iconIndex": 145,
-        "name": "シューターリング",
+        "name": "Shooter Ring",
         "note": "",
         "params": [
             0,
@@ -7759,12 +8231,16 @@
             0,
             0
         ],
-        "price": 100
+        "price": 100,
+        "_original": {
+            "name": "シューターリング",
+            "description": "【装飾品】攻撃の命中率を高めてくれるお守り。"
+        }
     },
     {
         "id": 285,
         "atypeId": 1,
-        "description": "【装飾品】MPの消費を20％抑えてくれるお守り。",
+        "description": "[Accessory] A charm that reduces WP consumption by 20%.",
         "etypeId": 5,
         "traits": [
             {
@@ -7779,7 +8255,7 @@
             }
         ],
         "iconIndex": 147,
-        "name": "マスターストーン",
+        "name": "Master Stone",
         "note": "",
         "params": [
             0,
@@ -7791,12 +8267,16 @@
             0,
             0
         ],
-        "price": 500
+        "price": 500,
+        "_original": {
+            "name": "マスターストーン",
+            "description": "【装飾品】MPの消費を20％抑えてくれるお守り。"
+        }
     },
     {
         "id": 286,
         "atypeId": 1,
-        "description": "【装飾品】MPの消費を50％抑えてくれる指輪。",
+        "description": "[Accessory] A ring that reduces WP consumption by 50%.",
         "etypeId": 5,
         "traits": [
             {
@@ -7811,7 +8291,7 @@
             }
         ],
         "iconIndex": 145,
-        "name": "マスターリング",
+        "name": "Master Ring",
         "note": "",
         "params": [
             0,
@@ -7823,7 +8303,11 @@
             0,
             0
         ],
-        "price": 1000
+        "price": 1000,
+        "_original": {
+            "name": "マスターリング",
+            "description": "【装飾品】MPの消費を50％抑えてくれる指輪。"
+        }
     },
     {
         "id": 287,
@@ -7855,7 +8339,7 @@
     {
         "id": 288,
         "atypeId": 1,
-        "description": "【装飾品】毒・麻痺に、かかりにくくなる指輪。",
+        "description": "[Accessory] A ring that grants resistance to Poison and Paralysis.",
         "etypeId": 5,
         "traits": [
             {
@@ -7880,7 +8364,7 @@
             }
         ],
         "iconIndex": 145,
-        "name": "ポイズンガード",
+        "name": "Poison Guard",
         "note": "",
         "params": [
             0,
@@ -7892,12 +8376,16 @@
             0,
             0
         ],
-        "price": 300
+        "price": 300,
+        "_original": {
+            "name": "ポイズンガード",
+            "description": "【装飾品】毒・麻痺に、かかりにくくなる指輪。"
+        }
     },
     {
         "id": 289,
         "atypeId": 1,
-        "description": "【装飾品】毒・麻痺を完全に防ぐ指輪。",
+        "description": "[Accessory] A ring that grants full immunity to Poison and Paralysis.",
         "etypeId": 5,
         "traits": [
             {
@@ -7922,7 +8410,7 @@
             }
         ],
         "iconIndex": 145,
-        "name": "ポイズンガードＳ",
+        "name": "Poison Guard S",
         "note": "",
         "params": [
             0,
@@ -7934,7 +8422,11 @@
             0,
             0
         ],
-        "price": 3000
+        "price": 3000,
+        "_original": {
+            "name": "ポイズンガードＳ",
+            "description": "【装飾品】毒・麻痺を完全に防ぐ指輪。"
+        }
     },
     {
         "id": 290,
@@ -7966,7 +8458,7 @@
     {
         "id": 291,
         "atypeId": 1,
-        "description": "【装飾品】睡眠・沈黙・混乱・魅了・激昂に\nかかりにくくなる指輪。",
+        "description": "[Accessory] A ring that grants resistance to Sleep, Silence, Confusion, Charm, and Rage.",
         "etypeId": 5,
         "traits": [
             {
@@ -8001,7 +8493,7 @@
             }
         ],
         "iconIndex": 145,
-        "name": "メンタルガード",
+        "name": "Mental Guard",
         "note": "",
         "params": [
             0,
@@ -8013,12 +8505,16 @@
             0,
             0
         ],
-        "price": 500
+        "price": 500,
+        "_original": {
+            "name": "メンタルガード",
+            "description": "【装飾品】睡眠・沈黙・混乱・魅了・激昂に\nかかりにくくなる指輪。"
+        }
     },
     {
         "id": 292,
         "atypeId": 1,
-        "description": "【装飾品】睡眠・沈黙・混乱・魅了・激昂を\n完全に防ぐ指輪。",
+        "description": "[Accessory] A ring that grants full immunity to Sleep, Silence, Confusion, Charm, and Rage.",
         "etypeId": 5,
         "traits": [
             {
@@ -8053,7 +8549,7 @@
             }
         ],
         "iconIndex": 145,
-        "name": "メンタルガードＳ",
+        "name": "Mental Guard S",
         "note": "",
         "params": [
             0,
@@ -8065,7 +8561,11 @@
             0,
             0
         ],
-        "price": 5000
+        "price": 5000,
+        "_original": {
+            "name": "メンタルガードＳ",
+            "description": "【装飾品】睡眠・沈黙・混乱・魅了・激昂を\n完全に防ぐ指輪。"
+        }
     },
     {
         "id": 293,
@@ -8097,7 +8597,7 @@
     {
         "id": 294,
         "atypeId": 1,
-        "description": "【装飾品】先制攻撃を行える確率を上げる装飾品。",
+        "description": "[Accessory] An accessory that raises the chance of a preemptive attack.",
         "etypeId": 5,
         "traits": [
             {
@@ -8112,7 +8612,7 @@
             }
         ],
         "iconIndex": 147,
-        "name": "エネミーレーダー",
+        "name": "Enemy Radar",
         "note": "",
         "params": [
             0,
@@ -8124,12 +8624,16 @@
             0,
             0
         ],
-        "price": 1000
+        "price": 1000,
+        "_original": {
+            "name": "エネミーレーダー",
+            "description": "【装飾品】先制攻撃を行える確率を上げる装飾品。"
+        }
     },
     {
         "id": 295,
         "atypeId": 1,
-        "description": "【装飾品】不意打ち攻撃を受けなくなる装飾品。",
+        "description": "[Accessory] An accessory that prevents surprise attacks.",
         "etypeId": 5,
         "traits": [
             {
@@ -8144,7 +8648,7 @@
             }
         ],
         "iconIndex": 205,
-        "name": "ワーニングベル",
+        "name": "Warning Bell",
         "note": "",
         "params": [
             0,
@@ -8156,12 +8660,16 @@
             0,
             0
         ],
-        "price": 1000
+        "price": 1000,
+        "_original": {
+            "name": "ワーニングベル",
+            "description": "【装飾品】不意打ち攻撃を受けなくなる装飾品。"
+        }
     },
     {
         "id": 296,
         "atypeId": 1,
-        "description": "【装飾品】ＴＰを次の戦闘に持ち越す装飾品。",
+        "description": "[Accessory] An accessory that carries TP over to the next battle.",
         "etypeId": 5,
         "traits": [
             {
@@ -8176,7 +8684,7 @@
             }
         ],
         "iconIndex": 144,
-        "name": "ＴＰストッカー",
+        "name": "TP Stocker",
         "note": "",
         "params": [
             0,
@@ -8188,12 +8696,16 @@
             0,
             0
         ],
-        "price": 1000
+        "price": 1000,
+        "_original": {
+            "name": "ＴＰストッカー",
+            "description": "【装飾品】ＴＰを次の戦闘に持ち越す装飾品。"
+        }
     },
     {
         "id": 297,
         "atypeId": 1,
-        "description": "【装飾品】ＴＰのチャージ率が上がる指輪。",
+        "description": "[Accessory] A ring that raises the TP charge rate.",
         "etypeId": 5,
         "traits": [
             {
@@ -8208,7 +8720,7 @@
             }
         ],
         "iconIndex": 145,
-        "name": "ガッツリング",
+        "name": "Guts Ring",
         "note": "",
         "params": [
             0,
@@ -8220,12 +8732,16 @@
             0,
             0
         ],
-        "price": 1000
+        "price": 1000,
+        "_original": {
+            "name": "ガッツリング",
+            "description": "【装飾品】ＴＰのチャージ率が上がる指輪。"
+        }
     },
     {
         "id": 298,
         "atypeId": 1,
-        "description": "【装飾品】ＭＰの消費率を下げる腕輪。",
+        "description": "[Accessory] A bracelet that lowers the WP consumption rate.",
         "etypeId": 5,
         "traits": [
             {
@@ -8240,7 +8756,7 @@
             }
         ],
         "iconIndex": 144,
-        "name": "ＭＰキーパー",
+        "name": "WP Keeper",
         "note": "",
         "params": [
             0,
@@ -8252,12 +8768,16 @@
             0,
             0
         ],
-        "price": 1000
+        "price": 1000,
+        "_original": {
+            "name": "ＭＰキーパー",
+            "description": "【装飾品】ＭＰの消費率を下げる腕輪。"
+        }
     },
     {
         "id": 299,
         "atypeId": 1,
-        "description": "【装飾品】四大精霊の加護のもと\n火、水、風、土属性攻撃で受けるダメージを半減する。",
+        "description": "[Accessory] Under the blessing of the Four Great Spirits, halves damage taken from Fire, Water,\nWind, and Earth attacks.",
         "etypeId": 5,
         "traits": [
             {
@@ -8287,7 +8807,7 @@
             }
         ],
         "iconIndex": 145,
-        "name": "エレメンタルガード",
+        "name": "Elemental Guard",
         "note": "",
         "params": [
             0,
@@ -8299,12 +8819,16 @@
             0,
             0
         ],
-        "price": 1000
+        "price": 1000,
+        "_original": {
+            "name": "エレメンタルガード",
+            "description": "【装飾品】四大精霊の加護のもと\n火、水、風、土属性攻撃で受けるダメージを半減する。"
+        }
     },
     {
         "id": 300,
         "atypeId": 1,
-        "description": "【装飾品】命中率を上げる装飾品。",
+        "description": "[Accessory] An accessory that raises Accuracy.",
         "etypeId": 5,
         "traits": [
             {
@@ -8319,7 +8843,7 @@
             }
         ],
         "iconIndex": 151,
-        "name": "スペクタクル",
+        "name": "Spectacles",
         "note": "",
         "params": [
             0,
@@ -8331,6 +8855,10 @@
             0,
             0
         ],
-        "price": 500
+        "price": 500,
+        "_original": {
+            "name": "スペクタクル",
+            "description": "【装飾品】命中率を上げる装飾品。"
+        }
     }
 ]

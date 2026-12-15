@@ -36,7 +36,7 @@
             }
         ],
         "learnings": [],
-        "name": "神父",
+        "name": "Priest",
         "note": "<srpgMove:12>\n<LinearExp>\n規定値1.1倍\n平均的に高水準で成長する",
         "params": [
             [
@@ -855,7 +855,10 @@
                 329,
                 332
             ]
-        ]
+        ],
+        "_original": {
+            "name": "神父"
+        }
     },
     {
         "id": 2,
@@ -893,7 +896,7 @@
             }
         ],
         "learnings": [],
-        "name": "魔工士",
+        "name": "Arcane Technician",
         "note": "<srpgMove:12>\n<LinearExp>\n魔法系は1倍（主人公の１倍の時）\n攻撃系は0.9",
         "params": [
             [
@@ -1712,7 +1715,10 @@
                 217,
                 219
             ]
-        ]
+        ],
+        "_original": {
+            "name": "魔工士"
+        }
     },
     {
         "id": 3,
@@ -1750,7 +1756,7 @@
             }
         ],
         "learnings": [],
-        "name": "技工士",
+        "name": "Field Technician",
         "note": "<srpgMove:12>\n<LinearExp>\n魔法系は0.9\n攻撃系は1倍（主人公の１倍の時）",
         "params": [
             [
@@ -2569,7 +2575,10 @@
                 388,
                 391
             ]
-        ]
+        ],
+        "_original": {
+            "name": "技工士"
+        }
     },
     {
         "id": 4,
@@ -2688,7 +2697,7 @@
                 "skillId": 203
             }
         ],
-        "name": "万能工",
+        "name": "All-Rounder",
         "note": "<srpgMove:11>",
         "params": [
             [
@@ -3507,7 +3516,10 @@
                 337,
                 340
             ]
-        ]
+        ],
+        "_original": {
+            "name": "万能工"
+        }
     },
     {
         "id": 5,

@@ -1485,8 +1485,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "僕ね、勇者になるんだ…！"
-                            ]
+                                "I'm gonna be a hero...!"
+                            ],
+                            "_original": "僕ね、勇者になるんだ…！"
                         },
                         {
                             "code": 213,
@@ -1505,15 +1506,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "勇者？"
-                            ]
+                                "A hero?"
+                            ],
+                            "_original": "勇者？"
                         },
                         {
                             "code": 101,
@@ -1530,8 +1533,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "うん、勇者はね、みんなを守れる強い人なんだって！"
-                            ]
+                                "Yeah! They say a hero is someone strong enough to protect\neveryone!"
+                            ],
+                            "_original": "うん、勇者はね、みんなを守れる強い人なんだって！"
                         },
                         {
                             "code": 101,
@@ -1541,15 +1545,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "そうなの？"
-                            ]
+                                "Really?"
+                            ],
+                            "_original": "そうなの？"
                         },
                         {
                             "code": 101,
@@ -1566,8 +1572,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "うん！だから、勇者になって、みんなを守るんだ。"
-                            ]
+                                "Yeah! So I'm gonna become a hero and protect everyone."
+                            ],
+                            "_original": "うん！だから、勇者になって、みんなを守るんだ。"
                         },
                         {
                             "code": 101,
@@ -1584,8 +1591,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "僕みたいに寂しい思いをしないように！"
-                            ]
+                                "So nobody has to feel lonely like me!"
+                            ],
+                            "_original": "僕みたいに寂しい思いをしないように！"
                         },
                         {
                             "code": 101,
@@ -1595,8 +1603,9 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
@@ -1620,8 +1629,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…そ、それに…"
-                            ]
+                                "...A-and also..."
+                            ],
+                            "_original": "…そ、それに…"
                         },
                         {
                             "code": 213,
@@ -1649,15 +1659,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "それに…？"
-                            ]
+                                "And also...?"
+                            ],
+                            "_original": "それに…？"
                         },
                         {
                             "code": 101,
@@ -1674,8 +1686,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "セラのことも僕が絶対に守るからね！ずっと一緒だからね！"
-                            ]
+                                "I'll always protect you too, Sera! We'll be together\nforever!"
+                            ],
+                            "_original": "セラのことも僕が絶対に守るからね！ずっと一緒だからね！"
                         },
                         {
                             "code": 213,
@@ -1694,15 +1707,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…うん…"
-                            ]
+                                "...Okay..."
+                            ],
+                            "_original": "…うん…"
                         },
                         {
                             "code": 101,
@@ -1712,15 +1727,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…やく、そく…"
-                            ]
+                                "...Pro...mise...?"
+                            ],
+                            "_original": "…やく、そく…"
                         },
                         {
                             "code": 101,
@@ -1737,8 +1754,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "うん！約束！"
-                            ]
+                                "Yeah! It's a promise!"
+                            ],
+                            "_original": "うん！約束！"
                         },
                         {
                             "code": 221,

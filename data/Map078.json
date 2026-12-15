@@ -1422,15 +1422,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                ""
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "最大の理解者して、最強の敵"
-                            ]
+                                "Your greatest understanding ally, and your strongest enemy"
+                            ],
+                            "_original": "\n最大の理解者して、最強の敵"
                         },
                         {
                             "code": 121,
@@ -1535,8 +1529,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…いて…"
-                            ]
+                                "...ease..."
+                            ],
+                            "_original": "…いて…"
                         },
                         {
                             "code": 101,
@@ -1553,8 +1548,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(また、この声…)"
-                            ]
+                                "(That voice, again...)"
+                            ],
+                            "_original": "(また、この声…)"
                         },
                         {
                             "code": 101,
@@ -1571,8 +1567,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…き…いて"
-                            ]
+                                "...ple...ase"
+                            ],
+                            "_original": "…き…いて"
                         },
                         {
                             "code": 101,
@@ -1589,8 +1586,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(…この声を…知ってる…)"
-                            ]
+                                "(...I know...this voice...)"
+                            ],
+                            "_original": "(…この声を…知ってる…)"
                         },
                         {
                             "code": 101,
@@ -1607,8 +1605,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\{…気づいて…！"
-                            ]
+                                "\\{...Please notice...!"
+                            ],
+                            "_original": "\\{…気づいて…！"
                         },
                         {
                             "code": 213,
@@ -1736,8 +1735,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…き、君は？"
-                            ]
+                                "...Wh-who are you?"
+                            ],
+                            "_original": "…き、君は？"
                         },
                         {
                             "code": 241,
@@ -1801,8 +1801,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "忘れちゃった、私のこと？"
-                            ]
+                                "Did you forget about me?"
+                            ],
+                            "_original": "忘れちゃった、私のこと？"
                         },
                         {
                             "code": 250,
@@ -1838,8 +1839,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…あ…"
-                            ]
+                                "...Ah..."
+                            ],
+                            "_original": "…あ…"
                         },
                         {
                             "code": 250,
@@ -1875,8 +1877,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…そう…\\|だ…"
-                            ]
+                                "...Right... \\|that's it..."
+                            ],
+                            "_original": "…そう…\\|だ…"
                         },
                         {
                             "code": 101,
@@ -1893,8 +1896,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "（なぜ…？今まで忘れて…）"
-                            ]
+                                "(Why...? How could I have forgotten until now...)"
+                            ],
+                            "_original": "（なぜ…？今まで忘れて…）"
                         },
                         {
                             "code": 250,
@@ -1930,8 +1934,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "（忘れちゃいけない人なのに…）"
-                            ]
+                                "(She's someone I should never forget...)"
+                            ],
+                            "_original": "（忘れちゃいけない人なのに…）"
                         },
                         {
                             "code": 101,
@@ -1948,8 +1953,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…ゼパエル様…？"
-                            ]
+                                "...Zepael-sama...?"
+                            ],
+                            "_original": "…ゼパエル様…？"
                         },
                         {
                             "code": 101,
@@ -1959,15 +1965,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゼパエル"
-                            ]
+                                "Zepael"
+                            ],
+                            "_original": "ゼパエル"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "様はいらないって言ったでしょー？"
-                            ]
+                                "Didn't I tell you to drop the \"-sama\"?"
+                            ],
+                            "_original": "様はいらないって言ったでしょー？"
                         },
                         {
                             "code": 101,
@@ -1984,8 +1992,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "（…そうだ…そうだ、彼女は…）"
-                            ]
+                                "(...That's right...that's right, she's...)"
+                            ],
+                            "_original": "（…そうだ…そうだ、彼女は…）"
                         },
                         {
                             "code": 221,
@@ -2007,8 +2016,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ゼパエル、略してエル。孤児院で出会った女の子。"
-                            ]
+                                "Zepael, or El for short. A girl I met at the orphanage."
+                            ],
+                            "_original": "ゼパエル、略してエル。孤児院で出会った女の子。"
                         },
                         {
                             "code": 101,
@@ -2025,8 +2035,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "そして、ロセリア教会の最大権力者である教皇のうちの1人。"
-                            ]
+                                "And one of the Popes, the highest authorities of the Roselia\nChurch."
+                            ],
+                            "_original": "そして、ロセリア教会の最大権力者である教皇のうちの1人。"
                         },
                         {
                             "code": 101,
@@ -2043,8 +2054,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "そして、自分に道を示してくれた恩人で…"
-                            ]
+                                "And the benefactor who showed me the path I should walk..."
+                            ],
+                            "_original": "そして、自分に道を示してくれた恩人で…"
                         },
                         {
                             "code": 101,
@@ -2061,8 +2073,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "彼女がいたから今まで生きてこれたのに…"
-                            ]
+                                "She's the reason I've been able to live this long, and\nyet..."
+                            ],
+                            "_original": "彼女がいたから今まで生きてこれたのに…"
                         },
                         {
                             "code": 222,
@@ -2084,8 +2097,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ごめん…ごめん、エル…"
-                            ]
+                                "I'm sorry... I'm sorry, El..."
+                            ],
+                            "_original": "ごめん…ごめん、エル…"
                         },
                         {
                             "code": 101,
@@ -2102,8 +2116,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "俺…たった今まで…君のことを忘れて…"
-                            ]
+                                "Until just now...I'd forgotten all about you..."
+                            ],
+                            "_original": "俺…たった今まで…君のことを忘れて…"
                         },
                         {
                             "code": 101,
@@ -2120,8 +2135,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ごめん、本当に…ごめん…"
-                            ]
+                                "I'm sorry, really... I'm so sorry..."
+                            ],
+                            "_original": "ごめん、本当に…ごめん…"
                         },
                         {
                             "code": 101,
@@ -2131,15 +2147,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゼパエル"
-                            ]
+                                "Zepael"
+                            ],
+                            "_original": "ゼパエル"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "辛かったよね？もう大丈夫だよ"
-                            ]
+                                "It must have been hard, huh? It's okay now."
+                            ],
+                            "_original": "辛かったよね？もう大丈夫だよ"
                         },
                         {
                             "code": 221,
@@ -2201,8 +2219,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ぜ、ゼパエル様！？"
-                            ]
+                                "Z-Zepael-sama!?"
+                            ],
+                            "_original": "ぜ、ゼパエル様！？"
                         },
                         {
                             "code": 101,
@@ -2212,15 +2231,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゼパエル"
-                            ]
+                                "Zepael"
+                            ],
+                            "_original": "ゼパエル"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…ふーん？"
-                            ]
+                                "...Hmm?"
+                            ],
+                            "_original": "…ふーん？"
                         },
                         {
                             "code": 250,
@@ -2320,8 +2341,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ん、んんん…！"
-                            ]
+                                "Mm, mmmh...!"
+                            ],
+                            "_original": "ん、んんん…！"
                         },
                         {
                             "code": 101,
@@ -2338,8 +2360,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "え、エル…"
-                            ]
+                                "E-El..."
+                            ],
+                            "_original": "え、エル…"
                         },
                         {
                             "code": 101,
@@ -2349,15 +2372,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゼパエル"
-                            ]
+                                "Zepael"
+                            ],
+                            "_original": "ゼパエル"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "よく言えました。ごめんね、1人ぼっちにさせちゃって。"
-                            ]
+                                "Well said. I'm sorry for leaving you all alone."
+                            ],
+                            "_original": "よく言えました。ごめんね、1人ぼっちにさせちゃって。"
                         },
                         {
                             "code": 250,
@@ -2457,8 +2482,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "そ、そんなこと…"
-                            ]
+                                "Th-that's not..."
+                            ],
+                            "_original": "そ、そんなこと…"
                         },
                         {
                             "code": 101,
@@ -2468,15 +2494,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゼパエル"
-                            ]
+                                "Zepael"
+                            ],
+                            "_original": "ゼパエル"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "大丈夫。私はいつでも君の味方だよ。"
-                            ]
+                                "It's okay. I'm always on your side."
+                            ],
+                            "_original": "大丈夫。私はいつでも君の味方だよ。"
                         },
                         {
                             "code": 250,
@@ -2576,15 +2604,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…うん、ありがとう、エル…"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "…ごめん、なぜかエルのこと、思い出せなかった…"
-                            ]
+                                "...Yeah, thank you, El... ...I'm sorry, for some reason I\ncouldn't remember you..."
+                            ],
+                            "_original": "…うん、ありがとう、エル…\n…ごめん、なぜかエルのこと、思い出せなかった…"
                         },
                         {
                             "code": 101,
@@ -2594,15 +2616,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゼパエル"
-                            ]
+                                "Zepael"
+                            ],
+                            "_original": "ゼパエル"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "そのことで、今日、ここに来たんだ。"
-                            ]
+                                "That's actually why I came here today."
+                            ],
+                            "_original": "そのことで、今日、ここに来たんだ。"
                         },
                         {
                             "code": 221,
@@ -2645,15 +2669,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…？"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "…どういうこと…？"
-                            ]
+                                "...? ...What do you mean...?"
+                            ],
+                            "_original": "…？\n…どういうこと…？"
                         },
                         {
                             "code": 242,
@@ -2670,15 +2688,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゼパエル"
-                            ]
+                                "Zepael"
+                            ],
+                            "_original": "ゼパエル"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "単刀直入にいうね。あのセラって淫魔、君を殺そうとしてるよ？"
-                            ]
+                                "I'll get straight to the point. That succubus, Sera? She's\ntrying to kill you."
+                            ],
+                            "_original": "単刀直入にいうね。あのセラって淫魔、君を殺そうとしてるよ？"
                         },
                         {
                             "code": 101,
@@ -2695,8 +2715,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…………………え？"
-                            ]
+                                "...................What?"
+                            ],
+                            "_original": "…………………え？"
                         },
                         {
                             "code": 241,
@@ -2718,15 +2739,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゼパエル"
-                            ]
+                                "Zepael"
+                            ],
+                            "_original": "ゼパエル"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "正確には淫魔だから、絞り殺すかな。"
-                            ]
+                                "Well, she's a succubus, so to be precise, she'll probably\nmilk you to death."
+                            ],
+                            "_original": "正確には淫魔だから、絞り殺すかな。"
                         },
                         {
                             "code": 101,
@@ -2743,8 +2766,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "……そ、そんなわけ…"
-                            ]
+                                "...Th-there's no way..."
+                            ],
+                            "_original": "……そ、そんなわけ…"
                         },
                         {
                             "code": 101,
@@ -2761,8 +2785,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "（…セラが…？…そ、そんなわけ…）"
-                            ]
+                                "(...Sera...? Th-there's no way...)"
+                            ],
+                            "_original": "（…セラが…？…そ、そんなわけ…）"
                         },
                         {
                             "code": 101,
@@ -2772,22 +2797,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゼパエル"
-                            ]
+                                "Zepael"
+                            ],
+                            "_original": "ゼパエル"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "君は不思議に思わなかった？"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "ただの淫魔が、精製所内を自由に行き来してることを。"
-                            ]
+                                "Didn't you ever find it strange? That a mere succubus can\nroam freely around the Refinery."
+                            ],
+                            "_original": "君は不思議に思わなかった？\nただの淫魔が、精製所内を自由に行き来してることを。"
                         },
                         {
                             "code": 101,
@@ -2797,22 +2817,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゼパエル"
-                            ]
+                                "Zepael"
+                            ],
+                            "_original": "ゼパエル"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "君も知っているでしょう？"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "淫魔は人族の精が大好きなんだよ？"
-                            ]
+                                "You know this too, right? Succubi absolutely love human\nessence."
+                            ],
+                            "_original": "君も知っているでしょう？\n淫魔は人族の精が大好きなんだよ？"
                         },
                         {
                             "code": 101,
@@ -2822,22 +2837,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゼパエル"
-                            ]
+                                "Zepael"
+                            ],
+                            "_original": "ゼパエル"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "だから、長時間、人族と接触させることは禁止している。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "それは、精製所にいる淫魔だって同じ。"
-                            ]
+                                "That's why prolonged contact with humans is forbidden. The\nsame goes for the succubi at the Refinery."
+                            ],
+                            "_original": "だから、長時間、人族と接触させることは禁止している。\nそれは、精製所にいる淫魔だって同じ。"
                         },
                         {
                             "code": 101,
@@ -2854,8 +2864,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…それは…"
-                            ]
+                                "...That's..."
+                            ],
+                            "_original": "…それは…"
                         },
                         {
                             "code": 101,
@@ -2872,8 +2883,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "（確かにその通りだけど、あの時の書類は確かに本物だった…）"
-                            ]
+                                "(She's right about that, but those documents back then were\ndefinitely genuine...)"
+                            ],
+                            "_original": "（確かにその通りだけど、あの時の書類は確かに本物だった…）"
                         },
                         {
                             "code": 101,
@@ -2883,15 +2895,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゼパエル"
-                            ]
+                                "Zepael"
+                            ],
+                            "_original": "ゼパエル"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ごめんね、あの淫魔に協力してる者が教会にいるみたいなんだ…"
-                            ]
+                                "I'm sorry, but it seems someone in the Church is cooperating\nwith that succubus..."
+                            ],
+                            "_original": "ごめんね、あの淫魔に協力してる者が教会にいるみたいなんだ…"
                         },
                         {
                             "code": 101,
@@ -2901,22 +2915,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゼパエル"
-                            ]
+                                "Zepael"
+                            ],
+                            "_original": "ゼパエル"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "その証拠に、ここの精製所にいる人族、淫魔全員、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "ロセリア教会の名簿に名前があるんだけど…"
-                            ]
+                                "As proof, every human and succubus at this Refinery is\nlisted in the Roselia Church's registry, but..."
+                            ],
+                            "_original": "その証拠に、ここの精製所にいる人族、淫魔全員、\nロセリア教会の名簿に名前があるんだけど…"
                         },
                         {
                             "code": 101,
@@ -2926,33 +2935,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゼパエル"
-                            ]
+                                "Zepael"
+                            ],
+                            "_original": "ゼパエル"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "あの淫魔、名簿に名前がないんだ。"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                ""
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "…え！？"
-                            ]
+                                "That succubus's name isn't in it."
+                            ],
+                            "_original": "あの淫魔、名簿に名前がないんだ。"
                         },
                         {
                             "code": 101,
@@ -2969,15 +2962,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(ロセリア教会の淫魔じゃない？"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "じゃあ、セラはどうしてここに…？)"
-                            ]
+                                "...What!?"
+                            ],
+                            "_original": "…え！？"
                         },
                         {
                             "code": 101,
@@ -2987,22 +2974,16 @@
                                 0,
                                 0,
                                 2,
-                                "ゼパエル"
+                                ""
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "協力者の目星は付いているんだけど、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "今はどこにいるか分からなくて…"
-                            ]
+                                "(She's not one of the Roselia Church's succubi? Then why is\nSera here...?)"
+                            ],
+                            "_original": "(ロセリア教会の淫魔じゃない？\nじゃあ、セラはどうしてここに…？)"
                         },
                         {
                             "code": 101,
@@ -3012,22 +2993,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゼパエル"
-                            ]
+                                "Zepael"
+                            ],
+                            "_original": "ゼパエル"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ともかく、あの淫魔は、この精製所に侵入して、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "君に近づいた。君を油断させるために。"
-                            ]
+                                "I have a good idea who the accomplice is, but right now I\ndon't know where they are..."
+                            ],
+                            "_original": "協力者の目星は付いているんだけど、\n今はどこにいるか分からなくて…"
                         },
                         {
                             "code": 101,
@@ -3037,15 +3013,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゼパエル"
-                            ]
+                                "Zepael"
+                            ],
+                            "_original": "ゼパエル"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "よく思い出してみて…？"
-                            ]
+                                "Anyway, that succubus infiltrated this Refinery and got\nclose to you. To make you let your guard down."
+                            ],
+                            "_original": "ともかく、あの淫魔は、この精製所に侵入して、\n君に近づいた。君を油断させるために。"
                         },
                         {
                             "code": 101,
@@ -3055,15 +3033,37 @@
                                 0,
                                 0,
                                 2,
-                                "ゼパエル"
-                            ]
+                                "Zepael"
+                            ],
+                            "_original": "ゼパエル"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "この精製所、淫魔が乱入してきているんでしょ？"
-                            ]
+                                "Try to remember carefully...?"
+                            ],
+                            "_original": "よく思い出してみて…？"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Zepael"
+                            ],
+                            "_original": "ゼパエル"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "Succubi have been breaking into this Refinery, right?"
+                            ],
+                            "_original": "この精製所、淫魔が乱入してきているんでしょ？"
                         },
                         {
                             "code": 101,
@@ -3091,22 +3091,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゼパエル"
-                            ]
+                                "Zepael"
+                            ],
+                            "_original": "ゼパエル"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "外部からの施設侵入なんて出来ないようになっている。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "…中から、誰かが通さない限り。"
-                            ]
+                                "This facility is built so no one can get in from outside.\n...Unless someone on the inside lets them in."
+                            ],
+                            "_original": "外部からの施設侵入なんて出来ないようになっている。\n…中から、誰かが通さない限り。"
                         },
                         {
                             "code": 101,
@@ -3123,8 +3118,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…それは…"
-                            ]
+                                "...That's..."
+                            ],
+                            "_original": "…それは…"
                         },
                         {
                             "code": 101,
@@ -3141,8 +3137,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "（あの３人も、セラが…？）"
-                            ]
+                                "(Those three, too... Sera did that...?)"
+                            ],
+                            "_original": "（あの３人も、セラが…？）"
                         },
                         {
                             "code": 101,
@@ -3152,33 +3149,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゼパエル"
-                            ]
+                                "Zepael"
+                            ],
+                            "_original": "ゼパエル"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ねえ、君が私のことを思い出せなくなったのはいつから？"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                ""
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "…いつ…？"
-                            ]
+                                "Hey, when did you stop being able to remember me?"
+                            ],
+                            "_original": "ねえ、君が私のことを思い出せなくなったのはいつから？"
                         },
                         {
                             "code": 101,
@@ -3195,8 +3176,28 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(確か、ここに来た初日に夢を…)"
+                                "...When...?"
+                            ],
+                            "_original": "…いつ…？"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                ""
                             ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "(I think, on my first day here, I had a dream...)"
+                            ],
+                            "_original": "(確か、ここに来た初日に夢を…)"
                         },
                         {
                             "code": 221,
@@ -3218,8 +3219,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ごめんね、私の名前、長くて覚えられないよね…"
-                            ]
+                                "Sorry, my name's long, so it's hard to remember, isn't it..."
+                            ],
+                            "_original": "ごめんね、私の名前、長くて覚えられないよね…"
                         },
                         {
                             "code": 101,
@@ -3277,8 +3279,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "（…あの時から、名前を思い出せなかった…）"
-                            ]
+                                "(...Since then, I haven't been able to remember her name...)"
+                            ],
+                            "_original": "（…あの時から、名前を思い出せなかった…）"
                         },
                         {
                             "code": 101,
@@ -3288,22 +3291,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゼパエル"
-                            ]
+                                "Zepael"
+                            ],
+                            "_original": "ゼパエル"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "そう、君がここに来た初日。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "あの淫魔が君に記憶の消去と言って行った処置。あの時からだよ。"
-                            ]
+                                "That's right, your first day here. The procedure that\nsuccubus performed on you, calling it a memory erasure. It's\nbeen since then."
+                            ],
+                            "_original": "そう、君がここに来た初日。\nあの淫魔が君に記憶の消去と言って行った処置。あの時からだよ。"
                         },
                         {
                             "code": 101,
@@ -3338,8 +3336,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(…確かに…そうだけど…)"
-                            ]
+                                "(...That's true... but...)"
+                            ],
+                            "_original": "(…確かに…そうだけど…)"
                         },
                         {
                             "code": 101,
@@ -3356,8 +3355,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "で、でも一体なぜ？そうまでして俺を絞り殺そうと…？"
-                            ]
+                                "B-But why? Why go that far just to drain me to death...?"
+                            ],
+                            "_original": "で、でも一体なぜ？そうまでして俺を絞り殺そうと…？"
                         },
                         {
                             "code": 101,
@@ -3374,8 +3374,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "（正直、絞り殺すタイミングなんて、何度もあったはずなのに…）"
-                            ]
+                                "(Honestly, she must've had plenty of chances to drain me to\ndeath already...)"
+                            ],
+                            "_original": "（正直、絞り殺すタイミングなんて、何度もあったはずなのに…）"
                         },
                         {
                             "code": 101,
@@ -3385,15 +3386,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゼパエル"
-                            ]
+                                "Zepael"
+                            ],
+                            "_original": "ゼパエル"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "それは分からない。でも、彼女の言う事を信じてはダメ。"
-                            ]
+                                "I don't know. But you mustn't believe what she says."
+                            ],
+                            "_original": "それは分からない。でも、彼女の言う事を信じてはダメ。"
                         },
                         {
                             "code": 101,
@@ -3428,8 +3431,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "（…確かに、エルが言ってることは正しい…）"
-                            ]
+                                "(...El's right, that's true...)"
+                            ],
+                            "_original": "（…確かに、エルが言ってることは正しい…）"
                         },
                         {
                             "code": 101,
@@ -3446,8 +3450,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "（…でも、信じられない。本当にセラが…俺を…？）"
-                            ]
+                                "(...But I can't believe it. Sera really... wants to...?)"
+                            ],
+                            "_original": "（…でも、信じられない。本当にセラが…俺を…？）"
                         },
                         {
                             "code": 101,
@@ -3457,15 +3462,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゼパエル"
-                            ]
+                                "Zepael"
+                            ],
+                            "_original": "ゼパエル"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…そっか。"
-                            ]
+                                "...I see."
+                            ],
+                            "_original": "…そっか。"
                         },
                         {
                             "code": 101,
@@ -3475,15 +3482,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゼパエル"
-                            ]
+                                "Zepael"
+                            ],
+                            "_original": "ゼパエル"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "私がいない間に、あの淫魔にそこまで懐柔されちゃったんだね…"
-                            ]
+                                "While I was gone, that succubus won you over that much,\nhuh..."
+                            ],
+                            "_original": "私がいない間に、あの淫魔にそこまで懐柔されちゃったんだね…"
                         },
                         {
                             "code": 101,
@@ -3493,15 +3502,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゼパエル"
-                            ]
+                                "Zepael"
+                            ],
+                            "_original": "ゼパエル"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "可哀想に…"
-                            ]
+                                "You poor thing..."
+                            ],
+                            "_original": "可哀想に…"
                         },
                         {
                             "code": 101,
@@ -3511,15 +3522,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゼパエル"
-                            ]
+                                "Zepael"
+                            ],
+                            "_original": "ゼパエル"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "安心して？私が浄化してあげる。"
-                            ]
+                                "Don't worry, okay? I'll purify you."
+                            ],
+                            "_original": "安心して？私が浄化してあげる。"
                         },
                         {
                             "code": 221,
@@ -3657,15 +3670,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゼパエル"
-                            ]
+                                "Zepael"
+                            ],
+                            "_original": "ゼパエル"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "君は悪い淫魔に騙されているんだよ。"
-                            ]
+                                "You're being deceived by a wicked succubus."
+                            ],
+                            "_original": "君は悪い淫魔に騙されているんだよ。"
                         },
                         {
                             "code": 250,
@@ -3758,15 +3773,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゼパエル"
-                            ]
+                                "Zepael"
+                            ],
+                            "_original": "ゼパエル"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "君にとって大事な私を消して…"
-                            ]
+                                "She erased me, the one who matters to you..."
+                            ],
+                            "_original": "君にとって大事な私を消して…"
                         },
                         {
                             "code": 250,
@@ -3859,15 +3876,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゼパエル"
-                            ]
+                                "Zepael"
+                            ],
+                            "_original": "ゼパエル"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "君を1人にして、君に付け入る悪い淫魔"
-                            ]
+                                "Left you all alone, and then took advantage of you. That\nwicked succubus."
+                            ],
+                            "_original": "君を1人にして、君に付け入る悪い淫魔"
                         },
                         {
                             "code": 250,
@@ -3960,15 +3979,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゼパエル"
-                            ]
+                                "Zepael"
+                            ],
+                            "_original": "ゼパエル"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "騙されないで？君を理解してあげられるのは私だけ。"
-                            ]
+                                "Don't be fooled, okay? I'm the only one who can understand\nyou."
+                            ],
+                            "_original": "騙されないで？君を理解してあげられるのは私だけ。"
                         },
                         {
                             "code": 250,
@@ -4061,15 +4082,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゼパエル"
-                            ]
+                                "Zepael"
+                            ],
+                            "_original": "ゼパエル"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "私はずっとそばにいるからね。君を1人にしないからね。"
-                            ]
+                                "I'll always be by your side. I won't leave you alone."
+                            ],
+                            "_original": "私はずっとそばにいるからね。君を1人にしないからね。"
                         },
                         {
                             "code": 250,
@@ -4169,8 +4192,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…うん…"
-                            ]
+                                "...Okay..."
+                            ],
+                            "_original": "…うん…"
                         },
                         {
                             "code": 250,
@@ -4263,15 +4287,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゼパエル"
-                            ]
+                                "Zepael"
+                            ],
+                            "_original": "ゼパエル"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "いい子♡"
-                            ]
+                                "Good boy♡"
+                            ],
+                            "_original": "いい子♡"
                         },
                         {
                             "code": 250,
@@ -4364,22 +4390,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゼパエル"
-                            ]
+                                "Zepael"
+                            ],
+                            "_original": "ゼパエル"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "大丈夫、私が付いてる。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "一緒に悪い淫魔を倒しに行こう。"
-                            ]
+                                "It's alright, I'm with you. Let's go defeat that wicked\nsuccubus together."
+                            ],
+                            "_original": "大丈夫、私が付いてる。\n一緒に悪い淫魔を倒しに行こう。"
                         },
                         {
                             "code": 101,
@@ -4396,8 +4417,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…うん…"
-                            ]
+                                "...Okay..."
+                            ],
+                            "_original": "…うん…"
                         },
                         {
                             "code": 221,
@@ -4590,15 +4612,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゼパエル"
-                            ]
+                                "Zepael"
+                            ],
+                            "_original": "ゼパエル"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "心配しないで、大丈夫、私が付いてるから！"
-                            ]
+                                "Don't worry, it's okay. I'm right here with you!"
+                            ],
+                            "_original": "心配しないで、大丈夫、私が付いてるから！"
                         },
                         {
                             "code": 101,
@@ -4615,8 +4639,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…うん…"
-                            ]
+                                "...Yeah..."
+                            ],
+                            "_original": "…うん…"
                         },
                         {
                             "code": 235,

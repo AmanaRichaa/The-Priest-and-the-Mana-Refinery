@@ -183,7 +183,7 @@
         );
 
         this.addCommand(
-            "制圧",
+            "Subdue",
             "subdue",
             a.canUse(s)
         );

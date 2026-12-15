@@ -1464,22 +1464,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ロセリア教会は、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "ロセリア神を復活させるための供物を用意しようとしていた。"
-                            ]
+                                "The Roselia Church was preparing an offering to resurrect\nGod Roselia."
+                            ],
+                            "_original": "ロセリア教会は、\nロセリア神を復活させるための供物を用意しようとしていた。"
                         },
                         {
                             "code": 101,
@@ -1489,22 +1484,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "供物は、精錬された者でなければならないらしく、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "そのための施設が、"
-                            ]
+                                "Apparently, the offering had to be someone who had been\nrefined, and the facility built for that purpose"
+                            ],
+                            "_original": "供物は、精錬された者でなければならないらしく、\nそのための施設が、"
                         },
                         {
                             "code": 101,
@@ -1514,15 +1504,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ロセリア魔力精製所だった。"
-                            ]
+                                "was the Roselia Mana Refinery."
+                            ],
+                            "_original": "ロセリア魔力精製所だった。"
                         },
                         {
                             "code": 101,
@@ -1532,22 +1524,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "優秀な人材を精製所に派遣し、淫魔の誘惑という試練を与えて、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "抗いぬいた者を神ロセリアの供物にするために。"
-                            ]
+                                "They sent talented people to the Refinery and put them\nthrough the trial of succubus temptation, so that whoever\nresisted to the very end could become an offering to God\nRoselia."
+                            ],
+                            "_original": "優秀な人材を精製所に派遣し、淫魔の誘惑という試練を与えて、\n抗いぬいた者を神ロセリアの供物にするために。"
                         },
                         {
                             "code": 101,
@@ -1557,22 +1544,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "そして、優秀な人材として、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\N[1]もその候補の1人になってしまった。"
-                            ]
+                                "And as one of those talented people, \\N[1] became one of the\ncandidates."
+                            ],
+                            "_original": "そして、優秀な人材として、\n\\N[1]もその候補の1人になってしまった。"
                         },
                         {
                             "code": 101,
@@ -1582,15 +1564,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "だけど、私は気が付いていなかった。"
-                            ]
+                                "But I hadn't realized..."
+                            ],
+                            "_original": "だけど、私は気が付いていなかった。"
                         },
                         {
                             "code": 221,
@@ -1997,15 +1981,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "私が話を聞いていたことを。"
-                            ]
+                                "...that they knew I'd been listening."
+                            ],
+                            "_original": "私が話を聞いていたことを。"
                         },
                         {
                             "code": 101,
@@ -2015,15 +2001,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "見逃す代わりに条件を出された。"
-                            ]
+                                "In exchange for letting me go, they gave me conditions."
+                            ],
+                            "_original": "見逃す代わりに条件を出された。"
                         },
                         {
                             "code": 101,
@@ -2033,29 +2021,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "・このことは\\N[1]に言わない事。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "・来たる日に教会本部へ\\N[1]が向かう際に、同行せず、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "この街にいること。"
-                            ]
+                                "-Never tell \\N[1] about any of this. -When the day comes and \\N[1]\nleaves for Church Headquarters, don't go with him; stay here\nin this town."
+                            ],
+                            "_original": "・このことは\\N[1]に言わない事。\n・来たる日に教会本部へ\\N[1]が向かう際に、同行せず、\nこの街にいること。"
                         },
                         {
                             "code": 101,
@@ -2065,15 +2041,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "万が一、破ったら、\\N[1]に危害を加えることをちらつかされた。"
-                            ]
+                                "They hinted that if I ever broke those conditions, they\nwould hurt \\N[1]."
+                            ],
+                            "_original": "万が一、破ったら、\\N[1]に危害を加えることをちらつかされた。"
                         },
                         {
                             "code": 101,
@@ -2083,15 +2061,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "私は従うしかなかった。"
-                            ]
+                                "I had no choice but to obey."
+                            ],
+                            "_original": "私は従うしかなかった。"
                         },
                         {
                             "code": 221,

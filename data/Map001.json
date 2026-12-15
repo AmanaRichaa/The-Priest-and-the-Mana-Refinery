@@ -10486,9 +10486,16 @@
                                 "勝敗条件文の設定",
                                 {
                                     "key": "win",
-                                    "text": "エリアの撃退"
+                                    "text": "Repelled Elia"
                                 }
-                            ]
+                            ],
+                            "_original": {
+                                "parameters": {
+                                    "3": {
+                                        "text": "エリアの撃退"
+                                    }
+                                }
+                            }
                         },
                         {
                             "code": 657,
@@ -10532,9 +10539,16 @@
                                 "勝敗条件文の設定",
                                 {
                                     "key": "win",
-                                    "text": "メアリの撃退"
+                                    "text": "Repelled Mary"
                                 }
-                            ]
+                            ],
+                            "_original": {
+                                "parameters": {
+                                    "3": {
+                                        "text": "メアリの撃退"
+                                    }
+                                }
+                            }
                         },
                         {
                             "code": 657,
@@ -10578,9 +10592,16 @@
                                 "勝敗条件文の設定",
                                 {
                                     "key": "win",
-                                    "text": "マユの撃退"
+                                    "text": "Repelled Mayu"
                                 }
-                            ]
+                            ],
+                            "_original": {
+                                "parameters": {
+                                    "3": {
+                                        "text": "マユの撃退"
+                                    }
+                                }
+                            }
                         },
                         {
                             "code": 657,
@@ -10624,9 +10645,16 @@
                                 "勝敗条件文の設定",
                                 {
                                     "key": "win",
-                                    "text": "セラの撃退"
+                                    "text": "Repelled Sera"
                                 }
-                            ]
+                            ],
+                            "_original": {
+                                "parameters": {
+                                    "3": {
+                                        "text": "セラの撃退"
+                                    }
+                                }
+                            }
                         },
                         {
                             "code": 657,
@@ -10670,9 +10698,16 @@
                                 "勝敗条件文の設定",
                                 {
                                     "key": "win",
-                                    "text": "ゼパエルの撃破"
+                                    "text": "Defeated Zepael"
                                 }
-                            ]
+                            ],
+                            "_original": {
+                                "parameters": {
+                                    "3": {
+                                        "text": "ゼパエルの撃破"
+                                    }
+                                }
+                            }
                         },
                         {
                             "code": 657,
@@ -10707,9 +10742,16 @@
                                 "勝敗条件文の設定",
                                 {
                                     "key": "lose",
-                                    "text": "従業員の全滅"
+                                    "text": "Total Loss of Employees"
                                 }
-                            ]
+                            ],
+                            "_original": {
+                                "parameters": {
+                                    "3": {
+                                        "text": "従業員の全滅"
+                                    }
+                                }
+                            }
                         },
                         {
                             "code": 657,

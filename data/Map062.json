@@ -1422,15 +1422,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                ""
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "甘い声を振りまく可憐な偶像。指先が描くハートに皆、囚われる"
-                            ]
+                                "A dainty idol scattering her sweet voice. All are captured\nby the hearts her fingertips draw."
+                            ],
+                            "_original": "\n甘い声を振りまく可憐な偶像。指先が描くハートに皆、囚われる"
                         },
                         {
                             "code": 117,
@@ -1558,8 +1552,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…………て……"
-                            ]
+                                "............ase......"
+                            ],
+                            "_original": "…………て……"
                         },
                         {
                             "code": 213,
@@ -1585,8 +1580,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "また、あの声…"
-                            ]
+                                "That voice, again..."
+                            ],
+                            "_original": "また、あの声…"
                         },
                         {
                             "code": 101,
@@ -1603,8 +1599,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "君は一体、誰なんだ？"
-                            ]
+                                "Who on earth are you?"
+                            ],
+                            "_original": "君は一体、誰なんだ？"
                         },
                         {
                             "code": 101,
@@ -1621,8 +1618,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "俺に何を伝えようとしている？"
-                            ]
+                                "What are you trying to tell me?"
+                            ],
+                            "_original": "俺に何を伝えようとしている？"
                         },
                         {
                             "code": 221,
@@ -1665,8 +1663,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…いて…"
-                            ]
+                                "...ease..."
+                            ],
+                            "_original": "…いて…"
                         },
                         {
                             "code": 101,
@@ -1683,8 +1682,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…き…いて"
-                            ]
+                                "...l...isten"
+                            ],
+                            "_original": "…き…いて"
                         },
                         {
                             "code": 101,
@@ -1701,8 +1701,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ごめん！聞こえない！もっとしっかり伝えて！"
-                            ]
+                                "Sorry! I can't hear you! Say it more clearly!"
+                            ],
+                            "_original": "ごめん！聞こえない！もっとしっかり伝えて！"
                         },
                         {
                             "code": 235,
@@ -1735,8 +1736,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "（また、何も聞こえなくなってしまった…）"
-                            ]
+                                "(Now I can't hear anything again...)"
+                            ],
+                            "_original": "（また、何も聞こえなくなってしまった…）"
                         },
                         {
                             "code": 101,
@@ -1753,8 +1755,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(…あの声…どこかで聞いたことあるような…)"
-                            ]
+                                "(...That voice... I feel like I've heard it somewhere\nbefore...)"
+                            ],
+                            "_original": "(…あの声…どこかで聞いたことあるような…)"
                         },
                         {
                             "code": 101,
@@ -1771,8 +1774,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "（…何故だろう…忘れちゃいけない気がする声…）"
-                            ]
+                                "(...Why is that...? It feels like a voice I mustn't\nforget...)"
+                            ],
+                            "_original": "（…何故だろう…忘れちゃいけない気がする声…）"
                         },
                         {
                             "code": 213,
@@ -1798,8 +1802,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "（…俺は何か、大切なことを忘れている…？）"
-                            ]
+                                "(...Have I forgotten something important...?)"
+                            ],
+                            "_original": "（…俺は何か、大切なことを忘れている…？）"
                         },
                         {
                             "code": 213,

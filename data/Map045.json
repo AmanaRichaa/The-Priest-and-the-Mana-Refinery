@@ -1406,21 +1406,26 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "業務を開始しますか？"
-                            ]
+                                "Begin work?"
+                            ],
+                            "_original": "業務を開始しますか？"
                         },
                         {
                             "code": 102,
                             "indent": 0,
                             "parameters": [
                                 [
-                                    "はい",
-                                    "いいえ"
+                                    "Yes",
+                                    "No"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "はい",
+                                "いいえ"
                             ]
                         },
                         {
@@ -1781,15 +1786,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "お疲れ様です。"
-                            ]
+                                "Thank you for your hard work."
+                            ],
+                            "_original": "お疲れ様です。"
                         },
                         {
                             "code": 108,
@@ -2201,8 +2208,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "あれ？セラがいない。"
-                            ]
+                                "Huh? Sera's not here."
+                            ],
+                            "_original": "あれ？セラがいない。"
                         },
                         {
                             "code": 101,
@@ -2219,8 +2227,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "いつもは先に来てるのに…"
-                            ]
+                                "She's usually here before me..."
+                            ],
+                            "_original": "いつもは先に来てるのに…"
                         },
                         {
                             "code": 101,
@@ -2230,15 +2239,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ごめんなさい、\\N[1]さん…遅くなりました…"
-                            ]
+                                "I'm sorry, \\N[1]-san... I'm late..."
+                            ],
+                            "_original": "ごめんなさい、\\N[1]さん…遅くなりました…"
                         },
                         {
                             "code": 221,
@@ -2281,8 +2292,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "いや、大丈夫だよ。まだ始業時間前だし。"
-                            ]
+                                "No, it's fine. It's not even time to start yet."
+                            ],
+                            "_original": "いや、大丈夫だよ。まだ始業時間前だし。"
                         },
                         {
                             "code": 101,
@@ -2299,8 +2311,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "すみません、色々と時間がかかってしまって…"
-                            ]
+                                "I'm sorry, a lot of things ended up taking longer than\nexpected..."
+                            ],
+                            "_original": "すみません、色々と時間がかかってしまって…"
                         },
                         {
                             "code": 101,
@@ -2344,22 +2357,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "気にしないでください。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "さあ、今日もお仕事頑張りましょう。"
-                            ]
+                                "Please don't worry about it. Now then, let's do our best at\nwork today too."
+                            ],
+                            "_original": "気にしないでください。\nさあ、今日もお仕事頑張りましょう。"
                         },
                         {
                             "code": 101,
@@ -2376,8 +2384,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "あ、ああ…"
-                            ]
+                                "Y-Yeah..."
+                            ],
+                            "_original": "あ、ああ…"
                         },
                         {
                             "code": 101,
@@ -2394,8 +2403,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(大丈夫かな、セラ)"
-                            ]
+                                "(Is Sera okay?)"
+                            ],
+                            "_original": "(大丈夫かな、セラ)"
                         },
                         {
                             "code": 221,

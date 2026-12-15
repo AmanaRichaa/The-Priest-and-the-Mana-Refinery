@@ -1205,8 +1205,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ん、んんんんんんっ♡♡"
-                            ]
+                                "Mm, mmmmmmmh♡♡"
+                            ],
+                            "_original": "ん、んんんんんんっ♡♡"
                         },
                         {
                             "code": 101,
@@ -1223,8 +1224,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(へ、部屋に入ったと思ったら、いきなりぃ…♡♡)"
-                            ]
+                                "(Th-the moment I stepped into the room, she just...♡♡)"
+                            ],
+                            "_original": "(へ、部屋に入ったと思ったら、いきなりぃ…♡♡)"
                         },
                         {
                             "code": 101,
@@ -1241,8 +1243,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(しかも、このキス…やばいぃ…♡♡)"
-                            ]
+                                "(And this kiss... it's way too much...♡♡)"
+                            ],
+                            "_original": "(しかも、このキス…やばいぃ…♡♡)"
                         },
                         {
                             "code": 101,
@@ -1259,8 +1262,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(力が、入らないぃ…♡♡♡)"
-                            ]
+                                "(I can't... put any strength in my body...♡♡♡)"
+                            ],
+                            "_original": "(力が、入らないぃ…♡♡♡)"
                         },
                         {
                             "code": 101,
@@ -1277,8 +1281,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(もっとぉ…♡♡もっとぉ…♡♡)"
-                            ]
+                                "(More...♡♡ More...♡♡)"
+                            ],
+                            "_original": "(もっとぉ…♡♡もっとぉ…♡♡)"
                         },
                         {
                             "code": 246,
@@ -1311,15 +1316,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "一旦終わりです…♡"
-                            ]
+                                "That's all for now...♡"
+                            ],
+                            "_original": "一旦終わりです…♡"
                         },
                         {
                             "code": 101,
@@ -1336,8 +1343,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "あっ…あぁ…♡♡"
-                            ]
+                                "Ah... aah...♡♡"
+                            ],
+                            "_original": "あっ…あぁ…♡♡"
                         },
                         {
                             "code": 221,
@@ -1380,15 +1388,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "クスクス♡私のキスで骨抜きですね♡"
-                            ]
+                                "Hehe♡ My kiss turned you to jelly, didn't it?♡"
+                            ],
+                            "_original": "クスクス♡私のキスで骨抜きですね♡"
                         },
                         {
                             "code": 101,
@@ -1398,58 +1408,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "でも、これは嬉しかったから、しちゃいました…♡"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                ""
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "…う、嬉しい…？♡♡"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "ヒナ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "はい♡前にも言いましたけど…♡"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "私、センパイのこと…好きなんです…♡"
-                            ]
+                                "But I was so happy, I just had to do it...♡"
+                            ],
+                            "_original": "でも、これは嬉しかったから、しちゃいました…♡"
                         },
                         {
                             "code": 101,
@@ -1466,8 +1435,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…うぅ…♡"
-                            ]
+                                "...H-happy...?♡♡"
+                            ],
+                            "_original": "…う、嬉しい…？♡♡"
                         },
                         {
                             "code": 101,
@@ -1477,22 +1447,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "最初に会った時から、ビビっときて…♡"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "話すたびに、センパイのことを考えることが増えていって…♡"
-                            ]
+                                "Yes♡ I told you before, but...♡ I... I like you, Senpai...♡"
+                            ],
+                            "_original": "はい♡前にも言いましたけど…♡\n私、センパイのこと…好きなんです…♡"
                         },
                         {
                             "code": 101,
@@ -1502,15 +1467,16 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
+                                ""
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "気付けば、センパイのこと…目で追っていたんです…♡"
-                            ]
+                                "...Ugh...♡"
+                            ],
+                            "_original": "…うぅ…♡"
                         },
                         {
                             "code": 101,
@@ -1520,22 +1486,57 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "分かったんです…♡"
-                            ]
+                                "From the first time we met, I felt this spark...♡ And every\ntime we talked, I found myself thinking about you more and\nmore...♡"
+                            ],
+                            "_original": "最初に会った時から、ビビっときて…♡\n話すたびに、センパイのことを考えることが増えていって…♡"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ああ…私、センパイのこと好きなんだって…♡"
-                            ]
+                                "Before I knew it, my eyes were always following you,\nSenpai...♡"
+                            ],
+                            "_original": "気付けば、センパイのこと…目で追っていたんです…♡"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "That's when I realized...♡ Oh... I'm in love with Senpai...♡"
+                            ],
+                            "_original": "分かったんです…♡\nああ…私、センパイのこと好きなんだって…♡"
                         },
                         {
                             "code": 357,
@@ -1643,8 +1644,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(…そ、そんな…ヒナちゃん…♡♡)"
-                            ]
+                                "(...N-no way... Hina-chan...♡♡)"
+                            ],
+                            "_original": "(…そ、そんな…ヒナちゃん…♡♡)"
                         },
                         {
                             "code": 231,
@@ -1670,22 +1672,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "でも、センパイのそばには、いつでもセラさんがいて…♡"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "私のこと、全然見てくれないんですもん…♡"
-                            ]
+                                "But Sera-san is always by your side, Senpai...♡ You never\neven look at me...♡"
+                            ],
+                            "_original": "でも、センパイのそばには、いつでもセラさんがいて…♡\n私のこと、全然見てくれないんですもん…♡"
                         },
                         {
                             "code": 101,
@@ -1702,8 +1699,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "せ、セラとは、そういう関係じゃ…"
-                            ]
+                                "S-Sera and I aren't like that..."
+                            ],
+                            "_original": "せ、セラとは、そういう関係じゃ…"
                         },
                         {
                             "code": 101,
@@ -1713,15 +1711,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "口ではそう言ってますけど…♡本当は違いますよね…？♡"
-                            ]
+                                "That's what you say...♡ But that's not really true, is\nit...?♡"
+                            ],
+                            "_original": "口ではそう言ってますけど…♡本当は違いますよね…？♡"
                         },
                         {
                             "code": 101,
@@ -1738,8 +1738,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…そ、それは…♡"
-                            ]
+                                "...Th-that's...♡"
+                            ],
+                            "_original": "…そ、それは…♡"
                         },
                         {
                             "code": 231,
@@ -1765,15 +1766,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "クスクス…♡"
-                            ]
+                                "Hehe...♡"
+                            ],
+                            "_original": "クスクス…♡"
                         },
                         {
                             "code": 101,
@@ -1783,22 +1786,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "だからぁ…♡"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "もっと私を見てもらえるように、アピールしたんですよ？♡"
-                            ]
+                                "So...♡ I made my moves so you'd look at me more, you know?♡"
+                            ],
+                            "_original": "だからぁ…♡\nもっと私を見てもらえるように、アピールしたんですよ？♡"
                         },
                         {
                             "code": 101,
@@ -1808,22 +1806,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "2人っきりになるお誘いもしましたし…♡"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "みんなにお願い♡して、精製作業を止めちゃったり…♡"
-                            ]
+                                "I invited you to be alone with me...♡ And I asked♡ everyone\nnicely to stop the Refining Work...♡"
+                            ],
+                            "_original": "2人っきりになるお誘いもしましたし…♡\nみんなにお願い♡して、精製作業を止めちゃったり…♡"
                         },
                         {
                             "code": 101,
@@ -1840,8 +1833,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "な！？そんなことのために…♡"
-                            ]
+                                "Wha?! All that just for this...♡"
+                            ],
+                            "_original": "な！？そんなことのために…♡"
                         },
                         {
                             "code": 101,
@@ -1851,22 +1845,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "そんなことって酷いですよぉ…♡"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "私にとっては、とっても大事なことなんですから…♡"
-                            ]
+                                "\"Just for this\"? That's so mean...♡ It's really, really\nimportant to me, you know...♡"
+                            ],
+                            "_original": "そんなことって酷いですよぉ…♡\n私にとっては、とっても大事なことなんですから…♡"
                         },
                         {
                             "code": 101,
@@ -1876,15 +1865,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "センパイが大好き…なんですから…♡"
-                            ]
+                                "Because I love you so much, Senpai...♡"
+                            ],
+                            "_original": "センパイが大好き…なんですから…♡"
                         },
                         {
                             "code": 357,
@@ -1992,8 +1983,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "う…♡♡"
-                            ]
+                                "Ugh...♡♡"
+                            ],
+                            "_original": "う…♡♡"
                         },
                         {
                             "code": 231,
@@ -2019,15 +2011,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ところで、センパイは、セラさんとどこまでしたんですか？♡"
-                            ]
+                                "By the way, Senpai, how far have you gone with Sera-san?♡"
+                            ],
+                            "_original": "ところで、センパイは、セラさんとどこまでしたんですか？♡"
                         },
                         {
                             "code": 101,
@@ -2044,8 +2038,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ど、どこまでって…♡"
-                            ]
+                                "H-how far...?♡"
+                            ],
+                            "_original": "ど、どこまでって…♡"
                         },
                         {
                             "code": 101,
@@ -2055,22 +2050,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "キスは、してると思いますが…♡"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "キス以上のこともしてるんですか？♡"
-                            ]
+                                "I'm guessing you've kissed...♡ Have you done anything more\nthan kissing?♡"
+                            ],
+                            "_original": "キスは、してると思いますが…♡\nキス以上のこともしてるんですか？♡"
                         },
                         {
                             "code": 101,
@@ -2087,8 +2077,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "そ、それは…♡"
-                            ]
+                                "Th-that's...♡"
+                            ],
+                            "_original": "そ、それは…♡"
                         },
                         {
                             "code": 231,
@@ -2114,15 +2105,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ふ〜ん…♡そうなんですねぇ…♡"
-                            ]
+                                "Hmm～...♡ I see...♡"
+                            ],
+                            "_original": "ふ〜ん…♡そうなんですねぇ…♡"
                         },
                         {
                             "code": 221,
@@ -2165,15 +2158,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ねえ、センパイ…♡"
-                            ]
+                                "Hey, Senpai...♡"
+                            ],
+                            "_original": "ねえ、センパイ…♡"
                         },
                         {
                             "code": 101,
@@ -2183,69 +2178,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "私と付き合いませんか？♡"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                ""
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "な、何を…♡"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "ヒナ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "だって、セラさんとは、そういう関係じゃないんですよね…？♡"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "ヒナ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "じゃあ、私と付き合っても問題ないですよね…？♡"
-                            ]
+                                "Why don't you go out with me?♡"
+                            ],
+                            "_original": "私と付き合いませんか？♡"
                         },
                         {
                             "code": 101,
@@ -2262,8 +2205,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "そ、それは…♡"
-                            ]
+                                "Wh-what are you...♡"
+                            ],
+                            "_original": "な、何を…♡"
                         },
                         {
                             "code": 101,
@@ -2273,15 +2217,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "それにぃ…♡"
-                            ]
+                                "I mean, you and Sera-san aren't like that, right...?♡"
+                            ],
+                            "_original": "だって、セラさんとは、そういう関係じゃないんですよね…？♡"
                         },
                         {
                             "code": 101,
@@ -2291,15 +2237,76 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "Then there's no problem with you going out with me, is\nthere...?♡"
+                            ],
+                            "_original": "じゃあ、私と付き合っても問題ないですよね…？♡"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                ""
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "私のキス、気持ちよかったですよね…？♡"
-                            ]
+                                "Th-that's...♡"
+                            ],
+                            "_original": "そ、それは…♡"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "Besides...♡"
+                            ],
+                            "_original": "それにぃ…♡"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "My kiss felt good, didn't it...?♡"
+                            ],
+                            "_original": "私のキス、気持ちよかったですよね…？♡"
                         },
                         {
                             "code": 101,
@@ -2327,22 +2334,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "セラさんとのキスはぁ…治療のためのキス…♡"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "ちゅっ♡ってして終わりかもですけど…♡"
-                            ]
+                                "Kisses with Sera-san are... just kisses for treatment...♡\nMaybe just a little smooch♡ and that's it...♡"
+                            ],
+                            "_original": "セラさんとのキスはぁ…治療のためのキス…♡\nちゅっ♡ってして終わりかもですけど…♡"
                         },
                         {
                             "code": 101,
@@ -2352,15 +2354,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "私のキスは、大人のキス、です…♡"
-                            ]
+                                "But my kisses are grown-up kisses...♡"
+                            ],
+                            "_original": "私のキスは、大人のキス、です…♡"
                         },
                         {
                             "code": 101,
@@ -2370,22 +2374,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "想像してみてください♡"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "さっきのキスされながらぁ…♡ピュッピュできたら…♡"
-                            ]
+                                "Just imagine it♡ Getting kissed like that just now...♡ while\nyou squirt it all out...♡"
+                            ],
+                            "_original": "想像してみてください♡\nさっきのキスされながらぁ…♡ピュッピュできたら…♡"
                         },
                         {
                             "code": 101,
@@ -2395,15 +2394,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "とっても気持ちいいと思いませんかぁ…？♡"
-                            ]
+                                "Don't you think that would feel amazing...?♡"
+                            ],
+                            "_original": "とっても気持ちいいと思いませんかぁ…？♡"
                         },
                         {
                             "code": 101,
@@ -2420,8 +2421,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "う…♡♡"
-                            ]
+                                "Ugh...♡♡"
+                            ],
+                            "_original": "う…♡♡"
                         },
                         {
                             "code": 101,
@@ -2431,22 +2433,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "センパイ♡私なら、セラさんにはできないキス♡"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "エッチなキス♡たくさんしてあげますよ…？♡"
-                            ]
+                                "Senpai♡ I can give you the kisses Sera-san can't♡ Naughty\nkisses♡ as many as you want...♡"
+                            ],
+                            "_original": "センパイ♡私なら、セラさんにはできないキス♡\nエッチなキス♡たくさんしてあげますよ…？♡"
                         },
                         {
                             "code": 101,
@@ -2456,15 +2453,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ねえ、センパイ♡"
-                            ]
+                                "Hey, Senpai♡"
+                            ],
+                            "_original": "ねえ、センパイ♡"
                         },
                         {
                             "code": 231,
@@ -2612,15 +2611,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "私と付き合いませんか…？♡"
-                            ]
+                                "Won't you go out with me...?♡"
+                            ],
+                            "_original": "私と付き合いませんか…？♡"
                         },
                         {
                             "code": 231,
@@ -2768,22 +2769,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "付き合ってくれるなら、さっきの続き…♡"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "恋人同士のラブラブキス♡しましょう…？♡"
-                            ]
+                                "If you'll be mine, we can pick up where we left off...♡\nLovey-dovey kisses like real lovers♡ Okay...?♡"
+                            ],
+                            "_original": "付き合ってくれるなら、さっきの続き…♡\n恋人同士のラブラブキス♡しましょう…？♡"
                         },
                         {
                             "code": 101,
@@ -2793,15 +2789,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "センパイも分かってますよね？♡"
-                            ]
+                                "You know what I mean, right, Senpai?♡"
+                            ],
+                            "_original": "センパイも分かってますよね？♡"
                         },
                         {
                             "code": 101,
@@ -2811,22 +2809,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "センパイのことがこんなに大好きでぇ…♡"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "きもちよ〜くしてくれる子は、セラさんですか…？♡"
-                            ]
+                                "The girl who loves you this much, Senpai...♡ and makes you\nfeel sooo good... is that Sera-san...?♡"
+                            ],
+                            "_original": "センパイのことがこんなに大好きでぇ…♡\nきもちよ〜くしてくれる子は、セラさんですか…？♡"
                         },
                         {
                             "code": 231,
@@ -2974,15 +2967,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "それともぉ…♡"
-                            ]
+                                "Or is it...♡"
+                            ],
+                            "_original": "それともぉ…♡"
                         },
                         {
                             "code": 231,
@@ -3130,15 +3125,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "私、ですか…？♡"
-                            ]
+                                "Me...?♡"
+                            ],
+                            "_original": "私、ですか…？♡"
                         },
                         {
                             "code": 231,
@@ -3286,15 +3283,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "センパイ、答えてください♡"
-                            ]
+                                "Answer me, Senpai♡"
+                            ],
+                            "_original": "センパイ、答えてください♡"
                         },
                         {
                             "code": 231,
@@ -3442,15 +3441,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "センパイはぁ…♡"
-                            ]
+                                "Senpai...♡"
+                            ],
+                            "_original": "センパイはぁ…♡"
                         },
                         {
                             "code": 231,
@@ -3598,28 +3599,34 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "誰と付き合いたいですかぁ…？♡"
-                            ]
+                                "Who do you want to go out with...?♡"
+                            ],
+                            "_original": "誰と付き合いたいですかぁ…？♡"
                         },
                         {
                             "code": 102,
                             "indent": 0,
                             "parameters": [
                                 [
-                                    "ヒナちゃん…♡",
-                                    "ヒナちゃんですぅ…♡"
+                                    "Hina-chan...♡",
+                                    "Hina-chan...♡ It's Hina-chan...♡"
                                 ],
                                 1,
                                 0,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "ヒナちゃん…♡",
+                                "ヒナちゃんですぅ…♡"
                             ]
                         },
                         {
@@ -3661,15 +3668,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "あは♡嬉しいです♡"
-                            ]
+                                "Aha♡ I'm so happy♡"
+                            ],
+                            "_original": "あは♡嬉しいです♡"
                         },
                         {
                             "code": 101,
@@ -3679,15 +3688,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "じゃあ…センパイも私のものです♡"
-                            ]
+                                "Then... you're mine now too, Senpai♡"
+                            ],
+                            "_original": "じゃあ…センパイも私のものです♡"
                         },
                         {
                             "code": 357,
@@ -3895,15 +3906,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "もう逃げられませんよ、センパイ♡"
-                            ]
+                                "There's no escaping now, Senpai♡"
+                            ],
+                            "_original": "もう逃げられませんよ、センパイ♡"
                         },
                         {
                             "code": 101,
@@ -3913,15 +3926,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "私のチャームはぁ、時間がかかるんです♡"
-                            ]
+                                "My charm takes time to work, you see♡"
+                            ],
+                            "_original": "私のチャームはぁ、時間がかかるんです♡"
                         },
                         {
                             "code": 101,
@@ -3931,22 +3946,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "恋の種を蒔いてぇ…♡"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "ドキドキすると…どんどん成長して…♡"
-                            ]
+                                "I plant the seed of love...♡ and every time your heart\npounds... it grows and grows...♡"
+                            ],
+                            "_original": "恋の種を蒔いてぇ…♡\nドキドキすると…どんどん成長して…♡"
                         },
                         {
                             "code": 101,
@@ -3956,15 +3966,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "恋の花が咲いたら、刈り取るだけ♡"
-                            ]
+                                "And once the flower of love blooms, all that's left is to\nreap it♡"
+                            ],
+                            "_original": "恋の花が咲いたら、刈り取るだけ♡"
                         },
                         {
                             "code": 101,
@@ -3974,15 +3986,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "一生解けない私の恋奴隷の完成です…♡"
-                            ]
+                                "And then you're complete... my Love Slave, forever, under a\nspell that'll never break...♡"
+                            ],
+                            "_original": "一生解けない私の恋奴隷の完成です…♡"
                         },
                         {
                             "code": 101,
@@ -3992,22 +4006,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "じゃあ、センパイ♡"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "私と恋人同士のイチャイチャキス♡しましょう♡"
-                            ]
+                                "Now then, Senpai♡ Let's share a lovey-dovey kiss, just like\nreal lovers♡"
+                            ],
+                            "_original": "じゃあ、センパイ♡\n私と恋人同士のイチャイチャキス♡しましょう♡"
                         },
                         {
                             "code": 231,
@@ -4122,15 +4131,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "んっ♡センパイ…♡"
-                            ]
+                                "Mmh♡ Senpai...♡"
+                            ],
+                            "_original": "んっ♡センパイ…♡"
                         },
                         {
                             "code": 101,
@@ -4140,15 +4151,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "しゅきぃ…だいしゅきぃ…♡"
-                            ]
+                                "I wuv you... I wuv you so much...♡"
+                            ],
+                            "_original": "しゅきぃ…だいしゅきぃ…♡"
                         },
                         {
                             "code": 101,
@@ -4158,15 +4171,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "センパイを見てるだけでぇ…ドキドキ、してぇ…♡"
-                            ]
+                                "Just looking at you, Senpai... made my heart pound...♡"
+                            ],
+                            "_original": "センパイを見てるだけでぇ…ドキドキ、してぇ…♡"
                         },
                         {
                             "code": 101,
@@ -4176,22 +4191,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "センパイの、ことぉ…♡"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "どんどん、欲しくなっていったんですよぉ…♡"
-                            ]
+                                "I wanted you... more and more, Senpai...♡"
+                            ],
+                            "_original": "センパイの、ことぉ…♡\nどんどん、欲しくなっていったんですよぉ…♡"
                         },
                         {
                             "code": 101,
@@ -4201,15 +4211,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "でも、センパイはぁ…もう私の、ものぉ…♡"
-                            ]
+                                "But now, Senpai... you're already mine...♡"
+                            ],
+                            "_original": "でも、センパイはぁ…もう私の、ものぉ…♡"
                         },
                         {
                             "code": 101,
@@ -4219,15 +4231,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "もう誰にも取られない…♡私だけの、もの…♡"
-                            ]
+                                "No one can ever take you away...♡ You're all mine...♡"
+                            ],
+                            "_original": "もう誰にも取られない…♡私だけの、もの…♡"
                         },
                         {
                             "code": 221,
@@ -4284,15 +4298,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "センパイ♡いつでもイっていいですからね…？♡"
-                            ]
+                                "Senpai♡ You can cum whenever you want, okay...?♡"
+                            ],
+                            "_original": "センパイ♡いつでもイっていいですからね…？♡"
                         },
                         {
                             "code": 101,
@@ -4302,15 +4318,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "可愛い後輩のキスに溺れてぇ…♡"
-                            ]
+                                "Drowning in your cute junior's kisses...♡"
+                            ],
+                            "_original": "可愛い後輩のキスに溺れてぇ…♡"
                         },
                         {
                             "code": 101,
@@ -4320,15 +4338,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "大事なものを手放したぁ…♡"
-                            ]
+                                "Letting go of what matters most to you...♡"
+                            ],
+                            "_original": "大事なものを手放したぁ…♡"
                         },
                         {
                             "code": 101,
@@ -4338,15 +4358,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "背徳的な気持ち良さ…♡"
-                            ]
+                                "That forbidden, guilty pleasure...♡"
+                            ],
+                            "_original": "背徳的な気持ち良さ…♡"
                         },
                         {
                             "code": 101,
@@ -4356,15 +4378,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "さあ、全部吐き出してください、センパイ♡"
-                            ]
+                                "Come on, let it all out, Senpai♡"
+                            ],
+                            "_original": "さあ、全部吐き出してください、センパイ♡"
                         },
                         {
                             "code": 117,
@@ -4404,15 +4428,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "出しちゃいましたね…♡"
-                            ]
+                                "You came...♡"
+                            ],
+                            "_original": "出しちゃいましたね…♡"
                         },
                         {
                             "code": 101,
@@ -4422,15 +4448,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "でも、とっても気持ちよかったですよね？♡"
-                            ]
+                                "But it felt really, really good, didn't it?♡"
+                            ],
+                            "_original": "でも、とっても気持ちよかったですよね？♡"
                         },
                         {
                             "code": 101,
@@ -4440,15 +4468,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "本当は気になってる人がいるのにぃ…♡"
-                            ]
+                                "Even though there's someone you actually have feelings\nfor...♡"
+                            ],
+                            "_original": "本当は気になってる人がいるのにぃ…♡"
                         },
                         {
                             "code": 101,
@@ -4458,15 +4488,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "気持ち良さに負けて、その人を裏切っちゃうの…♡"
-                            ]
+                                "You gave in to the pleasure and betrayed her...♡"
+                            ],
+                            "_original": "気持ち良さに負けて、その人を裏切っちゃうの…♡"
                         },
                         {
                             "code": 231,
@@ -4602,15 +4634,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "もっと刻みましょう…♡この快感を忘れないように…♡"
-                            ]
+                                "Let's carve it in deeper...♡ So you never forget this\npleasure...♡"
+                            ],
+                            "_original": "もっと刻みましょう…♡この快感を忘れないように…♡"
                         },
                         {
                             "code": 101,
@@ -4620,15 +4654,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "気持ちいいで、全部塗り替えちゃいましょう♡"
-                            ]
+                                "Let's paint over everything with how good it feels♡"
+                            ],
+                            "_original": "気持ちいいで、全部塗り替えちゃいましょう♡"
                         },
                         {
                             "code": 117,
@@ -4668,15 +4704,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "まだまだですよ、センパイ♡"
-                            ]
+                                "We're not done yet, Senpai♡"
+                            ],
+                            "_original": "まだまだですよ、センパイ♡"
                         },
                         {
                             "code": 231,
@@ -4812,15 +4850,17 @@
                                 0,
                                 0,
                                 2,
-                                "ヒナ"
-                            ]
+                                "Hina"
+                            ],
+                            "_original": "ヒナ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "もっともっとイけますよね…？♡"
-                            ]
+                                "You can cum way more than that, right...?♡"
+                            ],
+                            "_original": "もっともっとイけますよね…？♡"
                         },
                         {
                             "code": 117,
@@ -4929,8 +4969,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…ここは…"
-                            ]
+                                "...Where am I..."
+                            ],
+                            "_original": "…ここは…"
                         },
                         {
                             "code": 101,
@@ -4947,8 +4988,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "……確か、ヒナちゃんと…"
-                            ]
+                                "...I was with Hina-chan, and..."
+                            ],
+                            "_original": "……確か、ヒナちゃんと…"
                         },
                         {
                             "code": 213,
@@ -4974,8 +5016,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "そうだ、ヒナちゃんは…？"
-                            ]
+                                "Right, where's Hina-chan...?"
+                            ],
+                            "_original": "そうだ、ヒナちゃんは…？"
                         },
                         {
                             "code": 213,
@@ -5001,8 +5044,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "……いない。とりあえず、所長室に戻ろう…"
-                            ]
+                                "...She's gone. For now, I should head back to the Director's\noffice..."
+                            ],
+                            "_original": "……いない。とりあえず、所長室に戻ろう…"
                         },
                         {
                             "code": 221,

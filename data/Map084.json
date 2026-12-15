@@ -1415,13 +1415,17 @@
                             "indent": 0,
                             "parameters": [
                                 [
-                                    "はい",
-                                    "はい"
+                                    "Yes",
+                                    "Yes"
                                 ],
                                 1,
                                 0,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "はい",
+                                "はい"
                             ]
                         },
                         {
@@ -1517,15 +1521,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "（精製作業後、俺はすぐに自室へ戻った。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "セラが驚いていたが、今は関係ない。）"
-                            ]
+                                "(After the refining work, I went straight back to my room.\nSera looked surprised, but that didn't matter right now.)"
+                            ],
+                            "_original": "（精製作業後、俺はすぐに自室へ戻った。\nセラが驚いていたが、今は関係ない。）"
                         },
                         {
                             "code": 101,
@@ -1542,8 +1540,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "（早く、明日になれ。俺はそれしか考えられなかった。）"
-                            ]
+                                "(Hurry up and be tomorrow already. That was all I could\nthink about.)"
+                            ],
+                            "_original": "（早く、明日になれ。俺はそれしか考えられなかった。）"
                         },
                         {
                             "code": 249,
@@ -1764,8 +1763,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…あれ…？魔法陣が１つだけ…？"
-                            ]
+                                "...Huh...? There's only one magic circle...?"
+                            ],
+                            "_original": "…あれ…？魔法陣が１つだけ…？"
                         },
                         {
                             "code": 123,

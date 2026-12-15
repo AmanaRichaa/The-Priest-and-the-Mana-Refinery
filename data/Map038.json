@@ -1406,21 +1406,26 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "業務を開始しますか？"
-                            ]
+                                "Begin work?"
+                            ],
+                            "_original": "業務を開始しますか？"
                         },
                         {
                             "code": 102,
                             "indent": 0,
                             "parameters": [
                                 [
-                                    "はい",
-                                    "いいえ"
+                                    "Yes",
+                                    "No"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "はい",
+                                "いいえ"
                             ]
                         },
                         {
@@ -1460,8 +1465,9 @@
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "（その日、俺は全然集中できなかった…）"
-                            ]
+                                "(That day, I couldn't focus at all...)"
+                            ],
+                            "_original": "（その日、俺は全然集中できなかった…）"
                         },
                         {
                             "code": 101,
@@ -1478,15 +1484,9 @@
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "（頭の中がヒナちゃんの事だけで、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 2,
-                            "parameters": [
-                                "他のことがどうでもよくなっていた）"
-                            ]
+                                "(My head was filled with nothing but Hina-chan, and nothing\nelse seemed to matter anymore.)"
+                            ],
+                            "_original": "（頭の中がヒナちゃんの事だけで、\n他のことがどうでもよくなっていた）"
                         },
                         {
                             "code": 101,
@@ -1503,8 +1503,9 @@
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "（何とか、その日の精製業務を終えることができた。）"
-                            ]
+                                "(Somehow, I managed to get through that day's refining\nwork.)"
+                            ],
+                            "_original": "（何とか、その日の精製業務を終えることができた。）"
                         },
                         {
                             "code": 201,
@@ -1888,15 +1889,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "お疲れ様です。"
-                            ]
+                                "Thank you for your hard work."
+                            ],
+                            "_original": "お疲れ様です。"
                         },
                         {
                             "code": 108,
@@ -1987,15 +1990,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "お疲れ様です。"
-                            ]
+                                "Good work today."
+                            ],
+                            "_original": "お疲れ様です。"
                         },
                         {
                             "code": 111,
@@ -2030,15 +2035,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "ヒナさんのこと、見抜けなくてごめんなさい…"
-                            ]
+                                "I'm sorry I didn't see through Hina-san..."
+                            ],
+                            "_original": "ヒナさんのこと、見抜けなくてごめんなさい…"
                         },
                         {
                             "code": 101,
@@ -2055,15 +2062,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "セラのせいじゃないよ、彼女を派遣したのは教会だし…"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "結果、何事もなかったんだから。"
-                            ]
+                                "It's not your fault, Sera. The Church is the one that sent\nher... and in the end, nothing happened."
+                            ],
+                            "_original": "セラのせいじゃないよ、彼女を派遣したのは教会だし…\n結果、何事もなかったんだから。"
                         },
                         {
                             "code": 101,
@@ -2073,15 +2074,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "ありがとうございます。"
-                            ]
+                                "Thank you."
+                            ],
+                            "_original": "ありがとうございます。"
                         },
                         {
                             "code": 0,
@@ -2206,15 +2209,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "お疲れ様です。"
-                            ]
+                                "Thank you for your hard work."
+                            ],
+                            "_original": "お疲れ様です。"
                         },
                         {
                             "code": 108,

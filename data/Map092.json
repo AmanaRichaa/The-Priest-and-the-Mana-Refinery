@@ -1255,8 +1255,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(…どうして…)"
-                            ]
+                                "(...Why...)"
+                            ],
+                            "_original": "(…どうして…)"
                         },
                         {
                             "code": 101,
@@ -1273,8 +1274,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(…どうしてだろう…)"
-                            ]
+                                "(...Why is it...)"
+                            ],
+                            "_original": "(…どうしてだろう…)"
                         },
                         {
                             "code": 101,
@@ -1291,8 +1293,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(……止まらない……)"
-                            ]
+                                "(......It won't stop......)"
+                            ],
+                            "_original": "(……止まらない……)"
                         },
                         {
                             "code": 101,
@@ -1309,8 +1312,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(…涙が…）"
-                            ]
+                                "(...The tears...)"
+                            ],
+                            "_original": "(…涙が…）"
                         },
                         {
                             "code": 101,
@@ -1327,8 +1331,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "（…止まらない…)"
-                            ]
+                                "(...won't stop...)"
+                            ],
+                            "_original": "（…止まらない…)"
                         },
                         {
                             "code": 101,
@@ -1345,8 +1350,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(…………でも…)"
-                            ]
+                                "(............But...)"
+                            ],
+                            "_original": "(…………でも…)"
                         },
                         {
                             "code": 222,
@@ -1447,8 +1453,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(…大丈夫…)"
-                            ]
+                                "(...It's okay...)"
+                            ],
+                            "_original": "(…大丈夫…)"
                         },
                         {
                             "code": 205,
@@ -1496,8 +1503,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(…だって…)"
-                            ]
+                                "(...Because...)"
+                            ],
+                            "_original": "(…だって…)"
                         },
                         {
                             "code": 205,
@@ -1545,8 +1553,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(…エルがいるから…)"
-                            ]
+                                "(...El is here...)"
+                            ],
+                            "_original": "(…エルがいるから…)"
                         },
                         {
                             "code": 205,
@@ -1594,8 +1603,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(…エルの言うことを聞いていればいいんだから…)"
-                            ]
+                                "(...All I have to do is listen to El...)"
+                            ],
+                            "_original": "(…エルの言うことを聞いていればいいんだから…)"
                         },
                         {
                             "code": 205,
@@ -1643,8 +1653,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(…そうだ…)"
-                            ]
+                                "(...That's right...)"
+                            ],
+                            "_original": "(…そうだ…)"
                         },
                         {
                             "code": 205,
@@ -1692,8 +1703,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(…そうに決まってる…)"
-                            ]
+                                "(...It has to be...)"
+                            ],
+                            "_original": "(…そうに決まってる…)"
                         },
                         {
                             "code": 212,
@@ -1968,8 +1980,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…俺は働いた。"
-                            ]
+                                "...I worked."
+                            ],
+                            "_original": "…俺は働いた。"
                         },
                         {
                             "code": 101,
@@ -1986,8 +1999,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "魔力精製所の所長として。"
-                            ]
+                                "As Director of the Mana Refinery."
+                            ],
+                            "_original": "魔力精製所の所長として。"
                         },
                         {
                             "code": 101,
@@ -2004,8 +2018,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "みんな喜んでくれた。"
-                            ]
+                                "Everyone was happy with me."
+                            ],
+                            "_original": "みんな喜んでくれた。"
                         },
                         {
                             "code": 101,
@@ -2022,8 +2037,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "みんな褒めてくれた。"
-                            ]
+                                "Everyone praised me."
+                            ],
+                            "_original": "みんな褒めてくれた。"
                         },
                         {
                             "code": 101,
@@ -2040,8 +2056,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "これも全て。"
-                            ]
+                                "And all of it..."
+                            ],
+                            "_original": "これも全て。"
                         },
                         {
                             "code": 101,
@@ -2058,8 +2075,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "エルがいるからだ。"
-                            ]
+                                "Is because El is here."
+                            ],
+                            "_original": "エルがいるからだ。"
                         },
                         {
                             "code": 101,
@@ -2076,8 +2094,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "俺にはエルがいればいいんだ。"
-                            ]
+                                "All I need is El."
+                            ],
+                            "_original": "俺にはエルがいればいいんだ。"
                         },
                         {
                             "code": 222,
@@ -2178,8 +2197,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "そうだ。"
-                            ]
+                                "That's right."
+                            ],
+                            "_original": "そうだ。"
                         },
                         {
                             "code": 205,
@@ -2227,8 +2247,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "俺にはエルがいればいいんだ。"
-                            ]
+                                "All I need is El."
+                            ],
+                            "_original": "俺にはエルがいればいいんだ。"
                         },
                         {
                             "code": 205,
@@ -2276,8 +2297,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "エルが俺のすべて"
-                            ]
+                                "El is my everything"
+                            ],
+                            "_original": "エルが俺のすべて"
                         },
                         {
                             "code": 205,
@@ -2325,8 +2347,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "エルの言うことが俺のしたい事。"
-                            ]
+                                "Whatever El says is what I want to do."
+                            ],
+                            "_original": "エルの言うことが俺のしたい事。"
                         },
                         {
                             "code": 205,
@@ -2374,8 +2397,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "エルのためなら。"
-                            ]
+                                "For El's sake..."
+                            ],
+                            "_original": "エルのためなら。"
                         },
                         {
                             "code": 205,
@@ -2423,8 +2447,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "俺はどうなっても嬉しい。"
-                            ]
+                                "I'd be happy no matter what becomes of me."
+                            ],
+                            "_original": "俺はどうなっても嬉しい。"
                         },
                         {
                             "code": 212,

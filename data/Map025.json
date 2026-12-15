@@ -1830,15 +1830,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "初日、お疲れ様でした。"
-                            ]
+                                "Thank you for all your hard work on your first day."
+                            ],
+                            "_original": "初日、お疲れ様でした。"
                         },
                         {
                             "code": 117,

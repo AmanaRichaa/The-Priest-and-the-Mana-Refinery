@@ -3292,9 +3292,16 @@
                                 "勝敗条件文の設定",
                                 {
                                     "key": "win",
-                                    "text": "・タスク完了"
+                                    "text": "・Task Complete"
                                 }
-                            ]
+                            ],
+                            "_original": {
+                                "parameters": {
+                                    "3": {
+                                        "text": "・タスク完了"
+                                    }
+                                }
+                            }
                         },
                         {
                             "code": 657,
@@ -3319,9 +3326,16 @@
                                 "勝敗条件文の設定",
                                 {
                                     "key": "win",
-                                    "text": "・タスク数：3"
+                                    "text": "・Task Count: 3"
                                 }
-                            ]
+                            ],
+                            "_original": {
+                                "parameters": {
+                                    "3": {
+                                        "text": "・タスク数：3"
+                                    }
+                                }
+                            }
                         },
                         {
                             "code": 657,
@@ -3346,9 +3360,16 @@
                                 "勝敗条件文の設定",
                                 {
                                     "key": "lose",
-                                    "text": "味方の全滅"
+                                    "text": "All allies wiped out"
                                 }
-                            ]
+                            ],
+                            "_original": {
+                                "parameters": {
+                                    "3": {
+                                        "text": "味方の全滅"
+                                    }
+                                }
+                            }
                         },
                         {
                             "code": 657,
@@ -7901,21 +7922,26 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "本日の調査を完了しますか？"
-                            ]
+                                "Complete today's investigation?"
+                            ],
+                            "_original": "本日の調査を完了しますか？"
                         },
                         {
                             "code": 102,
                             "indent": 0,
                             "parameters": [
                                 [
-                                    "はい",
-                                    "いいえ"
+                                    "Yes",
+                                    "No"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "はい",
+                                "いいえ"
                             ]
                         },
                         {
@@ -7941,8 +7967,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "ゲームクリア！"
-                            ]
+                                "Game Clear!"
+                            ],
+                            "_original": "ゲームクリア！"
                         },
                         {
                             "code": 221,
@@ -8863,22 +8890,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "お疲れ様でした。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "いつでも待ってますね？♡"
-                            ]
+                                "Thank you for your hard work. I'll be waiting for you\nanytime, okay?♡"
+                            ],
+                            "_original": "お疲れ様でした。\nいつでも待ってますね？♡"
                         },
                         {
                             "code": 117,
@@ -14218,16 +14240,23 @@
                             "indent": 0,
                             "parameters": [
                                 [
-                                    "入室",
-                                    "ﾀｽｸ",
-                                    "退室",
-                                    "スキル",
-                                    "おねだり"
+                                    "Enter Room",
+                                    "Task",
+                                    "Leave Room",
+                                    "Skill",
+                                    "Begging"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "入室",
+                                "ﾀｽｸ",
+                                "退室",
+                                "スキル",
+                                "おねだり"
                             ]
                         },
                         {
@@ -14254,13 +14283,17 @@
                             "indent": 1,
                             "parameters": [
                                 [
-                                    "誘惑受容0",
-                                    "誘惑受容1"
+                                    "Temptation Acceptance 0",
+                                    "Temptation Acceptance 1"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "誘惑受容0",
+                                "誘惑受容1"
                             ]
                         },
                         {
@@ -14276,13 +14309,17 @@
                             "indent": 2,
                             "parameters": [
                                 [
-                                    "進行度0",
-                                    "進行度1"
+                                    "Progress 0",
+                                    "Progress 1"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "進行度0",
+                                "進行度1"
                             ]
                         },
                         {
@@ -14356,13 +14393,17 @@
                             "indent": 2,
                             "parameters": [
                                 [
-                                    "進行度0",
-                                    "進行度1"
+                                    "Progress 0",
+                                    "Progress 1"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "進行度0",
+                                "進行度1"
                             ]
                         },
                         {
@@ -14446,13 +14487,17 @@
                             "indent": 1,
                             "parameters": [
                                 [
-                                    "誘惑受容0",
-                                    "誘惑受容1"
+                                    "Temptation Acceptance 0",
+                                    "Temptation Acceptance 1"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "誘惑受容0",
+                                "誘惑受容1"
                             ]
                         },
                         {
@@ -14468,13 +14513,17 @@
                             "indent": 2,
                             "parameters": [
                                 [
-                                    "進行度0",
-                                    "進行度1"
+                                    "Progress 0",
+                                    "Progress 1"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "進行度0",
+                                "進行度1"
                             ]
                         },
                         {
@@ -14548,13 +14597,17 @@
                             "indent": 2,
                             "parameters": [
                                 [
-                                    "進行度0",
-                                    "進行度1"
+                                    "Progress 0",
+                                    "Progress 1"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "進行度0",
+                                "進行度1"
                             ]
                         },
                         {
@@ -14638,13 +14691,17 @@
                             "indent": 1,
                             "parameters": [
                                 [
-                                    "誘惑受容0",
-                                    "誘惑受容1"
+                                    "Temptation Acceptance 0",
+                                    "Temptation Acceptance 1"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "誘惑受容0",
+                                "誘惑受容1"
                             ]
                         },
                         {
@@ -14660,13 +14717,17 @@
                             "indent": 2,
                             "parameters": [
                                 [
-                                    "進行度0",
-                                    "進行度1"
+                                    "Progress 0",
+                                    "Progress 1"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "進行度0",
+                                "進行度1"
                             ]
                         },
                         {
@@ -14740,13 +14801,17 @@
                             "indent": 2,
                             "parameters": [
                                 [
-                                    "進行度0",
-                                    "進行度1"
+                                    "Progress 0",
+                                    "Progress 1"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "進行度0",
+                                "進行度1"
                             ]
                         },
                         {
@@ -15002,16 +15067,23 @@
                             "indent": 0,
                             "parameters": [
                                 [
-                                    "入室",
-                                    "ﾀｽｸ",
-                                    "退室",
-                                    "スキル",
-                                    "おねだり"
+                                    "Enter Room",
+                                    "Task",
+                                    "Leave Room",
+                                    "Skill",
+                                    "Begging"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "入室",
+                                "ﾀｽｸ",
+                                "退室",
+                                "スキル",
+                                "おねだり"
                             ]
                         },
                         {
@@ -15038,13 +15110,17 @@
                             "indent": 1,
                             "parameters": [
                                 [
-                                    "誘惑受容0",
-                                    "誘惑受容1"
+                                    "Temptation Acceptance 0",
+                                    "Temptation Acceptance 1"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "誘惑受容0",
+                                "誘惑受容1"
                             ]
                         },
                         {
@@ -15060,13 +15136,17 @@
                             "indent": 2,
                             "parameters": [
                                 [
-                                    "進行度0",
-                                    "進行度1"
+                                    "Progress 0",
+                                    "Progress 1"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "進行度0",
+                                "進行度1"
                             ]
                         },
                         {
@@ -15140,13 +15220,17 @@
                             "indent": 2,
                             "parameters": [
                                 [
-                                    "進行度0",
-                                    "進行度1"
+                                    "Progress 0",
+                                    "Progress 1"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "進行度0",
+                                "進行度1"
                             ]
                         },
                         {
@@ -15230,13 +15314,17 @@
                             "indent": 1,
                             "parameters": [
                                 [
-                                    "誘惑受容0",
-                                    "誘惑受容1"
+                                    "Temptation Acceptance 0",
+                                    "Temptation Acceptance 1"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "誘惑受容0",
+                                "誘惑受容1"
                             ]
                         },
                         {
@@ -15252,13 +15340,17 @@
                             "indent": 2,
                             "parameters": [
                                 [
-                                    "進行度0",
-                                    "進行度1"
+                                    "Progress 0",
+                                    "Progress 1"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "進行度0",
+                                "進行度1"
                             ]
                         },
                         {
@@ -15332,13 +15424,17 @@
                             "indent": 2,
                             "parameters": [
                                 [
-                                    "進行度0",
-                                    "進行度1"
+                                    "Progress 0",
+                                    "Progress 1"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "進行度0",
+                                "進行度1"
                             ]
                         },
                         {
@@ -15422,13 +15518,17 @@
                             "indent": 1,
                             "parameters": [
                                 [
-                                    "誘惑受容0",
-                                    "誘惑受容1"
+                                    "Temptation Acceptance 0",
+                                    "Temptation Acceptance 1"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "誘惑受容0",
+                                "誘惑受容1"
                             ]
                         },
                         {
@@ -15444,13 +15544,17 @@
                             "indent": 2,
                             "parameters": [
                                 [
-                                    "進行度0",
-                                    "進行度1"
+                                    "Progress 0",
+                                    "Progress 1"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "進行度0",
+                                "進行度1"
                             ]
                         },
                         {
@@ -15524,13 +15628,17 @@
                             "indent": 2,
                             "parameters": [
                                 [
-                                    "進行度0",
-                                    "進行度1"
+                                    "Progress 0",
+                                    "Progress 1"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "進行度0",
+                                "進行度1"
                             ]
                         },
                         {
@@ -16018,13 +16126,17 @@
                             "indent": 0,
                             "parameters": [
                                 [
-                                    "誘惑受容0",
-                                    "誘惑受容1"
+                                    "Temptation Acceptance 0",
+                                    "Temptation Acceptance 1"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "誘惑受容0",
+                                "誘惑受容1"
                             ]
                         },
                         {
@@ -16040,13 +16152,17 @@
                             "indent": 1,
                             "parameters": [
                                 [
-                                    "進行度0",
-                                    "進行度1"
+                                    "Progress 0",
+                                    "Progress 1"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "進行度0",
+                                "進行度1"
                             ]
                         },
                         {
@@ -16120,13 +16236,17 @@
                             "indent": 1,
                             "parameters": [
                                 [
-                                    "進行度0",
-                                    "進行度1"
+                                    "Progress 0",
+                                    "Progress 1"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "進行度0",
+                                "進行度1"
                             ]
                         },
                         {

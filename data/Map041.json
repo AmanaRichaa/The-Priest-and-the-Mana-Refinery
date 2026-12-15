@@ -1406,21 +1406,26 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "業務を開始しますか？"
-                            ]
+                                "Begin work?"
+                            ],
+                            "_original": "業務を開始しますか？"
                         },
                         {
                             "code": 102,
                             "indent": 0,
                             "parameters": [
                                 [
-                                    "はい",
-                                    "いいえ"
+                                    "Yes",
+                                    "No"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "はい",
+                                "いいえ"
                             ]
                         },
                         {
@@ -1902,15 +1907,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "お疲れ様です。"
-                            ]
+                                "Thank you for your hard work."
+                            ],
+                            "_original": "お疲れ様です。"
                         },
                         {
                             "code": 108,
@@ -2402,8 +2409,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(…この施設は、海が近いから、窓を開けると波音がよく聞こえる)"
-                            ]
+                                "(...This facility is close to the sea, so when I open the\nwindow, I can hear the waves clearly.)"
+                            ],
+                            "_original": "(…この施設は、海が近いから、窓を開けると波音がよく聞こえる)"
                         },
                         {
                             "code": 250,
@@ -2444,8 +2452,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(…この音、やっぱり好きだな…)"
-                            ]
+                                "(...I really do love this sound...)"
+                            ],
+                            "_original": "(…この音、やっぱり好きだな…)"
                         },
                         {
                             "code": 250,
@@ -2479,15 +2488,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "波の音、お好きなんですか？"
-                            ]
+                                "Do you like the sound of the waves?"
+                            ],
+                            "_original": "波の音、お好きなんですか？"
                         },
                         {
                             "code": 221,
@@ -2549,8 +2560,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…うん、小さい頃、海の近くで生活してたから。"
-                            ]
+                                "...Yeah. When I was little, I lived near the sea."
+                            ],
+                            "_original": "…うん、小さい頃、海の近くで生活してたから。"
                         },
                         {
                             "code": 101,
@@ -2560,47 +2572,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "そうなんですね。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\N[1]さんは小さい頃どんな子だったんですか？"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                ""
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "どんな子…？"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "う〜ん…大人しめだったみたいなことは言われてた気がする…"
-                            ]
+                                "Is that so? What kind of kid were you when you were little,\n\\N[1]-san?"
+                            ],
+                            "_original": "そうなんですね。\n\\N[1]さんは小さい頃どんな子だったんですか？"
                         },
                         {
                             "code": 101,
@@ -2617,8 +2599,28 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "へえ〜、少し意外です。もう少しやんちゃだと思ってました。"
+                                "What kind of kid...? Hmm～... I think people used to say I\nwas on the quiet side..."
+                            ],
+                            "_original": "どんな子…？\nう〜ん…大人しめだったみたいなことは言われてた気がする…"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                ""
                             ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "Huh～, that's a little surprising. I thought you'd have been\na bit more mischievous."
+                            ],
+                            "_original": "へえ〜、少し意外です。もう少しやんちゃだと思ってました。"
                         },
                         {
                             "code": 235,
@@ -2667,15 +2669,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…いや、施設の門限を守らなかったり、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "早朝抜け出したり、結構困らせてたかも。"
-                            ]
+                                "...Well, I did break the facility's curfew and sneak out\nearly in the morning, so I probably gave them a lot of\ntrouble."
+                            ],
+                            "_original": "…いや、施設の門限を守らなかったり、\n早朝抜け出したり、結構困らせてたかも。"
                         },
                         {
                             "code": 101,
@@ -2685,58 +2681,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "それはだいぶやんちゃな子ですね…"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                ""
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "本当だよ。"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "セラ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "でも、それだけやんちゃしたということは、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "小さい頃の思い出は楽しいことが多そうですね。"
-                            ]
+                                "That sounds like quite the mischievous kid..."
+                            ],
+                            "_original": "それはだいぶやんちゃな子ですね…"
                         },
                         {
                             "code": 101,
@@ -2753,8 +2708,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "そうだね…いろんなところに行って、色々遊んだよ。"
-                            ]
+                                "It really was."
+                            ],
+                            "_original": "本当だよ。"
                         },
                         {
                             "code": 101,
@@ -2764,15 +2720,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "そうなんですね。"
-                            ]
+                                "But if you got up to that much mischief, you must have lots\nof fun childhood memories."
+                            ],
+                            "_original": "でも、それだけやんちゃしたということは、\n小さい頃の思い出は楽しいことが多そうですね。"
                         },
                         {
                             "code": 101,
@@ -2782,15 +2740,56 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
+                                ""
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "……今度……"
-                            ]
+                                "Yeah... I went all sorts of places and played all kinds of\ngames."
+                            ],
+                            "_original": "そうだね…いろんなところに行って、色々遊んだよ。"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Sera"
+                            ],
+                            "_original": "セラ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "I see."
+                            ],
+                            "_original": "そうなんですね。"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Sera"
+                            ],
+                            "_original": "セラ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "......Sometime......"
+                            ],
+                            "_original": "……今度……"
                         },
                         {
                             "code": 235,
@@ -2823,8 +2822,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ん？"
-                            ]
+                                "Hm?"
+                            ],
+                            "_original": "ん？"
                         },
                         {
                             "code": 231,
@@ -2850,15 +2850,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "……今度、聞かせてくださいね…？"
-                            ]
+                                "......Sometime, will you tell me about it...?"
+                            ],
+                            "_original": "……今度、聞かせてくださいね…？"
                         },
                         {
                             "code": 101,
@@ -2875,8 +2877,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "話すの恥ずかしいな…"
-                            ]
+                                "That'd be embarrassing to talk about..."
+                            ],
+                            "_original": "話すの恥ずかしいな…"
                         },
                         {
                             "code": 101,
@@ -2886,22 +2889,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "クスクス♡"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "恥ずかしい話を聞かせてもらえるの楽しみにしてます。"
-                            ]
+                                "Hehe♡ I'll be looking forward to hearing all your\nembarrassing stories."
+                            ],
+                            "_original": "クスクス♡\n恥ずかしい話を聞かせてもらえるの楽しみにしてます。"
                         },
                         {
                             "code": 221,

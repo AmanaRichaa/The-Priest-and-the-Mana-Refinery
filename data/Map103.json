@@ -1532,15 +1532,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "私は生きる意味を無くしていた。"
-                            ]
+                                "I had lost my reason to live."
+                            ],
+                            "_original": "私は生きる意味を無くしていた。"
                         },
                         {
                             "code": 101,
@@ -1550,15 +1552,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "私は、お父さんもお母さんも失って独りぼっちだった。"
-                            ]
+                                "I had lost both my father and my mother, and I was all\nalone."
+                            ],
+                            "_original": "私は、お父さんもお母さんも失って独りぼっちだった。"
                         },
                         {
                             "code": 101,
@@ -1568,29 +1572,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "私のお母さんは海洋族の1種族でイルカ族。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "突然変異で淫魔になった。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "お父さんは人族。"
-                            ]
+                                "My mother was of the Dolphin Clan, one of the Sea Folk\ntribes. A sudden mutation turned her into a succubus. My\nfather was human."
+                            ],
+                            "_original": "私のお母さんは海洋族の1種族でイルカ族。\n突然変異で淫魔になった。\nお父さんは人族。"
                         },
                         {
                             "code": 101,
@@ -1600,29 +1592,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "当時、淫魔は今ほど受け入れられておらず、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "お母さんは淫魔になってしまったことで、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "海洋族から嫌厭されてきた。"
-                            ]
+                                "Back then, succubi weren't as accepted as they are now, and\nbecause my mother had become one, the Sea Folk shunned her."
+                            ],
+                            "_original": "当時、淫魔は今ほど受け入れられておらず、\nお母さんは淫魔になってしまったことで、\n海洋族から嫌厭されてきた。"
                         },
                         {
                             "code": 101,
@@ -1632,22 +1612,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "そこへ人族であるお父さんとの間に、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "私を産んだことで関係に完全に亀裂が走り、"
-                            ]
+                                "Then, when she gave birth to me with my human father, the\nrift between them became complete,"
+                            ],
+                            "_original": "そこへ人族であるお父さんとの間に、\n私を産んだことで関係に完全に亀裂が走り、"
                         },
                         {
                             "code": 101,
@@ -1657,22 +1632,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "海洋族は、イルカ族でも、人族でも、淫魔でもない。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "中途半端な存在である私を忌子として殺そうとした。"
-                            ]
+                                "and the Sea Folk tried to kill me as a cursed child. I\nwasn't Dolphin Clan, human, or succubus. Just a half-formed\nbeing."
+                            ],
+                            "_original": "海洋族は、イルカ族でも、人族でも、淫魔でもない。\n中途半端な存在である私を忌子として殺そうとした。"
                         },
                         {
                             "code": 101,
@@ -1682,15 +1652,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "海洋族から私とお母さんを逃がすために、イルカ族は犠牲になり、"
-                            ]
+                                "To help my mother and me escape the Sea Folk, the Dolphin\nClan sacrificed themselves,"
+                            ],
+                            "_original": "海洋族から私とお母さんを逃がすために、イルカ族は犠牲になり、"
                         },
                         {
                             "code": 101,
@@ -1707,8 +1679,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…お父さんも私とお母さんを守るために…"
-                            ]
+                                "...and my father, too, to protect my mother and me..."
+                            ],
+                            "_original": "…お父さんも私とお母さんを守るために…"
                         },
                         {
                             "code": 101,
@@ -1718,15 +1691,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "数年後、お母さんも私を逃がすために…"
-                            ]
+                                "A few years later, my mother, too, to let me escape..."
+                            ],
+                            "_original": "数年後、お母さんも私を逃がすために…"
                         },
                         {
                             "code": 101,
@@ -1736,15 +1711,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "私はなんとか陸に逃げ込んだ。"
-                            ]
+                                "Somehow, I managed to flee onto land."
+                            ],
+                            "_original": "私はなんとか陸に逃げ込んだ。"
                         },
                         {
                             "code": 101,
@@ -1754,15 +1731,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "しかし、陸でも身寄りのない私は独りぼっちだった。"
-                            ]
+                                "But even on land, with no one to rely on, I was all alone."
+                            ],
+                            "_original": "しかし、陸でも身寄りのない私は独りぼっちだった。"
                         },
                         {
                             "code": 101,
@@ -1772,15 +1751,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "そんな時出会ったのが、\\N[1]だった。"
-                            ]
+                                "That was when I met \\N[1]."
+                            ],
+                            "_original": "そんな時出会ったのが、\\N[1]だった。"
                         },
                         {
                             "code": 223,
@@ -1960,15 +1941,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\N[1]は私と同じ目をしていた。だから、思わず声をかけてしまった。"
-                            ]
+                                "\\N[1] had the same eyes as me. That's why I couldn't help calling\nout to him."
+                            ],
+                            "_original": "\\N[1]は私と同じ目をしていた。だから、思わず声をかけてしまった。"
                         },
                         {
                             "code": 101,
@@ -1978,15 +1961,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\N[1]は私の本名を聞いて、セラと呼んだ。"
-                            ]
+                                "When \\N[1] heard my real name, he called me Sera."
+                            ],
+                            "_original": "\\N[1]は私の本名を聞いて、セラと呼んだ。"
                         },
                         {
                             "code": 101,
@@ -1996,15 +1981,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "本当に偶然なんだろう。お母さんと同じ名前で呼んでくれた。"
-                            ]
+                                "It must have been pure coincidence. He called me by the same\nname as my mother."
+                            ],
+                            "_original": "本当に偶然なんだろう。お母さんと同じ名前で呼んでくれた。"
                         },
                         {
                             "code": 101,
@@ -2014,29 +2001,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "私はお母さんが大好きだった。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "どんなに辛いことがあっても、いつまでも笑みを絶やさず、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "困っている人を放っておかない、優しいお母さんが。"
-                            ]
+                                "I loved my mother so much. No matter how hard things got,\nshe never stopped smiling, and she could never leave someone\nin trouble alone. She was so kind."
+                            ],
+                            "_original": "私はお母さんが大好きだった。\nどんなに辛いことがあっても、いつまでも笑みを絶やさず、\n困っている人を放っておかない、優しいお母さんが。"
                         },
                         {
                             "code": 101,
@@ -2046,15 +2021,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "セラと呼ばれた時、私もお母さんみたいになりたいって思った。"
-                            ]
+                                "When he called me Sera, I thought I wanted to become like my\nmother, too."
+                            ],
+                            "_original": "セラと呼ばれた時、私もお母さんみたいになりたいって思った。"
                         },
                         {
                             "code": 101,
@@ -2064,22 +2041,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "だから、\\N[1]に強引に詰め寄ってしまった。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "少しお節介だったかな…"
-                            ]
+                                "That's why I pushed myself on \\N[1] so forcefully. Maybe I was a\nlittle too meddlesome..."
+                            ],
+                            "_original": "だから、\\N[1]に強引に詰め寄ってしまった。\n少しお節介だったかな…"
                         },
                         {
                             "code": 101,
@@ -2089,22 +2061,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "それから、私は\\N[1]とずっと一緒にいた。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "一緒に色んなものを見て遊んで…"
-                            ]
+                                "After that, I was with \\N[1] all the time. We saw all sorts of\nthings together and played together..."
+                            ],
+                            "_original": "それから、私は\\N[1]とずっと一緒にいた。\n一緒に色んなものを見て遊んで…"
                         },
                         {
                             "code": 101,
@@ -2114,29 +2081,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "毎日が本当に楽しかった。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\N[1]に会えるのが楽しくて、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\N[1]の色んな顔を見るのが好きだった。"
-                            ]
+                                "Every day was so much fun. I was happy just getting to see \\N[1],\nand I loved seeing all his different expressions."
+                            ],
+                            "_original": "毎日が本当に楽しかった。\n\\N[1]に会えるのが楽しくて、\n\\N[1]の色んな顔を見るのが好きだった。"
                         },
                         {
                             "code": 101,
@@ -2146,15 +2101,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…家族…いや、家族以上に想っていた。"
-                            ]
+                                "...Family... No, I cared for him even more than family."
+                            ],
+                            "_original": "…家族…いや、家族以上に想っていた。"
                         },
                         {
                             "code": 101,
@@ -2164,15 +2121,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "だから、ずっと一緒。そう思っていた。"
-                            ]
+                                "So we'd be together forever. That's what I believed."
+                            ],
+                            "_original": "だから、ずっと一緒。そう思っていた。"
                         },
                         {
                             "code": 221,
@@ -2201,15 +2160,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "でも、知ってしまった。"
-                            ]
+                                "But then I found out."
+                            ],
+                            "_original": "でも、知ってしまった。"
                         },
                         {
                             "code": 101,
@@ -2219,15 +2180,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ロセリア教のヒミツを。"
-                            ]
+                                "The secret of the Roselia Faith."
+                            ],
+                            "_original": "ロセリア教のヒミツを。"
                         },
                         {
                             "code": 201,

@@ -2357,8 +2357,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "いっぱい喧嘩した。いっぱい仲直りした。"
-                            ]
+                                "We fought a lot. And we made up a lot."
+                            ],
+                            "_original": "いっぱい喧嘩した。いっぱい仲直りした。"
                         },
                         {
                             "code": 201,

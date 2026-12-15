@@ -1070,8 +1070,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…あれ…？前に来た時、ここにベットがあったはずだけど…？"
-                            ]
+                                "...Huh...? I'm sure there was a bed here the last time I\ncame..."
+                            ],
+                            "_original": "…あれ…？前に来た時、ここにベットがあったはずだけど…？"
                         },
                         {
                             "code": 213,
@@ -1097,8 +1098,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "よく見たら、魔力の痕跡がある…"
-                            ]
+                                "Looking closely, there are traces of mana..."
+                            ],
+                            "_original": "よく見たら、魔力の痕跡がある…"
                         },
                         {
                             "code": 101,
@@ -1115,21 +1117,26 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "魔力を流してみますか？"
-                            ]
+                                "Channel mana into it?"
+                            ],
+                            "_original": "魔力を流してみますか？"
                         },
                         {
                             "code": 102,
                             "indent": 0,
                             "parameters": [
                                 [
-                                    "はい",
-                                    "いいえ"
+                                    "Yes",
+                                    "No"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "はい",
+                                "いいえ"
                             ]
                         },
                         {
@@ -1279,21 +1286,26 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "魔力を流してみますか？"
-                            ]
+                                "Try channeling mana into it?"
+                            ],
+                            "_original": "魔力を流してみますか？"
                         },
                         {
                             "code": 102,
                             "indent": 0,
                             "parameters": [
                                 [
-                                    "はい",
-                                    "いいえ"
+                                    "Yes",
+                                    "No"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "はい",
+                                "いいえ"
                             ]
                         },
                         {
@@ -1528,8 +1540,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "…やっぱり、いないよな…"
-                            ]
+                                "...She's not here after all, huh..."
+                            ],
+                            "_original": "…やっぱり、いないよな…"
                         },
                         {
                             "code": 101,
@@ -1546,8 +1559,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "（セラ…本当に…）"
-                            ]
+                                "(Sera... Is she really...)"
+                            ],
+                            "_original": "（セラ…本当に…）"
                         },
                         {
                             "code": 213,
@@ -1573,8 +1587,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "（いや、今は行動しよう。考えるのは後だ。）"
-                            ]
+                                "(No, I need to act now. I can think about it later.)"
+                            ],
+                            "_original": "（いや、今は行動しよう。考えるのは後だ。）"
                         },
                         {
                             "code": 213,
@@ -1600,8 +1615,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "（…この部屋、なんか前に来た時と違うような…？）"
-                            ]
+                                "(...Does this room seem different from the last time I was\nhere...?)"
+                            ],
+                            "_original": "（…この部屋、なんか前に来た時と違うような…？）"
                         },
                         {
                             "code": 123,
@@ -1737,22 +1753,28 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "どこへ向かいますか？"
-                            ]
+                                "Where would you like to go?"
+                            ],
+                            "_original": "どこへ向かいますか？"
                         },
                         {
                             "code": 102,
                             "indent": 0,
                             "parameters": [
                                 [
-                                    "自室",
-                                    "所長室",
-                                    "休憩室"
+                                    "My Room",
+                                    "Director's Office",
+                                    "Break Room"
                                 ],
                                 -1,
                                 -1,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "自室",
+                                "所長室",
+                                "休憩室"
                             ]
                         },
                         {
@@ -1910,8 +1932,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "きちんと整えられている。"
-                            ]
+                                "It's been neatly tidied up."
+                            ],
+                            "_original": "きちんと整えられている。"
                         },
                         {
                             "code": 101,
@@ -1928,8 +1951,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "戻ってきている形跡はないな…"
-                            ]
+                                "Doesn't look like anyone's been back here..."
+                            ],
+                            "_original": "戻ってきている形跡はないな…"
                         },
                         {
                             "code": 0,
@@ -2006,8 +2030,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "きちんと整えられている。"
-                            ]
+                                "It's been neatly tidied up."
+                            ],
+                            "_original": "きちんと整えられている。"
                         },
                         {
                             "code": 101,
@@ -2024,8 +2049,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "戻ってきている形跡はないな…"
-                            ]
+                                "Doesn't look like anyone's been back here..."
+                            ],
+                            "_original": "戻ってきている形跡はないな…"
                         },
                         {
                             "code": 0,
@@ -2102,8 +2128,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "各種検査用の機材だ。"
-                            ]
+                                "Equipment for various examinations."
+                            ],
+                            "_original": "各種検査用の機材だ。"
                         },
                         {
                             "code": 101,
@@ -2120,8 +2147,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "特に目を引くものはないな。"
-                            ]
+                                "Nothing here really catches my eye."
+                            ],
+                            "_original": "特に目を引くものはないな。"
                         },
                         {
                             "code": 0,
@@ -2198,8 +2226,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "各種検査用の機材だ。"
-                            ]
+                                "Equipment for various examinations."
+                            ],
+                            "_original": "各種検査用の機材だ。"
                         },
                         {
                             "code": 101,
@@ -2216,8 +2245,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "特に目を引くものはないな。"
-                            ]
+                                "Nothing here really catches my eye."
+                            ],
+                            "_original": "特に目を引くものはないな。"
                         },
                         {
                             "code": 0,
