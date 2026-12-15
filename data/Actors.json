@@ -1,0 +1,732 @@
+[
+    null,
+    {
+        "id": 1,
+        "battlerName": "Actor1_1",
+        "characterIndex": 0,
+        "characterName": "主人公",
+        "classId": 1,
+        "equips": [
+            0,
+            0,
+            0,
+            3,
+            0
+        ],
+        "faceIndex": 0,
+        "faceName": "",
+        "traits": [
+            {
+                "code": 43,
+                "dataId": 3,
+                "value": 1
+            },
+            {
+                "code": 43,
+                "dataId": 6,
+                "value": 1
+            },
+            {
+                "code": 43,
+                "dataId": 9,
+                "value": 1
+            }
+        ],
+        "initialLevel": 1,
+        "maxLevel": 99,
+        "name": "",
+        "nickname": "",
+        "note": "",
+        "profile": ""
+    },
+    {
+        "id": 2,
+        "battlerName": "Actor1_2",
+        "characterIndex": 2,
+        "characterName": "People_ex1",
+        "classId": 2,
+        "equips": [
+            0,
+            0,
+            0,
+            9,
+            0
+        ],
+        "faceIndex": 1,
+        "faceName": "",
+        "traits": [
+            {
+                "code": 43,
+                "dataId": 3,
+                "value": 1
+            },
+            {
+                "code": 43,
+                "dataId": 6,
+                "value": 1
+            },
+            {
+                "code": 43,
+                "dataId": 9,
+                "value": 1
+            }
+        ],
+        "initialLevel": 1,
+        "maxLevel": 99,
+        "name": "",
+        "nickname": "",
+        "note": "",
+        "profile": ""
+    },
+    {
+        "id": 3,
+        "battlerName": "Actor1_3",
+        "characterIndex": 2,
+        "characterName": "People_ex1",
+        "classId": 3,
+        "equips": [
+            0,
+            0,
+            65,
+            5,
+            0
+        ],
+        "faceIndex": 2,
+        "faceName": "",
+        "traits": [
+            {
+                "code": 43,
+                "dataId": 3,
+                "value": 1
+            },
+            {
+                "code": 43,
+                "dataId": 6,
+                "value": 1
+            },
+            {
+                "code": 43,
+                "dataId": 9,
+                "value": 1
+            }
+        ],
+        "initialLevel": 1,
+        "maxLevel": 99,
+        "name": "",
+        "nickname": "",
+        "note": "",
+        "profile": ""
+    },
+    {
+        "id": 4,
+        "battlerName": "Actor1_4",
+        "characterIndex": 3,
+        "characterName": "",
+        "classId": 3,
+        "equips": [
+            0,
+            0,
+            0,
+            5,
+            0
+        ],
+        "faceIndex": 3,
+        "faceName": "",
+        "traits": [
+            {
+                "code": 43,
+                "dataId": 3,
+                "value": 1
+            },
+            {
+                "code": 43,
+                "dataId": 6,
+                "value": 1
+            },
+            {
+                "code": 43,
+                "dataId": 9,
+                "value": 1
+            }
+        ],
+        "initialLevel": 1,
+        "maxLevel": 99,
+        "name": "",
+        "nickname": "",
+        "note": "",
+        "profile": ""
+    },
+    {
+        "id": 5,
+        "battlerName": "Actor1_5",
+        "characterIndex": 4,
+        "characterName": "",
+        "classId": 2,
+        "equips": [
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "faceIndex": 4,
+        "faceName": "",
+        "traits": [
+            {
+                "code": 43,
+                "dataId": 3,
+                "value": 1
+            },
+            {
+                "code": 43,
+                "dataId": 6,
+                "value": 1
+            },
+            {
+                "code": 43,
+                "dataId": 9,
+                "value": 1
+            }
+        ],
+        "initialLevel": 1,
+        "maxLevel": 99,
+        "name": "",
+        "nickname": "",
+        "note": "",
+        "profile": ""
+    },
+    {
+        "id": 6,
+        "battlerName": "Actor1_6",
+        "characterIndex": 5,
+        "characterName": "",
+        "classId": 2,
+        "equips": [
+            0,
+            0,
+            65,
+            0,
+            0
+        ],
+        "faceIndex": 5,
+        "faceName": "",
+        "traits": [
+            {
+                "code": 43,
+                "dataId": 3,
+                "value": 1
+            },
+            {
+                "code": 43,
+                "dataId": 6,
+                "value": 1
+            },
+            {
+                "code": 43,
+                "dataId": 9,
+                "value": 1
+            }
+        ],
+        "initialLevel": 1,
+        "maxLevel": 99,
+        "name": "",
+        "nickname": "",
+        "note": "",
+        "profile": ""
+    },
+    {
+        "id": 7,
+        "battlerName": "Actor1_7",
+        "characterIndex": 6,
+        "characterName": "Actor1",
+        "classId": 3,
+        "equips": [
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "faceIndex": 6,
+        "faceName": "",
+        "traits": [
+            {
+                "code": 43,
+                "dataId": 3,
+                "value": 1
+            },
+            {
+                "code": 43,
+                "dataId": 6,
+                "value": 1
+            },
+            {
+                "code": 43,
+                "dataId": 9,
+                "value": 1
+            }
+        ],
+        "initialLevel": 1,
+        "maxLevel": 99,
+        "name": "",
+        "nickname": "",
+        "note": "",
+        "profile": ""
+    },
+    {
+        "id": 8,
+        "battlerName": "",
+        "characterIndex": 0,
+        "characterName": "",
+        "classId": 1,
+        "equips": [
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "faceIndex": 0,
+        "faceName": "",
+        "traits": [
+            {
+                "code": 43,
+                "dataId": 3,
+                "value": 1
+            },
+            {
+                "code": 43,
+                "dataId": 6,
+                "value": 1
+            },
+            {
+                "code": 43,
+                "dataId": 9,
+                "value": 1
+            }
+        ],
+        "initialLevel": 1,
+        "maxLevel": 99,
+        "name": "",
+        "nickname": "",
+        "note": "",
+        "profile": ""
+    },
+    {
+        "id": 9,
+        "battlerName": "",
+        "characterIndex": 0,
+        "characterName": "",
+        "classId": 1,
+        "equips": [
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "faceIndex": 0,
+        "faceName": "",
+        "traits": [
+            {
+                "code": 43,
+                "dataId": 3,
+                "value": 1
+            },
+            {
+                "code": 43,
+                "dataId": 6,
+                "value": 1
+            },
+            {
+                "code": 43,
+                "dataId": 9,
+                "value": 1
+            }
+        ],
+        "initialLevel": 1,
+        "maxLevel": 99,
+        "name": "",
+        "nickname": "",
+        "note": "",
+        "profile": ""
+    },
+    {
+        "id": 10,
+        "battlerName": "",
+        "characterIndex": 0,
+        "characterName": "",
+        "classId": 1,
+        "equips": [
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "faceIndex": 0,
+        "faceName": "",
+        "traits": [
+            {
+                "code": 43,
+                "dataId": 3,
+                "value": 1
+            },
+            {
+                "code": 43,
+                "dataId": 6,
+                "value": 1
+            },
+            {
+                "code": 43,
+                "dataId": 9,
+                "value": 1
+            }
+        ],
+        "initialLevel": 1,
+        "maxLevel": 99,
+        "name": "",
+        "nickname": "",
+        "note": "",
+        "profile": ""
+    },
+    {
+        "id": 11,
+        "battlerName": "",
+        "characterIndex": 0,
+        "characterName": "",
+        "classId": 1,
+        "equips": [
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "faceIndex": 0,
+        "faceName": "",
+        "traits": [
+            {
+                "code": 43,
+                "dataId": 3,
+                "value": 1
+            },
+            {
+                "code": 43,
+                "dataId": 6,
+                "value": 1
+            },
+            {
+                "code": 43,
+                "dataId": 9,
+                "value": 1
+            }
+        ],
+        "initialLevel": 1,
+        "maxLevel": 99,
+        "name": "",
+        "nickname": "",
+        "note": "",
+        "profile": ""
+    },
+    {
+        "id": 12,
+        "battlerName": "",
+        "characterIndex": 0,
+        "characterName": "",
+        "classId": 1,
+        "equips": [
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "faceIndex": 0,
+        "faceName": "",
+        "traits": [
+            {
+                "code": 43,
+                "dataId": 3,
+                "value": 1
+            },
+            {
+                "code": 43,
+                "dataId": 6,
+                "value": 1
+            },
+            {
+                "code": 43,
+                "dataId": 9,
+                "value": 1
+            }
+        ],
+        "initialLevel": 1,
+        "maxLevel": 99,
+        "name": "",
+        "nickname": "",
+        "note": "",
+        "profile": ""
+    },
+    {
+        "id": 13,
+        "battlerName": "",
+        "characterIndex": 0,
+        "characterName": "",
+        "classId": 1,
+        "equips": [
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "faceIndex": 0,
+        "faceName": "",
+        "traits": [
+            {
+                "code": 43,
+                "dataId": 3,
+                "value": 1
+            },
+            {
+                "code": 43,
+                "dataId": 6,
+                "value": 1
+            }
+        ],
+        "initialLevel": 1,
+        "maxLevel": 99,
+        "name": "",
+        "nickname": "",
+        "note": "",
+        "profile": ""
+    },
+    {
+        "id": 14,
+        "battlerName": "",
+        "characterIndex": 0,
+        "characterName": "",
+        "classId": 1,
+        "equips": [
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "faceIndex": 0,
+        "faceName": "",
+        "traits": [
+            {
+                "code": 43,
+                "dataId": 3,
+                "value": 1
+            },
+            {
+                "code": 43,
+                "dataId": 6,
+                "value": 1
+            }
+        ],
+        "initialLevel": 1,
+        "maxLevel": 99,
+        "name": "",
+        "nickname": "",
+        "note": "",
+        "profile": ""
+    },
+    {
+        "id": 15,
+        "battlerName": "",
+        "characterIndex": 0,
+        "characterName": "",
+        "classId": 1,
+        "equips": [
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "faceIndex": 0,
+        "faceName": "",
+        "traits": [
+            {
+                "code": 43,
+                "dataId": 3,
+                "value": 1
+            },
+            {
+                "code": 43,
+                "dataId": 6,
+                "value": 1
+            }
+        ],
+        "initialLevel": 1,
+        "maxLevel": 99,
+        "name": "",
+        "nickname": "",
+        "note": "",
+        "profile": ""
+    },
+    {
+        "id": 16,
+        "battlerName": "",
+        "characterIndex": 0,
+        "characterName": "",
+        "classId": 1,
+        "equips": [
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "faceIndex": 0,
+        "faceName": "",
+        "traits": [
+            {
+                "code": 43,
+                "dataId": 3,
+                "value": 1
+            },
+            {
+                "code": 43,
+                "dataId": 6,
+                "value": 1
+            }
+        ],
+        "initialLevel": 1,
+        "maxLevel": 99,
+        "name": "",
+        "nickname": "",
+        "note": "",
+        "profile": ""
+    },
+    {
+        "id": 17,
+        "battlerName": "",
+        "characterIndex": 0,
+        "characterName": "",
+        "classId": 1,
+        "equips": [
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "faceIndex": 0,
+        "faceName": "",
+        "traits": [
+            {
+                "code": 43,
+                "dataId": 3,
+                "value": 1
+            },
+            {
+                "code": 43,
+                "dataId": 6,
+                "value": 1
+            }
+        ],
+        "initialLevel": 1,
+        "maxLevel": 99,
+        "name": "",
+        "nickname": "",
+        "note": "",
+        "profile": ""
+    },
+    {
+        "id": 18,
+        "battlerName": "",
+        "characterIndex": 0,
+        "characterName": "",
+        "classId": 1,
+        "equips": [
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "faceIndex": 0,
+        "faceName": "",
+        "traits": [
+            {
+                "code": 43,
+                "dataId": 3,
+                "value": 1
+            },
+            {
+                "code": 43,
+                "dataId": 6,
+                "value": 1
+            }
+        ],
+        "initialLevel": 1,
+        "maxLevel": 99,
+        "name": "",
+        "nickname": "",
+        "note": "",
+        "profile": ""
+    },
+    {
+        "id": 19,
+        "battlerName": "",
+        "characterIndex": 0,
+        "characterName": "",
+        "classId": 1,
+        "equips": [
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "faceIndex": 0,
+        "faceName": "",
+        "traits": [
+            {
+                "code": 43,
+                "dataId": 3,
+                "value": 1
+            },
+            {
+                "code": 43,
+                "dataId": 6,
+                "value": 1
+            }
+        ],
+        "initialLevel": 1,
+        "maxLevel": 99,
+        "name": "",
+        "nickname": "",
+        "note": "",
+        "profile": ""
+    },
+    {
+        "id": 20,
+        "battlerName": "",
+        "characterIndex": 0,
+        "characterName": "",
+        "classId": 1,
+        "equips": [
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "faceIndex": 0,
+        "faceName": "",
+        "traits": [],
+        "initialLevel": 1,
+        "maxLevel": 99,
+        "name": "",
+        "nickname": "",
+        "note": "",
+        "profile": ""
+    }
+]

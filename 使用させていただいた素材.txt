@@ -1,0 +1,46 @@
+使用させていただいた素材
+
+プラグイン
+・・。　https://github.com/nuun888/MZ/blob/master/README.md
+・Ruたん様　　 https://torigoya-plugin.rutan.dev/system/commonMenu/
+・munokura様　 https://fungamemake.com/archives/12219
+・砂川赳様　　 https://newrpg.seesaa.net/
+・トリアコンタン様　https://triacontane.blogspot.com/
+・やな様　　　https://plugin.fungamemake.com/archives/2056
+・ぽに犬様　　https://ponidog.sakura.ne.jp/
+・奏ねこま（おとぶきねこま）様　https://x.com/koma_neko
+・DarkPlasma様　　https://elleonard.github.io/DarkPlasma-MZ-Plugins/index.html
+・うなぎおおとろ様　https://x.com/unagiootoro8388
+
+◆SRPGギア 
+(C) 2023 Tkool SRPG team（有明タクミ） (C)Gotcha Gotcha Games Inc. 
+
+
+
+SE/BGM
+・効果音ラボ様　https://soundeffect-lab.info/
+・OtoLogic様　　https://otologic.jp/
+・魔王魂様　https://maou.audio/
+
+◆Depths of the World 
+◆Alchemist Garden Music Pack 1
+(C)趣味工房にんじんわいん /CarrotWine
+
+◆Fantasy Music Pack Vol.1
+(C) Northsound Inc. 2021 
+
+
+マップチップ
+◆KRマッドサイエンスタイルセット
+(C)Kokoro Reflections
+◆現代日本都市タイルセット
+(C) Grayfax software
+◆ハトマップ 研究所セット  
+(C) HatoBeast 
+
+
+
+アニメーション
+◆Enemy Counter Roar 
+(C) Genfulew_Effect 
+

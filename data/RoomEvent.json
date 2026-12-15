@@ -1,0 +1,66 @@
+{
+    "1": [
+        {
+            "text": "……初めて来たんだね。",
+            "pic": "T1_1",
+            "face": "Actor1",
+            "faceIndex": 0
+        },
+        {
+            "text": "また来てくれたんだ。",
+            "pic": "T1_2",
+            "face": "Actor1",
+            "faceIndex": 1
+        },
+        {
+            "text": "最近、よく会うね。",
+            "pic": "T1_3",
+            "face": "Actor1",
+            "faceIndex": 2
+        },
+        {
+            "text": "……ちょっと嬉しいかも。",
+            "pic": "T1_4",
+            "face": "Actor1",
+            "faceIndex": 3
+        },
+        {
+            "text": "もう、待ってたよ。",
+            "pic": "T1_5",
+            "face": "Actor1",
+            "faceIndex": 4
+        }
+    ],
+    "2": [
+        {
+            "text": "ここは静かな場所だよ。",
+            "pic": "T2_1",
+            "face": "Actor2",
+            "faceIndex": 0
+        },
+        {
+            "text": "少し落ち着いてきた？",
+            "pic": "T2_2",
+            "face": "Actor2",
+            "faceIndex": 1
+        },
+        {
+            "text": "無理しなくていいからね。",
+            "pic": "T2_3",
+            "face": "Actor2",
+            "faceIndex": 2
+        },
+        {
+            "text": "……少しだけ、心配してる。",
+            "pic": "T2_4",
+            "face": "Actor2",
+            "faceIndex": 3
+        },
+        {
+            "text": "また来てくれると嬉しいな。",
+            "pic": "T2_5",
+            "face": "Actor2",
+            "faceIndex": 4
+        }
+    ]
+}
