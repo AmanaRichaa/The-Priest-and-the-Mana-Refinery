@@ -77,7 +77,12 @@ S-V (S-V) - Seduction/stimulation gauge on refining rooms that fills toward 10. 
 おねだり (Begging) - Erotic prompt where a compromised worker begs a succubus for pleasure.
 命乞い (Beg for Mercy) - Post-defeat mercy-plea scene/choice (critical to the True Route with Sera).
 オタサーの姫 (Queen of the Nerd Circle) - Sera's description of Hina's popularity among the all-male staff (CE#1188).
-ガチ恋 (Die-Hard Crush) - Mayu's idol-fandom term for obsessive romantic devotion (alongside `推し変禁止` = "No switching favorites", `ファンサ` = "fan service", `おっぱい握手会` = "boob handshake event").
+ガチ恋 (Die-Hard Crush on / Die-Hard Fan) - Idol-fandom term for obsessive romantic devotion (use "Die-Hard Crush on X" for the feeling/state and "Die-Hard Fan" / "head-over-heels devotee" when referring to the charmed victim; alongside `推し変禁止` = "No switching favorites", `ファンサ` = "fan service", `おっぱい握手会` = "boob handshake event").
+眷族 (Thrall) - Rane's charmed servant/retainer motif (`眷族化`, `ラーネ（眷族）` = `Rane's Thrall`; keep consistent across `States.json`, `IconDescription`, and dialogue).
+泥棒猫 (Thieving Kitty) - Zepael's recurring mocking epithet for Sera (`Map076`, `Map091`).
+精神力 (M. Power) - Mental/magic attack stat (`System.json` `params[4]`; keep distinct from `WP` = Willpower).
+精神防御 (M. Defense) - Mental/magic defense stat (`System.json` `params[5]`).
+移動距離 (Movement) - SRPG grid movement range (`System.json` `params[6]`, short `Move`; not `Agility`).
 
 # Add character glossary entries here
 
@@ -695,6 +700,32 @@ E45誘惑（室内） (E45 Seduction (Indoors))
 スタンショット (Stun Shot)
 チームショット (Team Shot)
 レインショット (Rain Shot)
+
+# States
+口に弱い (Weak to Mouths)
+口に夢中 (Hooked on Mouths)
+口依存♡ (Mouth Addict♡)
+胸に弱い (Weak to Breasts)
+おっぱいに夢中 (Hooked on Boobies)
+おっぱい依存♡ (Boobie Addict♡)
+尻に弱い (Weak to Butts)
+おしりに夢中 (Hooked on Booty)
+おしり依存♡ (Booty Addict♡)
+足に弱い (Weak to Feet)
+足に夢中 (Hooked on Feet)
+あんよ依存♡ (Footsie Addict♡)
+手に弱い (Weak to Hands)
+おててに夢中 (Hooked on Handsies)
+おてて依存♡ (Handsie Addict♡)
+キスに弱い (Weak to Kisses)
+キスに夢中 (Hooked on Kisses)
+キス依存♡ (Kiss Addict♡)
+貢ぎ癖 (Tribute Habit)
+セルルのお兄ちゃん♡ (Selulu's Onii-chan♡)
+カロアの歌が気になる (Drawn to Kaloa's Song)
+ラーネ（眷族） (Rane's Thrall)
+マイだけのお兄様♡ (Mai's Very Own Onii-sama♡)
+マユのガチ恋 (Die-Hard Crush on Mayu)
 
 # Weapons
 試作型グローブ (Prototype Gloves)
