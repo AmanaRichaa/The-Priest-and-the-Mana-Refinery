@@ -5161,7 +5161,7 @@
               "code": 401,
               "indent": 1,
               "parameters": [
-                "A: Auto Dialogue S: Skip Dialogue (while held)"
+                "A: Auto Dialogue\nS: Skip Dialogue (while held)"
               ],
               "_original": "A：オート会話\nS：会話スキップ（押してる間）"
             },
@@ -5180,7 +5180,7 @@
               "code": 401,
               "indent": 1,
               "parameters": [
-                "Up/Down Keys / Mouse Wheel: Switch Staff (Refining Work\nonly) Q: Zoom Out, 2 Levels (Refining Work only)"
+                "Up/Down Keys / Mouse Wheel: Switch Staff (Refining Work only)\nQ: Zoom Out, 2 Levels (Refining Work only)"
               ],
               "_original": "上下キー/マウスホイール：従業員切り替え（精製作業時のみ）\nQ：ズームアウト２段階（精製作業時のみ）"
             },
@@ -5986,7 +5986,7 @@
               "code": 401,
               "indent": 2,
               "parameters": [
-                "\\C[27]Absolutely \\|no \\| way \\|, got it?♡"
+                "\\C[27]Absolutely \\|no \\|way\\|, got it?♡"
               ],
               "_original": "\\C[27]絶対に、\\|ダ\\|メ\\|、ですからね？♡"
             },

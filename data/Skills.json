@@ -8532,7 +8532,7 @@
     ],
     "hitType": 0,
     "iconIndex": 80,
-    "message1": "%1 sang a song of seduction!",
+    "message1": "%1 sang the Song of Temptation!",
     "message2": "",
     "mpCost": 0,
     "name": "Song of Temptation",
@@ -8643,7 +8643,7 @@
       "type": 0,
       "variance": 20
     },
-    "description": "Raises the user's Movement for 3 turns. [Range: Self][No Turn Cost / Cannot Use After Moving]",
+    "description": "Raises the user's Movement for 3 turns.\n[Range: Self][No Turn Cost / Cannot Use After Moving]",
     "effects": [
       {
         "code": 21,
@@ -11106,7 +11106,7 @@
       "type": 1,
       "variance": 20
     },
-    "description": "Deals Lightning damage to one enemy and inflicts Paralysis.",
+    "description": "Deals Thunder damage to one enemy and inflicts Paralysis.",
     "effects": [
       {
         "code": 21,
@@ -11395,7 +11395,7 @@
     "message1": "%1 unleashed %2!",
     "message2": "",
     "mpCost": 0,
-    "name": "Blinding Strike",
+    "name": "Eye Gouge",
     "note": "",
     "occasion": 1,
     "repeats": 1,
@@ -11607,7 +11607,7 @@
     ],
     "hitType": 0,
     "iconIndex": 80,
-    "message1": "%1 sang a song of seduction!",
+    "message1": "%1 sang the Song of Temptation!",
     "message2": "",
     "mpCost": 0,
     "name": "Song of Temptation",
@@ -13737,7 +13737,7 @@
       "type": 1,
       "variance": 20
     },
-    "description": "Deals lightning damage to one enemy.",
+    "description": "Deals Thunder damage to one enemy.",
     "effects": [],
     "hitType": 2,
     "iconIndex": 66,
@@ -13773,7 +13773,7 @@
       "type": 1,
       "variance": 20
     },
-    "description": "Deals lightning damage to one enemy.",
+    "description": "Deals Thunder damage to one enemy.",
     "effects": [],
     "hitType": 2,
     "iconIndex": 66,

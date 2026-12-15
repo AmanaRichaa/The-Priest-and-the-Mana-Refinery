@@ -3292,7 +3292,7 @@
                                 "勝敗条件文の設定",
                                 {
                                     "key": "win",
-                                    "text": "・Task Complete"
+                                    "text": "• Task Complete"
                                 }
                             ],
                             "_original": {
@@ -3326,7 +3326,7 @@
                                 "勝敗条件文の設定",
                                 {
                                     "key": "win",
-                                    "text": "・Task Count: 3"
+                                    "text": "• Task Count: 3"
                                 }
                             ],
                             "_original": {

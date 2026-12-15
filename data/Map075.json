@@ -15036,7 +15036,7 @@
                                 "勝敗条件文の設定",
                                 {
                                     "key": "win",
-                                    "text": "・ME Refined: 10"
+                                    "text": "- ME Refined: 10"
                                 }
                             ],
                             "_original": {
@@ -16894,7 +16894,7 @@
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "\\C[27]Absolutely \\|not \\| al \\|lowed, okay?♡"
+                                "\\C[27]Absolutely \\|not \\|al\\|lowed, okay?♡"
                             ],
                             "_original": "\\C[27]絶対に、\\|ダ\\|メ\\|、ですからね？♡"
                         },
@@ -16988,7 +16988,7 @@
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "※Regarding Refining Room Status (Addendum)"
+                                "*Regarding Refining Room Status (Addendum)"
                             ],
                             "_original": "※精製部屋の状態について（追記）"
                         },
@@ -17070,7 +17070,7 @@
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "If the inner door of a room is opened during refining, ・the\nstaff member cannot continue refining in that room until\nthey return to the refining spot."
+                                "If the inner door of a room is opened during refining, the\nstaff member cannot continue refining in that room until\nthey return to the refining spot."
                             ],
                             "_original": "精製中に部屋内の扉を開けてしまうと、\n・職員は、再度、精製場所に戻るまで、\nその部屋の精製を進めることができません。"
                         },
@@ -17174,7 +17174,7 @@
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "If a succubus breaks out, promptly dispatch staff and begin\nsuppression (Attack)."
+                                "If a succubus breaks out, promptly dispatch staff and begin\nsubduing (Subdue)."
                             ],
                             "_original": "淫魔が脱走した場合は、速やかに職員を派遣し、\n鎮圧（攻撃）を開始してください。"
                         },
@@ -17193,7 +17193,7 @@
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "Refining Work in that room cannot be performed until the\nescaped succubus is suppressed."
+                                "Refining Work in that room cannot be performed until the\nescaped succubus is subdued."
                             ],
                             "_original": "脱走した淫魔を鎮圧するまで、\nその部屋での精製作業は出来なくなります。"
                         },
@@ -17212,7 +17212,7 @@
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "A suppressed succubus returns to her original room, and\nrefining in that room becomes possible again."
+                                "A subdued succubus returns to her original room, and\nrefining in that room becomes possible again."
                             ],
                             "_original": "鎮圧された淫魔は元の部屋に戻り、\n再度、その部屋での精製が可能になります。"
                         },

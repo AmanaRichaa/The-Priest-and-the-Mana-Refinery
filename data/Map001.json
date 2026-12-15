@@ -10486,7 +10486,7 @@
                                 "勝敗条件文の設定",
                                 {
                                     "key": "win",
-                                    "text": "Repelled Elia"
+                                    "text": "Repel Elia"
                                 }
                             ],
                             "_original": {
@@ -10539,7 +10539,7 @@
                                 "勝敗条件文の設定",
                                 {
                                     "key": "win",
-                                    "text": "Repelled Mary"
+                                    "text": "Repel Mary"
                                 }
                             ],
                             "_original": {
@@ -10592,7 +10592,7 @@
                                 "勝敗条件文の設定",
                                 {
                                     "key": "win",
-                                    "text": "Repelled Mayu"
+                                    "text": "Repel Mayu"
                                 }
                             ],
                             "_original": {
@@ -10645,7 +10645,7 @@
                                 "勝敗条件文の設定",
                                 {
                                     "key": "win",
-                                    "text": "Repelled Sera"
+                                    "text": "Repel Sera"
                                 }
                             ],
                             "_original": {
@@ -10698,7 +10698,7 @@
                                 "勝敗条件文の設定",
                                 {
                                     "key": "win",
-                                    "text": "Defeated Zepael"
+                                    "text": "Defeat Zepael"
                                 }
                             ],
                             "_original": {

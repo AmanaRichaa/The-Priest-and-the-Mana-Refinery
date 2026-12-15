@@ -96,7 +96,7 @@
   {
     "id": 4,
     "atypeId": 1,
-    "description": "Prevents [Weak to Butts]. ※Cannot be equipped if already afflicted.",
+    "description": "Prevents [Weak to Butts].\n※Cannot be equipped if already afflicted.",
     "etypeId": 2,
     "traits": [
       {
@@ -297,7 +297,7 @@
   {
     "id": 10,
     "atypeId": 1,
-    "description": "Prevents [Weak to Butts], [Hooked on Booty]. ※Cannot be equipped if already afflicted.",
+    "description": "Prevents [Weak to Butts], [Hooked on Booty].\n※Cannot be equipped if already afflicted.",
     "etypeId": 2,
     "traits": [
       {
@@ -369,7 +369,7 @@
   {
     "id": 12,
     "atypeId": 1,
-    "description": "Prevents [Weak to Kisses], [Hooked on Kisses]. ※Cannot be equipped if already afflicted.",
+    "description": "Prevents [Weak to Kisses], [Hooked on Kisses].\n※Cannot be equipped if already afflicted.",
     "etypeId": 2,
     "traits": [
       {
@@ -8777,7 +8777,7 @@
   {
     "id": 299,
     "atypeId": 1,
-    "description": "[Accessory] Under the blessing of the Four Great Spirits, halves damage taken from Fire, Water,\nWind, and Earth attacks.",
+    "description": "[Accessory] Under the blessing of the Four Great Spirits,\nhalves damage taken from Fire, Water, Wind, and Earth attacks.",
     "etypeId": 5,
     "traits": [
       {
