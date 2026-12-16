@@ -2029,7 +2029,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "-Never tell \\N[1] about any of this. -When the day comes and \\N[1]\nleaves for Church Headquarters, don't go with him; stay here\nin this town."
+                                "- Never tell \\N[1] about any of this.\n- When the day comes and \\N[1] leaves for Church\nHeadquarters, don't go with him. Stay here in town."
                             ],
                             "_original": "・このことは\\N[1]に言わない事。\n・来たる日に教会本部へ\\N[1]が向かう際に、同行せず、\nこの街にいること。"
                         },
