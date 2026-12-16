@@ -48,7 +48,7 @@
     const MAX_RESEARCH = 10;
 
     // 未開放部分の表示
-    const HIDDEN_TEXT = "？？？";
+    const HIDDEN_TEXT = "???";
 
     // セーブデータ内で使用する専用の保存名
     const SAVE_KEY = "_enemyResearchDisplayValues";

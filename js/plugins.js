@@ -1193,4 +1193,19 @@ var $plugins = [{
   "status": true,
   "description": "Translation update warning",
   "parameters": {}
+}, {
+  "name": "RefineryDisplayFix",
+  "status": true,
+  "description": "v1.0 Post-translation display, wrapping, pagination, Latin NameInput & missing-CG safeguard.",
+  "parameters": {
+    "enableMessageWrap": "true",
+    "dialogueNewlineMode": "sentence",
+    "enableSingleLineFit": "true",
+    "maxCompressionRatio": "0.75",
+    "minFontScale": "0.60",
+    "enableHelpWrap": "true",
+    "enableBookTextWordWrap": "true",
+    "forceLatinNameInput": "true",
+    "enableMissingPictureGuard": "true"
+  }
 }];

@@ -1347,7 +1347,7 @@
 
             this.drawText(
 
-                "MP",
+                "WP",
 
                 mpLabelX,
 

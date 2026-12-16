@@ -221,7 +221,7 @@
             );
 
             this.drawResource(
-                "MP",
+                "WP",
                 column + 4,
                 column,
                 actor.mp,

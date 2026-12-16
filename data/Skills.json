@@ -8686,7 +8686,7 @@
       "type": 1,
       "variance": 0
     },
-    "description": "Pulls the target to the user's side. [Range 5 (Straight Line / Line of Sight)][Usable on Allies and\nEnemies]",
+    "description": "Pulls the target to the user's side.\n[Range 5 (Straight Line / Line of Sight)][Usable on Allies and Enemies]",
     "effects": [],
     "hitType": 0,
     "iconIndex": 83,

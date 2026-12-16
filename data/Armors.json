@@ -3,7 +3,7 @@
   {
     "id": 1,
     "atypeId": 1,
-    "description": "Prevents [Weak to Hands]. ※Cannot be equipped if already afflicted.",
+    "description": "Prevents [Weak to Hands].\n*Cannot be equipped if already afflicted.",
     "etypeId": 2,
     "traits": [
       {
@@ -34,7 +34,7 @@
   {
     "id": 2,
     "atypeId": 1,
-    "description": "Prevents [Weak to Breasts]. ※Cannot be equipped if already afflicted.",
+    "description": "Prevents [Weak to Breasts].\n*Cannot be equipped if already afflicted.",
     "etypeId": 2,
     "traits": [
       {
@@ -65,7 +65,7 @@
   {
     "id": 3,
     "atypeId": 1,
-    "description": "Prevents [Weak to Feet]. ※Cannot be equipped if already afflicted.",
+    "description": "Prevents [Weak to Feet].\n*Cannot be equipped if already afflicted.",
     "etypeId": 2,
     "traits": [
       {
@@ -96,7 +96,7 @@
   {
     "id": 4,
     "atypeId": 1,
-    "description": "Prevents [Weak to Butts].\n※Cannot be equipped if already afflicted.",
+    "description": "Prevents [Weak to Butts].\n*Cannot be equipped if already afflicted.",
     "etypeId": 2,
     "traits": [
       {
@@ -127,7 +127,7 @@
   {
     "id": 5,
     "atypeId": 1,
-    "description": "Prevents [Weak to Mouths]. ※Cannot be equipped if already afflicted.",
+    "description": "Prevents [Weak to Mouths].\n*Cannot be equipped if already afflicted.",
     "etypeId": 2,
     "traits": [
       {
@@ -158,7 +158,7 @@
   {
     "id": 6,
     "atypeId": 1,
-    "description": "Prevents [Weak to Kisses]. ※Cannot be equipped if already afflicted.",
+    "description": "Prevents [Weak to Kisses].\n*Cannot be equipped if already afflicted.",
     "etypeId": 2,
     "traits": [
       {
@@ -189,7 +189,7 @@
   {
     "id": 7,
     "atypeId": 1,
-    "description": "Prevents [Weak to Hands], [Hooked on Handsies]. ※Cannot be equipped if already afflicted.",
+    "description": "Prevents [Weak to Hands], [Hooked on Handsies].\n*Cannot be equipped if already afflicted.",
     "etypeId": 2,
     "traits": [
       {
@@ -225,7 +225,7 @@
   {
     "id": 8,
     "atypeId": 1,
-    "description": "Prevents [Weak to Breasts], [Hooked on Boobies]. ※Cannot be equipped if already afflicted.",
+    "description": "Prevents [Weak to Breasts], [Hooked on Boobies].\n*Cannot be equipped if already afflicted.",
     "etypeId": 2,
     "traits": [
       {
@@ -261,7 +261,7 @@
   {
     "id": 9,
     "atypeId": 1,
-    "description": "Prevents [Weak to Feet], [Hooked on Feet]. ※Cannot be equipped if already afflicted.",
+    "description": "Prevents [Weak to Feet], [Hooked on Feet].\n*Cannot be equipped if already afflicted.",
     "etypeId": 2,
     "traits": [
       {
@@ -297,7 +297,7 @@
   {
     "id": 10,
     "atypeId": 1,
-    "description": "Prevents [Weak to Butts], [Hooked on Booty].\n※Cannot be equipped if already afflicted.",
+    "description": "Prevents [Weak to Butts], [Hooked on Booty].\n*Cannot be equipped if already afflicted.",
     "etypeId": 2,
     "traits": [
       {
@@ -333,7 +333,7 @@
   {
     "id": 11,
     "atypeId": 1,
-    "description": "Prevents [Weak to Mouths], [Hooked on Mouths]. ※Cannot be equipped if already afflicted.",
+    "description": "Prevents [Weak to Mouths], [Hooked on Mouths].\n*Cannot be equipped if already afflicted.",
     "etypeId": 2,
     "traits": [
       {
@@ -369,7 +369,7 @@
   {
     "id": 12,
     "atypeId": 1,
-    "description": "Prevents [Weak to Kisses], [Hooked on Kisses].\n※Cannot be equipped if already afflicted.",
+    "description": "Prevents [Weak to Kisses], [Hooked on Kisses].\n*Cannot be equipped if already afflicted.",
     "etypeId": 2,
     "traits": [
       {
@@ -1766,7 +1766,7 @@
   {
     "id": 57,
     "atypeId": 1,
-    "description": "Marie's Refining Residue. A nun's habit from the Roselia Church every employee has visited at least\nonce.",
+    "description": "Marie's Refining Residue.\nA nun's habit from the Roselia Church every employee has visited at least once.",
     "etypeId": 4,
     "traits": [
       {

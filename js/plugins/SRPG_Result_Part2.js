@@ -538,7 +538,7 @@
             this.drawStatusPair(
                 "HP",
                 data.hp,
-                "MP",
+                "WP",
                 data.mp,
                 statusY + lh
             );
@@ -551,7 +551,7 @@
             this.drawStatusPair(
                 "Attack",
                 data.atk,
-                "M. Attack",
+                "M. Power",
                 data.mat,
                 statusY + lh * 2.2
             );

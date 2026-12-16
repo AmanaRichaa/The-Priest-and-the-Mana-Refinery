@@ -261,11 +261,11 @@
         3: "UI/roomnum/小数字/小白3",
         4: "UI/roomnum/小数字/小白4",
         5: "UI/roomnum/小数字/小白5",
-        6: "UI/roomnum/小数字/白なし",
-        7: "UI/roomnum/小数字/白なし",
-        8: "UI/roomnum/小数字/白なし",
-        9: "UI/roomnum/小数字/白なし",
-        10: "UI/roomnum/小数字/白なし"
+        6: "UI/roomnum/小数字/小白なし",
+        7: "UI/roomnum/小数字/小白なし",
+        8: "UI/roomnum/小数字/小白なし",
+        9: "UI/roomnum/小数字/小白なし",
+        10: "UI/roomnum/小数字/小白なし"
     };
 
     const PICTURE_ORIGIN = 0;

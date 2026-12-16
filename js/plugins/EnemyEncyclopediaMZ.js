@@ -370,7 +370,7 @@
             /\[\[(段階|S\d+|\d+)\|([\s\S]*?)\]\](?!\])/gi,
             (match, required, body) => {
                 if (required === '段階') {
-                    let result = '？？？';
+                    let result = '???';
                     let selected = -1;
 
                     for (const entry of body.split('|')) {
@@ -406,7 +406,7 @@
                     : (
                         unlocked
                             ? body
-                            : '？？？'
+                            : '???'
                     );
             }
         );
@@ -1222,7 +1222,7 @@
             this.drawText(
                 known
                     ? $dataEnemies[id].name
-                    : '？？？',
+                    : '???',
                 rect.x,
                 rect.y,
                 rect.width
