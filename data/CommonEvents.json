@@ -446,8 +446,8 @@
         "code": 122,
         "indent": 0,
         "parameters": [
-          618,
-          618,
+          621,
+          621,
           0,
           1,
           1
@@ -10071,6 +10071,17 @@
   {
     "id": 18,
     "list": [
+      {
+        "code": 122,
+        "indent": 0,
+        "parameters": [
+          155,
+          155,
+          0,
+          0,
+          4
+        ]
+      },
       {
         "code": 108,
         "indent": 0,
@@ -28161,7 +28172,7 @@
           1,
           607,
           1,
-          618,
+          621,
           0
         ]
       },
@@ -35819,9 +35830,68 @@
         "parameters": []
       },
       {
+        "code": 235,
+        "indent": 4,
+        "parameters": [
+          1
+        ]
+      },
+      {
         "code": 115,
         "indent": 4,
         "parameters": []
+      },
+      {
+        "code": 0,
+        "indent": 4,
+        "parameters": []
+      },
+      {
+        "code": 411,
+        "indent": 3,
+        "parameters": []
+      },
+      {
+        "code": 117,
+        "indent": 4,
+        "parameters": [
+          106
+        ]
+      },
+      {
+        "code": 235,
+        "indent": 4,
+        "parameters": [
+          1
+        ]
+      },
+      {
+        "code": 355,
+        "indent": 4,
+        "parameters": [
+          "$gameParty.allMembers().forEach(actor => {"
+        ]
+      },
+      {
+        "code": 655,
+        "indent": 4,
+        "parameters": [
+          "    actor.setHp(actor.mhp);"
+        ]
+      },
+      {
+        "code": 655,
+        "indent": 4,
+        "parameters": [
+          "    actor.setMp(actor.mmp);"
+        ]
+      },
+      {
+        "code": 655,
+        "indent": 4,
+        "parameters": [
+          "});"
+        ]
       },
       {
         "code": 0,
@@ -35965,6 +36035,34 @@
         "indent": 3,
         "parameters": [
           1
+        ]
+      },
+      {
+        "code": 355,
+        "indent": 3,
+        "parameters": [
+          "$gameParty.allMembers().forEach(actor => {"
+        ]
+      },
+      {
+        "code": 655,
+        "indent": 3,
+        "parameters": [
+          "    actor.setHp(actor.mhp);"
+        ]
+      },
+      {
+        "code": 655,
+        "indent": 3,
+        "parameters": [
+          "    actor.setMp(actor.mmp);"
+        ]
+      },
+      {
+        "code": 655,
+        "indent": 3,
+        "parameters": [
+          "});"
         ]
       },
       {
@@ -36900,9 +36998,68 @@
         "parameters": []
       },
       {
+        "code": 235,
+        "indent": 4,
+        "parameters": [
+          1
+        ]
+      },
+      {
         "code": 115,
         "indent": 4,
         "parameters": []
+      },
+      {
+        "code": 0,
+        "indent": 4,
+        "parameters": []
+      },
+      {
+        "code": 411,
+        "indent": 3,
+        "parameters": []
+      },
+      {
+        "code": 117,
+        "indent": 4,
+        "parameters": [
+          106
+        ]
+      },
+      {
+        "code": 235,
+        "indent": 4,
+        "parameters": [
+          1
+        ]
+      },
+      {
+        "code": 355,
+        "indent": 4,
+        "parameters": [
+          "$gameParty.allMembers().forEach(actor => {"
+        ]
+      },
+      {
+        "code": 655,
+        "indent": 4,
+        "parameters": [
+          "    actor.setHp(actor.mhp);"
+        ]
+      },
+      {
+        "code": 655,
+        "indent": 4,
+        "parameters": [
+          "    actor.setMp(actor.mmp);"
+        ]
+      },
+      {
+        "code": 655,
+        "indent": 4,
+        "parameters": [
+          "});"
+        ]
       },
       {
         "code": 0,
@@ -37967,6 +38124,30 @@
         "code": 115,
         "indent": 4,
         "parameters": []
+      },
+      {
+        "code": 0,
+        "indent": 4,
+        "parameters": []
+      },
+      {
+        "code": 411,
+        "indent": 3,
+        "parameters": []
+      },
+      {
+        "code": 117,
+        "indent": 4,
+        "parameters": [
+          106
+        ]
+      },
+      {
+        "code": 235,
+        "indent": 4,
+        "parameters": [
+          1
+        ]
       },
       {
         "code": 0,
@@ -1836461,6 +1836642,24 @@
   {
     "id": 1294,
     "list": [
+      {
+        "code": 122,
+        "indent": 0,
+        "parameters": [
+          146,
+          146,
+          0,
+          0,
+          19
+        ]
+      },
+      {
+        "code": 117,
+        "indent": 0,
+        "parameters": [
+          272
+        ]
+      },
       {
         "code": 231,
         "indent": 0,
