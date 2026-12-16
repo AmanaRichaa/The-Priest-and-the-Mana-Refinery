@@ -3,5 +3,5 @@
 forge=github
 host=github.com
 username=AmanaRichaa
-repo=YOUR_PATCH_REPO
+repo=The-Priest-and-the-Mana-Refinery
 branch=main
