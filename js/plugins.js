@@ -1196,7 +1196,7 @@ var $plugins = [{
 }, {
   "name": "RefineryDisplayFix",
   "status": true,
-  "description": "v1.0 Post-translation display, wrapping, pagination, Latin NameInput & missing-CG safeguard.",
+  "description": "v2.0 Post-translation display, wrapping, pagination, Latin NameInput & missing-CG safeguard.",
   "parameters": {
     "enableMessageWrap": "true",
     "dialogueNewlineMode": "sentence",
@@ -1206,6 +1206,8 @@ var $plugins = [{
     "enableHelpWrap": "true",
     "enableBookTextWordWrap": "true",
     "forceLatinNameInput": "true",
-    "enableMissingPictureGuard": "true"
+    "enableMissingPictureGuard": "true",
+    "ellipsisRender": "keep",
+    "iconLineSpacing": "true"
   }
 }];

@@ -4,7 +4,7 @@
 //=============================================================================
 /*:
  * @target MZ
- * @plugindesc v1.0 Post-translation display, wrapping, pagination, Latin NameInput & missing-CG safeguard.
+ * @plugindesc v2.0 Post-translation display, wrapping, pagination, Latin NameInput & missing-CG safeguard.
  * @author QA Post-Translation Fix
  *
  * @param enableMessageWrap
@@ -70,6 +70,20 @@
  * @desc Prevent LoadError crash if CE77 requests a missing failure/Failure_XX picture.
  * @type boolean
  * @default true
+ *
+ * @param ellipsisRender
+ * @text Ellipsis Rendering
+ * @desc keep: draw "…" with the game font (Japanese-style centred dots). dots: draw it as "..." (data unchanged).
+ * @type select
+ * @option keep
+ * @option dots
+ * @default keep
+ *
+ * @param iconLineSpacing
+ * @text Icon Line Spacing (SRPG enemy sheet)
+ * @desc In Window_SrpgStatus text blocks, a line holding an icon is at least iconHeight+4 tall so stacked icons never overlap (original layout overlaps 2-4 px).
+ * @type boolean
+ * @default true
  */
 
 (() => {
@@ -101,7 +115,9 @@
         enableHelpWrap: parseBool(rawParams.enableHelpWrap, true),
         enableBookTextWordWrap: parseBool(rawParams.enableBookTextWordWrap, true),
         forceLatinNameInput: parseBool(rawParams.forceLatinNameInput, true),
-        enableMissingPictureGuard: parseBool(rawParams.enableMissingPictureGuard, true)
+        enableMissingPictureGuard: parseBool(rawParams.enableMissingPictureGuard, true),
+        ellipsisRender: parseStr(rawParams.ellipsisRender, "keep"),
+        iconLineSpacing: parseBool(rawParams.iconLineSpacing, true)
     };
 
     // =========================================================================
@@ -397,9 +413,12 @@
                 continue;
             }
             if (t.type === "icon") {
-                // Break allowed after icon if followed by text/word
+                // Break allowed after an icon only when a word follows (never before punctuation)
                 cur.push(t);
-                flush();
+                const nx = tokens[i + 1];
+                const punctNext = nx && (nx.type === "text" || nx.type === "combine") &&
+                    NO_BREAK_BEFORE.indexOf(tokenVisibleText(nx).charAt(0)) >= 0;
+                if (!punctNext) flush();
                 continue;
             }
             if (t.type === "text" && t.cjk) {
@@ -536,6 +555,7 @@
 
         // Greedy line builder storing unit lists per line (so we can pull 1 word for orphan prevention)
         const lineUnits = [];
+        const lineBrokeAtSpace = [];
         let curLine = [];
         let curW = 0;
         let curFs = startFs;
@@ -556,10 +576,13 @@
             }
 
             if (curLine.length > 0 && curW + m.width > availW && !unitIsSpace(u) && !unitIsZeroWidthOnly(u)) {
-                // Trim trailing spaces from curLine
+                // Trim trailing spaces from curLine (remember whether this break replaced a space)
+                let brokeAtSpace = false;
                 while (curLine.length > 0 && unitIsSpace(curLine[curLine.length - 1])) {
                     curLine.pop();
+                    brokeAtSpace = true;
                 }
+                lineBrokeAtSpace.push(brokeAtSpace);
                 lineUnits.push(curLine);
                 curLine = [u];
                 lineStartFs = curFs;
@@ -582,7 +605,7 @@
             const prevIdx = lastIdx - 1;
             const lastVis = lineUnits[lastIdx].map(unitVisible).join("").trim();
             const isShortSingleWord = lastVis.length > 0 && lastVis.length <= 8 && !/\s/.test(lastVis);
-            if (isShortSingleWord && lineUnits[prevIdx].length >= 3) {
+            if (isShortSingleWord && lineUnits[prevIdx].length >= 3 && lineBrokeAtSpace[prevIdx]) {
                 // Find the last non-space unit on prevLine (and preceding space)
                 let k = lineUnits[prevIdx].length - 1;
                 while (k >= 0 && unitIsSpace(lineUnits[prevIdx][k])) k--;
@@ -592,7 +615,8 @@
                         candidatePrev.pop();
                     }
                     const moved = lineUnits[prevIdx].slice(k);
-                    const candidateLast = moved.concat([{ raw: " ", type: "space" }]).concat(lineUnits[lastIdx]);
+                    // the separating space must be a UNIT (array of tokens) to be drawn and measured
+                    const candidateLast = moved.concat([[{ raw: " ", type: "space" }]]).concat(lineUnits[lastIdx]);
                     // Check prev still has visible text and candidateLast fits availW
                     const prevVis = candidatePrev.map(unitVisible).join("").trim();
                     if (prevVis.length > 0) {
@@ -970,6 +994,8 @@
                 origFs,
                 newFs: targetFs,
                 finalRatio: Number(finalRatio.toFixed(3)),
+                // below the floor the engine still compresses more than 25%: reported, never hidden
+                belowFloor: finalRatio < CFG.maxCompressionRatio,
                 cause: ownerName + " rect(" + Math.round(x) + "," + Math.round(y) + "," + Math.round(maxWidth) + ")"
             });
 
@@ -984,6 +1010,8 @@
 
     // =========================================================================
     // 6. drawTextEx Block Word-Wrap + Proportional Shrink (Window_Help & fullscrean.js)
+    //    Heights are measured with the SAME rule the window uses to draw:
+    //    line = maxFontSizeInLine + lineSpacing (MZ calcTextHeight), optional icon minimum.
     // =========================================================================
     function scaleFsCodes(text, scale) {
         if (Math.abs(scale - 1.0) < 0.001) return text;
@@ -993,9 +1021,10 @@
         });
     }
 
-    function measureConvertedBlockHeight(text, baseFs, linePad) {
+    // lineHeightOf(maxFsInLine, lineHasIcon) -> drawn height of that line
+    function measureConvertedBlockHeight(text, startFs, lineHeightOf) {
         const lines = text.split("\n");
-        let curFs = baseFs;
+        let curFs = startFs;
         let totalH = 0;
         for (let i = 0; i < lines.length; i++) {
             const tokens = tokenizeLine(lines[i]);
@@ -1006,46 +1035,49 @@
                 if (curFs > maxFs) maxFs = curFs;
                 if (tokens[t].type === "icon") hasIcon = true;
             }
-            const lh = Math.max(maxFs + linePad, hasIcon ? 36 : 0);
-            totalH += lh;
+            totalH += lineHeightOf(maxFs, hasIcon);
         }
         return totalH;
     }
 
-    function fitBlockExText(win, rawText, availW, availH, baseFs, linePad, ownerTag) {
+    // opts: { baseFs, scaleBase (base font follows the shrink), lineHeightOf(maxFs, hasIcon, scale), ownerTag }
+    function fitBlockExText(win, rawText, availW, availH, opts) {
+        const baseFs = opts.baseFs;
         if (!rawText) return { text: "", fontSize: baseFs, scale: 1.0, changed: false };
         const converted = win.convertEscapeCharacters(String(rawText));
         const fontFace = win.contents ? win.contents.fontFace : $gameSystem.mainFontFace();
         const bold = !!(win.contents && win.contents.fontBold);
         const italic = !!(win.contents && win.contents.fontItalic);
-        const minFs = Math.max(12, Math.floor(baseFs * CFG.minFontScale));
 
         let bestText = converted;
-        let bestFs = baseFs;
         let bestScale = 1.0;
-
-        for (let fs = baseFs; fs >= minFs; fs--) {
-            const scale = fs / baseFs;
+        let bestH = 0;
+        // scale steps: one font pixel of the base size, down to the minimum scale
+        const steps = Math.max(1, Math.round(baseFs * (1 - CFG.minFontScale)));
+        for (let k = 0; k <= steps; k++) {
+            const scale = (baseFs - k) / baseFs;
+            const startFs = opts.scaleBase ? Math.max(12, Math.round(baseFs * scale)) : baseFs;
             const scaledConverted = scaleFsCodes(converted, scale);
-            const wrapped = wrapConvertedText(scaledConverted, availW, fontFace, fs, bold, italic, "off", false);
-            const h = measureConvertedBlockHeight(wrapped.text, fs, linePad);
+            const wrapped = wrapConvertedText(scaledConverted, availW, fontFace, startFs, bold, italic, "off", false);
+            const h = measureConvertedBlockHeight(wrapped.text, startFs, (fs, icon) => opts.lineHeightOf(fs, icon, scale));
             bestText = wrapped.text;
-            bestFs = fs;
             bestScale = scale;
+            bestH = h;
             if (h <= availH) {
                 break;
             }
         }
-
-        const changed = (bestText !== converted || bestFs !== baseFs);
+        const bestFs = opts.scaleBase ? Math.max(12, Math.round(baseFs * bestScale)) : baseFs;
+        const changed = (bestText !== converted || bestScale < 0.999);
         if (changed) {
             recordAdjustment({
-                type: bestFs < baseFs ? "block_wrap_shrink" : "block_wrap",
-                owner: ownerTag,
+                type: bestScale < 0.999 ? "block_wrap_shrink" : "block_wrap",
+                owner: opts.ownerTag,
                 availW: Math.round(availW),
                 availH: Math.round(availH),
-                origFs: baseFs,
-                newFs: bestFs,
+                height: Math.round(bestH),
+                scale: Number(bestScale.toFixed(3)),
+                belowFloor: bestH > availH,
                 sample: String(rawText).replace(/\\[^\s]*/g, "").slice(0, 60)
             });
         }
@@ -1054,6 +1086,13 @@
 
     if (CFG.enableHelpWrap) {
         // 6a. Window_Help (Items, Armors, Skills, Equip, Shop)
+        const helpLineHeight = function(win) {
+            const spacing = win.lineHeight() - $gameSystem.mainFontSize();
+            return (maxFs, hasIcon, scale) => Math.max(
+                maxFs + Math.round(spacing * scale),
+                hasIcon ? ImageManager.iconHeight + 4 : 0
+            );
+        };
         const _WHelp_refresh = Window_Help.prototype.refresh;
         Window_Help.prototype.refresh = function() {
             if (!this._text || !this.contents) {
@@ -1066,7 +1105,8 @@
 
             this.contents.clear();
             this.resetFontSettings();
-            const fit = fitBlockExText(this, this._text, availW, availH, baseFs, 8, "Window_Help");
+            const lineOf = helpLineHeight(this);
+            const fit = fitBlockExText(this, this._text, availW, availH, { baseFs, scaleBase: true, lineHeightOf: lineOf, ownerTag: "Window_Help" });
             if (!fit.changed) {
                 // Draw via exact original path for zero diff on already-fitting descriptions!
                 return _WHelp_refresh.call(this);
@@ -1075,15 +1115,18 @@
             const origCalc = this.calcTextHeight;
             const origReset = this.resetFontSettings;
             const targetFs = fit.fontSize;
-            const linePad = targetFs < baseFs ? Math.max(4, Math.round(8 * fit.scale)) : 8;
             try {
                 this.resetFontSettings = function() {
                     origReset.call(this);
                     if (this.contents) this.contents.fontSize = targetFs;
                 };
+                // same rule as the measurement above
                 this.calcTextHeight = function(textState) {
-                    const maxFs = this.maxFontSizeInLine ? this.maxFontSizeInLine(textState.text.slice(textState.index)) : targetFs;
-                    return Math.max(maxFs + linePad, Math.round(this.lineHeight() * fit.scale));
+                    const line = textState.text.slice(textState.index).split("\n")[0];
+                    const lastFs = this.contents.fontSize;
+                    const maxFs = this.maxFontSizeInLine(line);
+                    this.contents.fontSize = lastFs;
+                    return lineOf(maxFs, /\x1bI\[\d+\]/i.test(line), fit.scale);
                 };
                 this.resetFontSettings();
                 const textState = this.createTextState(fit.text, rect.x, rect.y, rect.width);
@@ -1101,7 +1144,23 @@
         };
 
         // 6b. fullscrean.js Window_SrpgStatus (drawEnemyMessage & drawLeftBottomMessage)
+        //     drawTextEx resets the font (main size); the notes set their own \FS sizes,
+        //     so only \FS codes are scaled and lines are measured like calcTextHeight.
         if (typeof Window_SrpgStatus !== "undefined" && Window_SrpgStatus.prototype) {
+            const srpgOpts = function(win, ownerTag) {
+                win.resetFontSettings();
+                const baseFs = win.contents.fontSize;
+                const spacing = win.lineHeight() - $gameSystem.mainFontSize();
+                return {
+                    baseFs,
+                    scaleBase: false,
+                    ownerTag,
+                    lineHeightOf: (maxFs, hasIcon) => Math.max(
+                        maxFs + spacing,
+                        CFG.iconLineSpacing && hasIcon ? ImageManager.iconHeight + 4 : 0
+                    )
+                };
+            };
             const _origDrawEnemyMessage = Window_SrpgStatus.prototype.drawEnemyMessage;
             if (typeof _origDrawEnemyMessage === "function") {
                 Window_SrpgStatus.prototype.drawEnemyMessage = function(text) {
@@ -1112,9 +1171,10 @@
                         return _origDrawEnemyMessage.call(this, text);
                     }
                     const availW = Math.min(Graphics.boxWidth / 2 - 24, this.innerWidth - startX - 6);
-                    const availH = Math.max(48, Math.floor(this.height / 3) - 32);
-                    const baseFs = $gameSystem ? $gameSystem.mainFontSize() : 24;
-                    const fit = fitBlockExText(this, text, availW, availH, baseFs, 8, "Window_SrpgStatus.right");
+                    // dark box: y 6 .. 6 + height/3 - 24 ; text starts at lineHeight - 28
+                    const startY = this.lineHeight() - 28;
+                    const availH = Math.max(48, Math.floor(6 + this.height / 3 - 24) - startY - 2);
+                    const fit = fitBlockExText(this, text, availW, availH, srpgOpts(this, "Window_SrpgStatus.right"));
                     // Pass wrapped raw text (converting \x1b back to \\ so drawTextEx re-parses cleanly once)
                     const outText = fit.changed ? fit.text.replace(/\x1b/g, "\\") : text;
                     return _origDrawEnemyMessage.call(this, outText);
@@ -1129,12 +1189,14 @@
                     const startX = 6 + padding;
                     // Real inner width (fullscrean.js sets rectW=Graphics.boxWidth=808 which exceeds innerWidth=784!)
                     const availW = Math.max(120, Math.min(this.innerWidth - startX - 8, Graphics.boxWidth - 36));
+                    // text starts at height - rectH; it must stay above the page bar
+                    // (EnemyEncyclopediaMZ clips at innerHeight - 40) or above the visible bottom
                     const hasPageBar = this._enemyInfoTexts && this._enemyInfoTexts.length >= 2;
                     const rectH = Math.floor(this.height * 2 / 3);
-                    const availH = Math.max(80, rectH - (hasPageBar ? 54 : 18));
-                    const baseFs = Math.floor(($gameSystem ? $gameSystem.mainFontSize() : 24) / 2);
-
-                    const fit = fitBlockExText(this, text, availW, availH, baseFs, 6, "Window_SrpgStatus.leftBottom");
+                    const startY = this.height - rectH;
+                    const limit = hasPageBar ? this.innerHeight - 40 : this.innerHeight;
+                    const availH = Math.max(80, limit - startY - 2);
+                    const fit = fitBlockExText(this, text, availW, availH, srpgOpts(this, "Window_SrpgStatus.leftBottom"));
                     const outText = fit.changed ? fit.text.replace(/\x1b/g, "\\") : text;
                     return _origDrawLeftBottomMessage.call(this, outText);
                 };
@@ -1190,195 +1252,140 @@
             return _SB_addWindow.call(this, win);
         };
 
+        // Wraps the ORIGINAL BookText.layout: word breaks are computed with the same metrics
+        // (font size codes, icons, \UL runs) and inserted as "\n" in the converted text; the
+        // original layout then lays out lines/pages exactly as before (it already breaks on "\n").
         function patchBookTextProto(proto) {
             const _origLayout = proto.layout;
             proto.layout = function(text, maxW, maxH) {
                 if (maxW === undefined) maxW = this.innerWidth - 12;
                 if (maxH === undefined) maxH = this.innerHeight - 8;
-                if (!this.contents) return _origLayout.call(this, text, maxW, maxH);
-
-                this.resetFontSettings();
-                const defaultSize = this.contents.fontSize;
+                if (!this.contents || text === undefined || text === null) {
+                    return _origLayout.call(this, text, maxW, maxH);
+                }
                 const converted = this.convertEscapeCharacters(String(text)).replace(/\r/g, "");
-
-                let size = defaultSize;
-                let color = ColorManager.normalColor();
-                let underline = false;
-
-                let line = [];
-                let width = 0;
-                let height = 0;
-                let page = [];
-                let y = 0;
-                const pages = [];
-
-                const flushLine = () => {
-                    const h = Math.max(height, size + 8);
-                    if (y + h > maxH && page.length) {
-                        pages.push(page);
-                        page = [];
-                        y = 0;
-                    }
-                    page.push({ runs: line, y, height: h });
-                    y += h;
-                    line = [];
-                    width = 0;
-                    height = 0;
-                };
-
-                const pushRun = (textValue, icon, w) => {
-                    line.push({
-                        text: textValue,
-                        icon,
-                        x: width,
-                        size,
-                        color,
-                        underline,
-                        width: w
-                    });
-                    width += w;
-                    height = Math.max(
-                        height,
-                        icon === null ? size + 8 : ImageManager.iconHeight + 4
-                    );
-                };
-
-                const addToken = (tokText, icon) => {
-                    this.contents.fontSize = size;
-                    if (icon !== null) {
-                        const iw = ImageManager.iconWidth + 4;
-                        if (width + iw > maxW && line.length) flushLine();
-                        pushRun("", icon, iw);
-                        return;
-                    }
-                    if (!tokText) return;
-                    // Leading space on wrapped line -> skip
-                    if (/^[ \t]+$/.test(tokText) && line.length === 0 && width === 0) {
-                        return;
-                    }
-                    const w = this.textWidth(tokText);
-                    if (width + w <= maxW) {
-                        pushRun(tokText, null, w);
-                        return;
-                    }
-                    if (line.length > 0 && !/^[ \t]+$/.test(tokText)) {
-                        flushLine();
-                        if (w <= maxW) {
-                            pushRun(tokText, null, w);
-                            return;
-                        }
-                    }
-                    // Overlong single word: break by grapheme
-                    const gs = splitGraphemes(tokText);
-                    for (let gi = 0; gi < gs.length; gi++) {
-                        const gw = this.textWidth(gs[gi]);
-                        if (width + gw > maxW && line.length) flushLine();
-                        pushRun(gs[gi], null, gw);
-                    }
-                };
-
-                const walk = (str) => {
-                    let i = 0;
-                    const len = str.length;
-                    while (i < len) {
-                        const ch = str[i];
-                        if (ch === "\n") {
-                            flushLine();
-                            i++;
-                            continue;
-                        }
-                        if (ch === "\f") {
-                            if (line.length) flushLine();
-                            if (page.length) pages.push(page);
-                            page = [];
-                            y = 0;
-                            i++;
-                            continue;
-                        }
-                        if (ch === "\x1b") {
-                            const m = str.slice(i).match(/^\x1b(FS|I|C)\[(\d+)\]/i);
-                            if (m) {
-                                const code = m[1].toUpperCase();
-                                const value = Number(m[2]);
-                                if (code === "FS") size = Math.max(12, Math.min(64, value));
-                                else if (code === "C") color = ColorManager.textColor(value);
-                                else if (code === "I") addToken("", value);
-                                i += m[0].length;
-                                continue;
-                            }
-                            const ul = str.slice(i).match(/^\x1bUL\[([^\]]*)\]/i);
-                            if (ul) {
-                                const old = underline;
-                                underline = true;
-                                walk(ul[1]);
-                                underline = old;
-                                i += ul[0].length;
-                                continue;
-                            }
-                            if (str[i + 1] === "{" || str[i + 1] === "}") {
-                                size = Math.max(12, Math.min(64, size + (str[i + 1] === "{" ? 12 : -12)));
-                                i += 2;
-                                continue;
-                            }
-                            addToken("\\", null);
-                            i++;
-                            continue;
-                        }
-                        if (ch === " " || ch === "\t") {
-                            // Keep spaces at very start of an explicit paragraph (indentation), skip after auto-wrap
-                            let j = i + 1;
-                            while (j < len && (str[j] === " " || str[j] === "\t")) j++;
-                            const sp = str.slice(i, j);
-                            this.contents.fontSize = size;
-                            const sw = this.textWidth(sp);
-                            if (line.length > 0 && width + sw <= maxW) {
-                                pushRun(sp, null, sw);
-                            } else if (line.length === 0 && (i === 0 || str[i - 1] === "\n" || str[i - 1] === "\f")) {
-                                pushRun(sp, null, sw);
-                            }
-                            i = j;
-                            continue;
-                        }
-                        // Read word chunk up to whitespace, newline, formfeed, escape, or CJK boundary
-                        let j = i;
-                        while (
-                            j < len &&
-                            str[j] !== "\n" && str[j] !== "\f" &&
-                            str[j] !== "\x1b" && str[j] !== " " && str[j] !== "\t"
-                        ) {
-                            const cp = str.codePointAt(j);
-                            const step = cp > 0xffff ? 2 : 1;
-                            const c = str.slice(j, j + step);
-                            if (isCjkChar(c)) {
-                                if (j === i) j += step;
-                                break;
-                            }
-                            j += step;
-                            // Soft break after hyphen between letters
-                            if (c === "-" && j < len && /[A-Za-z0-9]/.test(str[j])) {
-                                break;
-                            }
-                        }
-                        addToken(str.slice(i, j), null);
-                        i = j;
-                    }
-                };
-
-                walk(converted);
-                if (line.length || !page.length) flushLine();
-                if (page.length) pages.push(page);
-
+                // same starting font size as the original layout (BookText.resetFontSettings -> cfg.font)
                 this.resetFontSettings();
+                const wrapped = wrapBookText(this, converted, maxW);
+                if (wrapped === converted) {
+                    return _origLayout.call(this, text, maxW, maxH);
+                }
                 recordAdjustment({
                     type: "booktext_wordwrap",
                     owner: "BookText",
                     maxW: Math.round(maxW),
-                    maxH: Math.round(maxH),
-                    pages: pages.length,
                     sample: converted.replace(/\x1b[^\s]*/g, "").slice(0, 50)
                 });
-                return pages;
+                // Run the original layout on the already converted text (identity conversion for this call only)
+                this.convertEscapeCharacters = identityText;
+                try {
+                    return _origLayout.call(this, wrapped, maxW, maxH);
+                } finally {
+                    delete this.convertEscapeCharacters;
+                }
             };
+        }
+
+        function identityText(t) {
+            return t;
+        }
+
+        // Same token grammar as BookText.layout: \FS[n], \C[n], \I[n], \UL[...], \{, \}, "\n", "\f".
+        function wrapBookText(win, str, maxW) {
+            const baseSize = win.contents.fontSize;
+            const savedSize = baseSize;
+            let size = baseSize;
+            let width = 0;            // width of the current line (same accumulation as the original)
+            let out = "";
+            let lastSpaceOut = -1;    // index in `out` of the last breakable space on this line
+            let widthAtSpace = 0;     // line width right after that space
+            const measure = s => {
+                win.contents.fontSize = size;
+                return win.textWidth(s);
+            };
+            const newLineAtSpace = () => {
+                // replace the last space of the line by a line break; carry the rest over
+                out = out.slice(0, lastSpaceOut) + "\n" + out.slice(lastSpaceOut + 1);
+                width -= widthAtSpace;
+                lastSpaceOut = -1;
+                widthAtSpace = 0;
+            };
+            const addGlyphs = (s, w, breakable) => {
+                if (width + w > maxW && width > 0) {
+                    if (breakable) {
+                        // the overflowing glyph is itself a space: it becomes the line break
+                        out += "\n";
+                        width = 0;
+                        lastSpaceOut = -1;
+                        widthAtSpace = 0;
+                        return;
+                    }
+                    if (lastSpaceOut >= 0) {
+                        newLineAtSpace();
+                    }
+                }
+                out += s;
+                width += w;
+                if (breakable) {
+                    lastSpaceOut = out.length - 1;
+                    widthAtSpace = width;
+                }
+            };
+            const walk = s => {
+                for (let i = 0; i < s.length;) {
+                    const ch = s[i];
+                    if (ch === "\n" || ch === "\f") {
+                        out += ch;
+                        width = 0;
+                        lastSpaceOut = -1;
+                        widthAtSpace = 0;
+                        i++;
+                        continue;
+                    }
+                    if (ch === "\x1b") {
+                        const sub = s.slice(i);
+                        let m = /^\x1b(FS|I|C)\[(\d+)\]/i.exec(sub);
+                        if (m) {
+                            const code = m[1].toUpperCase();
+                            if (code === "FS") size = Math.max(12, Math.min(64, Number(m[2])));
+                            out += m[0];
+                            if (code === "I") {
+                                const iw = ImageManager.iconWidth + 4;
+                                if (width + iw > maxW && width > 0 && lastSpaceOut >= 0) newLineAtSpace();
+                                width += iw;
+                            }
+                            i += m[0].length;
+                            continue;
+                        }
+                        m = /^\x1bUL\[([^\]]*)\]/i.exec(sub);
+                        if (m) {
+                            out += "\x1bUL[";
+                            walk(m[1]);
+                            out += "]";
+                            i += m[0].length;
+                            continue;
+                        }
+                        if (s[i + 1] === "{" || s[i + 1] === "}") {
+                            size = Math.max(12, Math.min(64, size + (s[i + 1] === "{" ? 12 : -12)));
+                            out += s.slice(i, i + 2);
+                            i += 2;
+                            continue;
+                        }
+                        // the original draws a lone "\" for any other escape
+                        addGlyphs("\x1b", measure("\\"), false);
+                        i++;
+                        continue;
+                    }
+                    const g = String.fromCodePoint(s.codePointAt(i));
+                    const w = measure(g);
+                    // a space can become the line break; CJK may break anywhere (original behaviour)
+                    addGlyphs(g, w, g === " ");
+                    i += g.length;
+                }
+            };
+            walk(str);
+            win.contents.fontSize = savedSize;
+            return out;
         }
     }
 
@@ -1398,6 +1405,43 @@
         Window_NameEdit.prototype.charWidth = function() {
             const w = this.textWidth("A");
             return w > 0 ? w : _WNE_charWidth.call(this);
+        };
+    }
+
+    // =========================================================================
+    // 8a. SRPG enemy sheet: a text line holding an icon is at least iconHeight + 4 tall
+    //     (the original 30 px pitch with \FS[18] lets 32 px icons of stacked lines overlap).
+    //     Same rule as EnemyEncyclopediaMZ BookText; the block fitting above already
+    //     measures icon lines at 36 px, so wrapping/shrinking stays consistent.
+    // =========================================================================
+    if (CFG.iconLineSpacing && typeof Window_SrpgStatus !== "undefined") {
+        const _WSS_calcTextHeight = Window_SrpgStatus.prototype.calcTextHeight;
+        Window_SrpgStatus.prototype.calcTextHeight = function(textState) {
+            const h = _WSS_calcTextHeight.apply(this, arguments);
+            const line = textState.text.slice(textState.index).split("\n")[0];
+            if (/\x1bI\[\d+\]/i.test(line)) {
+                return Math.max(h, ImageManager.iconHeight + 4);
+            }
+            return h;
+        };
+    }
+
+    // =========================================================================
+    // 8b. Ellipsis rendering (data unchanged): the main font draws "…" as Japanese
+    //     full-width centred dots; "dots" renders it as three baseline periods.
+    // =========================================================================
+    if (CFG.ellipsisRender === "dots") {
+        const _WB_convert = Window_Base.prototype.convertEscapeCharacters;
+        Window_Base.prototype.convertEscapeCharacters = function(text) {
+            const t = _WB_convert.apply(this, arguments);
+            return typeof t === "string" && t.indexOf("…") >= 0 ? t.replace(/…/g, "...") : t;
+        };
+        const _BM_drawText = Bitmap.prototype.drawText;
+        Bitmap.prototype.drawText = function(text, x, y, maxWidth, lineHeight, align) {
+            if (typeof text === "string" && text.indexOf("…") >= 0) {
+                arguments[0] = text.replace(/…/g, "...");
+            }
+            return _BM_drawText.apply(this, arguments);
         };
     }
 
@@ -1447,7 +1491,7 @@
     // 10. Public Verification & Probe API
     // =========================================================================
     window.RefineryDisplayFix = {
-        version: "1.0",
+        version: "2.0",
         config: CFG,
         getLog: () => adjustmentLog.slice(),
         clearLog: () => { adjustmentLog.length = 0; },
